@@ -1,0 +1,3 @@
+publicid,eventtype,origintime,modificationtime,longitude,latitude,magnitude,depth,magnitudetype,depthtype,evaluationmethod,evaluationstatus,evaluationmode,earthmodel,usedphasecount,usedstationcount,magnitudestationcount,minimumdistance,azimuthalgap,originerror,magnitudeuncertainty
+2026p553250,earthquake,2026-07-24T16:51:36.825Z,2026-08-31T03:19:01.176Z,175.23715209960938,-38.965606689453125,5.946982425854987,9.299918174743652,M,,LOCSAT,confirmed,manual,iasp91,62,58,55,0.10171712189912796,63.38665771484375,0.5176161410932103,0
+2026p530771,earthquake,2026-07-16T09:14:53.863Z,2026-08-25T02:54:02.839Z,167.58460998535156,-45.006168365478516,6.329876576403882,50.19679260253906,M,,LOCSAT,confirmed,manual,iasp91,44,34,48,0.4121797978878021,59.22862243652344,0.7205265143505197,0

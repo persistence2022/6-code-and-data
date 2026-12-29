@@ -1,0 +1,19 @@
+{
+  "event": "3631380",
+  "date": "2011-12-23",
+  "magnitude": "5.90000000000000036",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/3631380.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/3631380.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "3dbef04c2a13c70c197f4885d555ff66841795256464c0a6a6488c96528a3ffb",
+  "station": "HVSC",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "6672.337",
+  "distance_km": "7",
+  "member": "3631380/Filtered_time_series/3631380_NZ_HVSC_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xa13df5ab",
+  "sha256": "090847e6a006463ee797c6ef72b58700b38d3e9d266de4b45362bb1e66681eba",
+  "nbytes": 2073222
+}

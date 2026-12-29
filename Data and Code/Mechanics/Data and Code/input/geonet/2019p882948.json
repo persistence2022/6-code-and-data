@@ -1,0 +1,19 @@
+{
+  "event": "2019p882948",
+  "date": "2019-11-23",
+  "magnitude": "5.853862141",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2019/2019p882948.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2019/2019p882948.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "dba690e73d6bc64d426185681d0f1e8ceaf0dd219159f9e782908282b4c28073",
+  "station": "HBHS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "328.046",
+  "distance_km": "178",
+  "member": "2019p882948/Filtered_time_series/2019p882948_NZ_HBHS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x55354ac6",
+  "sha256": "e65500f2570161a6db651e3dbfea704ba40c49636db28365375c64250dc1ca9a",
+  "nbytes": 4626869
+}

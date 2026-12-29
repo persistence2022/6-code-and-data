@@ -1,0 +1,10 @@
+﻿Set,Input,Cases,Events,Crossings,Positive_events,Referred,Referred_crossings,Misses,False_alarms
+Holdout,Record,80,16,0,0,0,0,0,0
+Holdout,Up to 5,125,13,0,0,0,0,0,0
+Holdout,Grid,480,16,53,5,17,4,0,0
+Dates,Record,75,15,4,1,4,4,0,0
+Dates,Up to 5,210,11,5,1,1,0,0,0
+Dates,Grid,450,15,23,4,10,8,1,0
+Sites,Record,95,19,0,0,0,0,0,0
+Sites,Up to 5,165,12,0,0,0,0,0,0
+Sites,Grid,570,19,15,1,5,5,0,0

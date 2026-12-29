@@ -1,0 +1,4 @@
+﻿layout,mesh_m,events,covers,precise,both,group,rule
+2.5,0.5,50,23,45,23,nondev,common
+6,0.5,50,41,44,36,nondev,common
+2.5+6,0.5,50,20,45,20,nondev,common

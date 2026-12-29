@@ -1,0 +1,19 @@
+{
+  "event": "2025p506857",
+  "date": "2025-07-07",
+  "magnitude": "6.09624969369448",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2025/2025p506857.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2025/2025p506857.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "db51f72508f645bc7a14a53f2a260c9391a963cfe485effa1f7355e8b0a36cc7",
+  "station": "ORPS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "72.119",
+  "distance_km": "202",
+  "member": "2025p506857/Filtered_time_series/2025p506857_NZ_ORPS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x6daaf24c",
+  "sha256": "2a5ecee799fd10540eb5140055eb78a6b540dfb4805fcbb229830ab82b262b82",
+  "nbytes": 7634067
+}

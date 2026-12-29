@@ -1,0 +1,19 @@
+{
+  "event": "3366146",
+  "date": "2010-09-03",
+  "magnitude": "7.20000000000000018",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/3366146.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/3366146.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "a796a8fee8fd73175dfb12d59a8f48c37a7e4340605a5e333f7419315fc2852b",
+  "station": "GDLC",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "7006.289",
+  "distance_km": "9",
+  "member": "3366146/Filtered_time_series/3366146_NZ_GDLC_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0x2130f645",
+  "sha256": "87fcb3b68cf245009d08b2949f02c89e8b1c2714dbd8925c65f09e282c185c51",
+  "nbytes": 3373638
+}

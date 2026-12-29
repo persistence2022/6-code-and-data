@@ -1,0 +1,141 @@
+# When does foundation equivalence preserve local demand in jacket-supported offshore wind turbines?
+
+## Reproducing the article
+
+Run the commands below from the top level of `Data and Code` after cloning the repository or extracting the supplied archive. Retain the directory structure. The numerical workflow uses the data and plotting scripts within each study. References to editable diagrams in the adjacent `Figures/Sources` folder refer to the manuscript artwork package. A short path on a drive with sufficient free space helps on Windows. Each analysis command writes to a new directory outside the article. Use a 64-bit Python environment with assertions enabled. The calculations use CPython 3.12 and the packages specified in `requirements.txt`. Install them in an activated virtual environment with `python -m pip install -r requirements.txt`. The full calculation needs at least 30 GB of free space for intermediate results.
+
+### Restore the motion archives
+
+The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories mode. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
+
+### Run the analysis
+
+```text
+python -B -X utf8 reproduce_article.py "../../Examples" --mode test
+python -B -X utf8 reproduce_article.py "../../Motions" --mode histories
+python -B -X utf8 reproduce_article.py "../../Plots" --mode plots --emf
+python -B -X utf8 reproduce_article.py "../../Analysis" --mode full --workers 4 --emf --matlab
+```
+
+| Mode | Calculation | Outputs to inspect |
+| --- | --- | --- |
+| test | Section moment ranges, the modal table, depth comparisons, cross-study inputs, compact peak recovery, analytical checks and small examples | `moment_ranges.csv`, `Table1.csv`, `Depth_comparisons.csv`, `comparisons.csv`, `recovered`, `Tolerance/grid` and topic folders |
+| histories | Static peak recovery from the full simulated pile head motions and extraction of the responses used to infer peak bending | `pile_series`, `pile`, `inference` and `Layers` |
+| plots | Reconstruction of the numerical artwork from the supplied results, including generation of plotting data | Figures in the topic folders and the comparison tables |
+| full | Static calculations, single-axis and rotated responses, mesh and depth comparisons, the five numerical studies and comparisons with the resulting histories | Topic folders, `DirectionalResponses`, `Depth_from_histories.csv` and the article tables |
+| matched | Depth contributions, all calibration intervals and continuous profile bounds from completed studies | `Layers`, `Direction`, `Responses` and `Tolerance` |
+
+Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison with the independent time integrator. Set the MATLAB executable as described below to regenerate that comparison. The complete analysis and the motion extraction address different questions. The full mode performs new numerical solutions. The histories mode checks recovery from the archived trajectories. Each study uses local inputs. The driver compares shared quantities after the complete solution. The matched calculation uses the newly computed motion histories and numerical results after checking shared inputs.
+
+### Reading the article results
+
+| Directory | Article item | Instructions |
+| --- | --- | --- |
+| [Overview](Overview/Data%20and%20Code/README.md) | Figure 1 | Coordinates, record traces, gauge moments and peak intervals used in the drawing |
+| [Model](Model/Data%20and%20Code/README.md) | Figure 2 and Table 1 | Jacket geometry, support properties, modal results and section sampling |
+| [Pile](Pile/Data%20and%20Code/README.md) | Figures 3 to 5 and Table 2 | Static recovery, convex hulls, moment bounds and signed measurements |
+| [Direction](Direction/Data%20and%20Code/README.md) | Figures 6 to 8 and Table 3 | Exchange of head histories, changes in peak moment and rotation of the recorded pair |
+| [Centrifuge](Centrifuge/Data%20and%20Code/README.md) | Figure 9 and Table 4 | Measurements and bending predictions at model scale |
+| [Inference](Inference/Data%20and%20Code/README.md) | Figures 10 to 14 and Table 5 | Bounds on the two target piles, precision, target coverage and issued estimates |
+| [Screening](Screening/Data%20and%20Code/README.md) | Figures 15 and 16 and Table 6 | Stress thresholds, station resampling and modal estimates |
+| [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 17 and Table 7 | Shared profiles, sensor combinations and continuous recovery |
+
+The calculations in `comparisons.py` support the discussion. Keep its topic directories in the relative positions shown here. The drawings for Figures 1, 2, S10 and S18 are editable PowerPoint slides in `../Figures/Sources`. The other 50 figures come from numerical plotting programs. The plotting programs use the same numerical series for each export format. The numerical values in `../Tables` correspond to the seven article tables and 26 supplementary tables. The study folders contain local copies used by the programs.
+
+### Reflected member ends
+
+Figures S7 and S21 distinguish a change in the reported end number from a change between distinct symmetry groups. The plotting programs read the joint coordinates and member connectivity. For each oriented end, they reflect both nodes in the vertical plane through pile 16 and the tower axis. A reflected end must have the same cross section and member type. The two ends of the same member remain distinct unless the reflection interchanges its nodes. Each group contains one end or a reflected pair. The rule applies to the single component comparisons in these panels. The gravity comparison uses horizontal excitation along Y.
+
+The columns `mirror_only` and `group_change` in `critical_sets.csv` and `preload.csv` distinguish the two kinds of change. The column `switches` in `preload_counts.csv` counts all changes in the reported label. The plotted count `group_changes` excludes changes within a reflected pair. The calculation preserves the original member identifiers and the stress histories.
+
+### Motion archives
+
+* `Histories/Pile_recovery.zip` contains 100 condensed support histories for 25 earthquakes, two structural axes and two stiffness families. The three pile heads and 13 profiles per family give 3900 peak comparisons. The compact table records 307 governing states.
+* `Histories/Inference.zip` contains the data for 512 response histories from 59 earthquakes. The extraction compares the arrays used in inference with the compact inputs. These cases share earthquakes with the static recovery calculations. Neither the number of arrays nor the number of recovered peaks is a count of independent observations.
+* The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes.
+
+### Contributions by depth and robustness to measurement error
+
+The full analysis produces the tables and plots below. To compute just these quantities from an existing set of complete numerical studies, run the following command. The directory after `--analysis` contains the Mechanics, Compatibility and Inference output folders. This command reads them without modifying them.
+
+```text
+python -B -X utf8 reproduce_article.py "../../Matched" --mode matched --analysis "../../Analysis" --emf
+```
+
+* `layer_moments.py` uses both bending planes of pile 16 and the section 6 m below the mudline. For each mesh and earthquake, the dynamic supports with second interfaces at 5 and 8 m supply two sets of head histories. For each history, the static 5 m and 8 m profiles act at a common time selected by one of their recovered peaks. The integration intervals end at 2, 5 and 6 m. Each integral contributes to the change in the resultant at the same section and instant. The denominator is the resultant for the 8 m profile. The three contributions and their sum are in percent. The integrals use 12 Gauss points per interval and are checked against eight points and the end forces.
+* The reference results in `Direction/Data and Code/results` contain the corresponding `layer_cases.csv`, `layer_integrals.csv` and `layer_intervals.csv`. Figure 7 uses the primary mesh. For the fixed section, rows with `peak_profile_m` equal to 8 use the peak time from the 8 m profile. The search over the full pile allows both the time and the sampled depth of the maximum to vary with the profile. The depth search evaluates vertices of the convex hull of the four head motion components because the norm of the linear recovery map is convex. Condensed supports are indexed by K and have no pile mesh. Labels P5 and P8 in the trajectory column refer to the head motions from P80d5 and P80d8. The first four rows of each head history carry translation and rotation in each bending plane at pile 16. The moment arm always extends to the fixed depth of 6 m.
+* `tolerance.py` compares sensors at 6 m and at 2.5 and 6 m. It reads the calibration limits from Inference and the continuous operator bounds from the matched Mechanics inputs. Tolerance is expressed in parts per million in `Tolerance/results/intervals.csv`. Include each left endpoint and exclude the right endpoint. The absolute floor equals the relative fraction times one tenth of the calibration scale. Rows of `branch_cases.csv` give the radius bounds in percent at zero error and at 477.475 parts per million. The latter value encloses the calibration interval from above. A lower bound at 477 parts per million checks decisions inside the interval. Empty precision entries denote cases that failed coverage. The joint indicators in `branch_events.csv` require success for all four generating depths. The two meshes repeat the same earthquakes.
+* `at_setting.csv`, `groups.csv` and `omit_evaluation_station.csv` describe the selected tolerance. The difference in percentage points is the single-channel rate minus the two-channel rate. Each omission removes all evaluation earthquakes at one station without changing the sensor choices. The row labelled None keeps every station. The equally weighted station estimate averages the differences within stations.
+* `tolerance_plot.py` draws Figure S37. The individual plotting tables are in `Tolerance/plot_data/FigS37`. The matched mode writes `Layers`, `Responses`, `Direction` and `Tolerance` below its destination. The event and station keys are preserved. `compare_pairs.py` compares keys, classifications and counts exactly and checks the remaining numerical entries with absolute and relative tolerances of 2e-8 and 2e-9 in the tabulated units.
+
+## Numerical studies and source files
+
+Keep this directory beside `Figures` and `Tables`. Each study has its own input, analysis and plotting routines. The CSV files in the adjacent Tables directory retain the numerical values used for display. The Word tables use display precision. Figure and table numbers without S refer to the main article.
+
+| Study | Supplementary sections | Figures | Tables | Basis of the calculation |
+| --- | --- | --- | --- | --- |
+| Mechanics | S1 to S4 | S1 to S9 | S1 to S8 | Archived vector plots, reference geometry, paired horizontal ground motions and elastic pile models |
+| Centrifuge | S5 | S10 to S12 | S9 and S10 | Two monotonic model tests, surface kinematics and bending measurements |
+| Inference | S6 | S13 to S17 | S11 to S15 | Simulated pile-head histories and moment envelopes for 59 earthquakes |
+| Screening | S7 | S18 to S27 | S16 to S20 | Simultaneous stresses and displacement indicators in the jacket |
+| Compatibility | S8 | S28 to S36 | S21 to S26 | Rotated responses, common head histories, interval enclosures and admissible measurements |
+| Tolerance | S8.16 | S37 | | Error range, continuous radii and station weighting |
+
+The project uses 64-bit CPython 3.12.16 on Windows. The combined `requirements.txt` lists the numerical and graphics dependencies. The individual dependency lists accompany the corresponding programs. Keep assertions enabled. Use Times New Roman for the artwork. EMF export requires Windows GDI. MATLAB R2024b is needed only to repeat the separate MATLAB calculations described below.
+
+## Running the five numerical studies separately
+
+Run these commands from the directory containing `study_all.py`. Use a short writable destination outside the extracted manuscript. The relative paths below place outputs beside the manuscript directory. Each requested study must have a new destination. The first command checks inputs and executes module tests and small examples. The second uses the supplied tables to reconstruct the figures. The third repeats the complete studies with four workers where the programs support this option.
+
+```text
+python -B -X utf8 study_all.py "../../ModuleExamples" --mode test
+python -B -X utf8 study_all.py "../../Artwork" --mode plots --emf
+python -B -X utf8 study_all.py "../../ModuleAnalysis" --mode full --workers 4 --emf
+```
+
+Omit `--emf` for numerical tables and PDF and SVG plots. The following command runs only the inference and compatibility studies.
+
+```text
+python -B -X utf8 study_all.py "../../Selected" --mode full --study Inference Compatibility --workers 4
+```
+
+The complete Mechanics calculation starts from the input files, runs for several hours and needs substantial temporary storage. Allow at least 30 GB for its outputs and scratch files. The reference machine has 64 GB of memory. Set `JACKET_WORKERS` to 1 to serialize the primary structural loop. The other studies can run separately from the supplied inputs. The `--workers` setting applies to Inference and Screening. The latter accepts up to eight workers.
+
+To repeat the MATLAB checks as part of a fresh Mechanics calculation, make the R2024b executable available as `matlab` or set the environment variable `MATLAB` to its full path. The following command includes the full Python solution.
+
+```text
+python -B -X utf8 study_all.py "../../IndependentSolver" --study Mechanics --mode full --matlab --emf
+```
+
+Without `--matlab`, Fig. S5(d) uses the supplied solver comparison. The optional calculation repeats the static and archive checks and computes nine time histories from common assembled matrices using a separate eigenvalue solver and a real state transition matrix. The test checks the time integrator and response recovery on those matrices.
+
+## Read the outputs
+
+* In the output for Mechanics, `Data and Code/production/results/main` holds the primary results, `Data and Code/results` contains the other analyses, `Data and Code/table_data` holds the tabulations and `Figures` contains the plots.
+* Centrifuge and Inference write the numerical results in `analysis` and the supplied article and supplementary artwork in `art`. The collocation solutions for the centrifuge profiles are in `collocation.csv`.
+* Screening writes its analyses under `analysis/results` and prepares plots and tables under `analysis/generated`. Compatibility writes the numerical comparisons under `analysis/results`, the tables under `analysis/Tables` and the plots under `analysis/artwork`. In plots mode these four studies each use `art`.
+* Figures S10 and S18 are editable PowerPoint diagrams. Their slide files are in the manuscript folder under `Figures/Sources`. The analysis programs reconstruct the quantitative plots. The PowerPoint drawings retain the instrument positions, member geometry and annotations separately.
+* The accompanying directories under `Figures/Sources` preserve the plotting programs. Executable copies are placed next to the data in each study. The `plot_data` folders contain the numerical series used for the artwork.
+
+## Data sources and processing
+
+* The New Zealand GeoNet programme provides the [earthquake catalogue](https://doi.org/10.21420/0S8P-TZ38) and [strong motion products](https://doi.org/10.21420/X0MD-MV58) cited under GNS Science. The programme sponsors are NHC, Earth Sciences NZ, LINZ, NEMA and MBIE. The [GeoNet data policy](https://www.geonet.org.nz/policy) identifies Earth Sciences New Zealand as the copyright holder for GeoNet content and links to [CC BY 3.0 New Zealand](https://creativecommons.org/licenses/by/3.0/nz/). The analysis selects paired horizontal records, converts accelerations to SI units and uses the channel azimuths to define the orientation of the second component. Rotated and scaled inputs and all structural responses are calculated quantities.
+* The [reference jacket and turbine files](Mechanics/Data%20and%20Code/input/reference/README.md) supply geometry, inertial properties and elastic support data. The source tables and [upstream licence](Mechanics/Data%20and%20Code/input/reference/LICENSE.txt) accompany the extracted inputs. The layered profiles reproduce prescribed static head matrices.
+* The [centrifuge input descriptions](Centrifuge/Data%20and%20Code/README.md) identify the two monotonic tests from the MIDAS archive of Huan Wang, Amin Askarinejad and Federico Pisanò. The archive is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The input files retain the measured values in model units. Interpolation to a common force, fitted profiles and model responses enter the comparison separately.
+
+## Shared inputs and independent units
+
+A ground-motion identifier denotes one earthquake. The nine calibration and 50 evaluation earthquakes retain their original roles across studies. The two horizontal components, rotations, supports, interfaces, meshes and sensor configurations share their earthquake. The 11,009 ordinates from the archived drift plots have no equivalent event pairing. They enter the classification analysis as plotted responses. M1 and M2 in the centrifuge study are separate physical tests with repeated loading and depth measurements. Pile readings in Inference and Compatibility are simulated.
+
+Each topic uses its own local input tree. A full numerical run evaluates the five topics in succession from these inputs. The Inference and Compatibility studies share the same retained histories, geometry and soil profiles. The Compatibility calculations also start from the indicated directional response and interval tables. Rebuilding the histories and interval enclosures is part of Mechanics. The optional data checks described in the study guides connect these calculations. Changing the model or the record selection requires regenerating those inputs before using the downstream studies.
+
+### Check shared inputs
+
+The following commands start in the directory containing `study_all.py`. The first checks the retained event metadata, motion files, reference geometry, soil parameters and the shared records used by Inference and Compatibility. It compares the 769 sets of soil moduli with the unrounded profile table. The second also checks 52 response and interval inputs and two tables of depth bounds against the output of a complete Mechanics run. For compressed CSV files it compares the uncompressed contents. These equality tests detect changes in the supplied data or in recalculated files. They assume the same numerical libraries and output formatting. Use the extraction command in the Inference guide to compare the 59 sets of retained responses with the full histories.
+
+```text
+python -B -X utf8 compare_studies.py
+python -B -X utf8 compare_studies.py --mechanics "../../ModuleAnalysis/Mechanics/Data and Code"
+```
+
+See [Mechanics](Mechanics/README.md), [Centrifuge](Centrifuge/Data%20and%20Code/README.md), [Inference](Inference/Data%20and%20Code/README.md), [Screening](Screening/Data%20and%20Code/README.md) and [Compatibility](Compatibility/Data%20and%20Code/README.md) for individual commands, units, data types and numerical criteria.

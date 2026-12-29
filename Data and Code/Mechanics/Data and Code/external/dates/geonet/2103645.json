@@ -1,0 +1,19 @@
+{
+  "event": "2103645",
+  "date": "2003-08-21",
+  "magnitude": "7.09999999999999964",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/2103645.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/2103645.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "0e647b5d3dca5c4a7e31d6686e472c320e0d92211a20b5a3296b5d753393e9ec",
+  "station": "MANS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "1710.400",
+  "distance_km": "51",
+  "member": "2103645/Filtered_time_series/2103645_NZ_MANS_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0x8ee2e2e4",
+  "sha256": "62701da0c1d528b1326ce903850a44dc1b685bab255800d3723d74851aa1f2e0",
+  "nbytes": 4166970
+}

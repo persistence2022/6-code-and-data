@@ -1,0 +1,33 @@
+﻿unit,at_6_m,pair,count
+Cases,Both,Both,139
+Cases,Both,P only,25
+Cases,Both,C only,0
+Cases,Both,Neither,0
+Cases,P only,Both,0
+Cases,P only,P only,12
+Cases,P only,C only,0
+Cases,P only,Neither,0
+Cases,C only,Both,2
+Cases,C only,P only,2
+Cases,C only,C only,12
+Cases,C only,Neither,7
+Cases,Neither,Both,0
+Cases,Neither,P only,0
+Cases,Neither,C only,0
+Cases,Neither,Neither,1
+Events,Both,Both,20
+Events,Both,P only,16
+Events,Both,C only,0
+Events,Both,Neither,0
+Events,P only,Both,0
+Events,P only,P only,8
+Events,P only,C only,0
+Events,P only,Neither,0
+Events,C only,Both,0
+Events,C only,P only,1
+Events,C only,C only,0
+Events,C only,Neither,4
+Events,Neither,Both,0
+Events,Neither,P only,0
+Events,Neither,C only,0
+Events,Neither,Neither,1

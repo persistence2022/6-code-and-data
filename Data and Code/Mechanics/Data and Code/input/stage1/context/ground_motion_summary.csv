@@ -1,0 +1,51 @@
+row,event,year,station,pga_g,sa_g,field
+1,Northridge-01,1994,Rinaldi Receiving Sta,0.87,0.11,NF
+2,Kobe_ Japan,1995,Tadoka,0.30,0.05,FF
+3,Gulf of Aqaba,1995,Eilat,0.09,0.02,FF
+4,Kocaeli_ Turkey,1999,Hava Alani,0.09,0.04,FF
+5,Chi-Chi_ Taiwan,1999,TAP087,0.05,0.05,FF
+6,Chi-Chi_ Taiwan,1999,TCU017,0.08,0.10,FF
+7,Duzce_ Turkey,1999,Duzce,0.40,0.14,NF
+8,Sitka_ Alaska,1972,Sitka Observatory,0.10,0.01,FF
+9,St Elias_ Alaska,1979,Yakutat,0.08,0.09,FF
+10,Hector Mine,1999,San Bernardino - E & Hospitality,0.06,0.07,FF
+11,Hector Mine,1999,San Bernardino - Fire Sta. #10,0.04,0.07,FF
+12,Denali_ Alaska,2002,Carlo (temp),0.10,0.02,FF
+13,Chi-Chi_ Taiwan-03,1999,TCU141,0.05,0.03,FF
+14,Chi-Chi_ Taiwan-04,1999,CHY029,0.07,0.07,FF
+15,Chi-Chi_ Taiwan-06,1999,CHY024,0.14,0.01,FF
+16,Taiwan SMART1(40),1986,SMART1 I04,0.18,0.02,FF
+17,Taiwan SMART1(45),1986,SMART1 I11,0.11,0.05,FF
+18,Cape Mendocino,1992,Loleta Fire Station,0.27,0.10,FF
+19,Chi-Chi_ Taiwan-03,1999,CHY002,0.05,0.07,FF
+20,Chi-Chi_ Taiwan-04,1999,CHY006,0.11,0.08,FF
+21,Chi-Chi_ Taiwan-05,1999,CHY002,0.21,0.01,FF
+22,Chi-Chi_ Taiwan-06,1999,CHY002,0.21,0.02,FF
+23,Tottori_ Japan,2000,TTR006,0.31,0.05,FF
+24,San Simeon_ CA,2003,Templeton - 1-story Hospital,0.44,0.06,NF
+25,Bam_ Iran,2003,Bam,0.81,0.10,NF
+26,Niigata_ Japan,2004,NIG017,0.48,0.07,FF
+27,L'Aquila_ Italy,2009,L'Aquila - Parking,0.34,0.02,NF
+28,Chuetsu-oki_ Japan,2007,Kashiwazaki NPP_ Service Hall Array 2.4 m depth,0.35,0.09,FF
+29,Iwate_ Japan,2008,AKTH16,0.11,0.03,FF
+30,Iwate_ Japan,2008,MYG004,0.75,0.16,FF
+31,El Mayor-Cucapah_ Mexico,2010,San Jacinto - CDF Fire Station,0.03,0.02,FF
+32,El Mayor-Cucapah_ Mexico,2010,Calipatria Fire Station,0.07,0.09,FF
+33,Darfield_ New Zealand,2010,Shirley Library,0.17,0.10,FF
+34,Darfield_ New Zealand,2010,Styx Mill Transfer Station,0.18,0.06,FF
+35,Christchurch_ New Zealand,2011,Shirley Library,0.32,0.13,NF
+36,Imperial Valley-06,1979,El Centro Array #5,0.53,0.10,NF
+37,Victoria_ Mexico,1980,Chihuahua,0.15,0.08,FF
+38,Trinidad,1980,Rio Dell Overpass - FF,0.06,0.01,FF
+39,Irpinia_ Italy-01,1980,Sturno (STN),0.23,0.04,FF
+40,Westmorland,1981,Parachute Test Site,0.23,0.10,FF
+41,Coalinga-01,1983,Cantua Creek School,0.23,0.04,FF
+42,Nahanni_ Canada,1985,Site 1,1.11,0.04,NF
+43,Chalfant Valley-01,1986,Zack Brothers Ranch,0.27,0.02,NF
+44,Chalfant Valley-02,1986,Zack Brothers Ranch,0.45,0.02,NF
+45,San Salvador,1986,National Geografical Inst,0.40,0.05,NF
+46,Superstition Hills-02,1987,El Centro Imp. Co. Cent,0.36,0.06,FF
+47,Loma Prieta,1989,Hollister - South & Pine,0.37,0.07,FF
+48,Erzican_ Turkey,1992,Erzincan,0.39,0.09,NF
+49,Landers,1992,Covina - W Badillo,0.07,0.07,FF
+50,Landers,1992,West Covina - S Orange Ave,0.05,0.04,FF

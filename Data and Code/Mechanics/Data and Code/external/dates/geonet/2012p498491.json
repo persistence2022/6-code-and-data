@@ -1,0 +1,19 @@
+{
+  "event": "2012p498491",
+  "date": "2012-07-03",
+  "magnitude": "6.18402985100000002",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2012/2012p498491.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2012/2012p498491.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "1f8fc376ebb776167c535499e9fd807f2444805a3ad22df8123a7ced4be09028",
+  "station": "FXBS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "813.864",
+  "distance_km": "132",
+  "member": "2012p498491/Filtered_time_series/2012p498491_NZ_FXBS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xad882649",
+  "sha256": "ae43f43a318aaa299b762d84c55360e6aff94123a1a9547edeba2d39e58dae67",
+  "nbytes": 3035814
+}

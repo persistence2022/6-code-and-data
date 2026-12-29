@@ -1,0 +1,101 @@
+﻿mesh_m,group,station,event,single,pair,gain,loss
+0.25,dates,FXBS,2012p498491,Both,Both,0,0
+0.25,dates,GDLC,3366146,Both,Both,0,0
+0.25,dates,GISS,2839343,Both,Both,0,0
+0.25,dates,GKBS,3612641,C only,Neither,0,0
+0.25,dates,GODS,3528839,Both,Both,0,0
+0.25,dates,HAZ,3499092,C only,Neither,0,0
+0.25,dates,HVSC,3468575,Both,Both,0,0
+0.25,dates,HVSC,3631380,Both,P only,0,1
+0.25,dates,KIKS,1515717,C only,Neither,0,0
+0.25,dates,MANS,2103645,Both,P only,0,1
+0.25,dates,MSZS,1635267,P only,P only,0,0
+0.25,dates,MSZS,1825324,Both,P only,0,1
+0.25,dates,NSBS,2808298,Both,Both,0,0
+0.25,dates,QTPS,2026p530771,Both,Both,0,0
+0.25,dates,RRKS,2326055,Both,Both,0,0
+0.25,evaluation,ECLS,2020p198433,Both,Both,0,0
+0.25,evaluation,ECLS,2021p254914,Both,Both,0,0
+0.25,evaluation,EKTS,2022p030948,P only,P only,0,0
+0.25,evaluation,FXBS,2020p391429,Both,P only,0,1
+0.25,evaluation,FXBS,2023p122368,Both,P only,0,1
+0.25,evaluation,HBHS,2019p882948,Both,Both,0,0
+0.25,evaluation,ORPS,2025p506857,Both,P only,0,1
+0.25,evaluation,PKGZ,2024p897079,Both,Both,0,0
+0.25,evaluation,PNRS,2021p794366,P only,P only,0,0
+0.25,evaluation,PYZ,2025p224518,Both,Both,0,0
+0.25,evaluation,RPZ,2023p707798,Both,P only,0,1
+0.25,evaluation,SCTS,2020p475488,Both,P only,0,1
+0.25,evaluation,TBAS,2021p169083,Both,Both,0,0
+0.25,evaluation,TCW,2022p714540,Both,P only,0,1
+0.25,evaluation,TSZ,2018p816466,Both,P only,0,1
+0.25,evaluation,WBFS,2023p310616,P only,P only,0,0
+0.25,new,APPS,2026p866048,P only,P only,0,0
+0.25,new,ARKS,2354133,Both,P only,0,1
+0.25,new,DAVS,2016p981371,Both,Both,0,0
+0.25,new,GRZ,2026p336037,C only,P only,0,0
+0.25,new,KAFS,2266243,Both,Both,0,0
+0.25,new,KFHS,1894490,P only,P only,0,0
+0.25,new,KUZ,2472801,C only,Neither,0,0
+0.25,new,LPOC,2012p392201,Both,P only,0,1
+0.25,new,MCAS,2022p816171,Both,Both,0,0
+0.25,new,MTHZ,2012p783751,Both,P only,0,1
+0.25,new,NCHS,2958743,P only,P only,0,0
+0.25,new,NGHS,1803016,Both,Both,0,0
+0.25,new,OTKS,2376455,Both,P only,0,1
+0.25,new,TRMS,2025p074148,Both,P only,0,1
+0.25,new,TUWZ,2020p092995,Neither,Neither,0,0
+0.25,new,URZ,1874833,Both,P only,0,1
+0.25,new,WAIS,2022p901216,Both,Both,0,0
+0.25,new,WCDS,1612426,P only,P only,0,0
+0.25,new,WNKS,2024p753169,Both,Both,0,0
+0.5,dates,FXBS,2012p498491,Both,Both,0,0
+0.5,dates,GDLC,3366146,Both,Both,0,0
+0.5,dates,GISS,2839343,Both,Both,0,0
+0.5,dates,GKBS,3612641,C only,Neither,0,0
+0.5,dates,GODS,3528839,Both,Both,0,0
+0.5,dates,HAZ,3499092,C only,Neither,0,0
+0.5,dates,HVSC,3468575,Both,Both,0,0
+0.5,dates,HVSC,3631380,Both,P only,0,1
+0.5,dates,KIKS,1515717,C only,Neither,0,0
+0.5,dates,MANS,2103645,Both,P only,0,1
+0.5,dates,MSZS,1635267,P only,P only,0,0
+0.5,dates,MSZS,1825324,Both,P only,0,1
+0.5,dates,NSBS,2808298,Both,Both,0,0
+0.5,dates,QTPS,2026p530771,Both,Both,0,0
+0.5,dates,RRKS,2326055,Both,Both,0,0
+0.5,evaluation,ECLS,2020p198433,Both,Both,0,0
+0.5,evaluation,ECLS,2021p254914,Both,Both,0,0
+0.5,evaluation,EKTS,2022p030948,P only,P only,0,0
+0.5,evaluation,FXBS,2020p391429,Both,P only,0,1
+0.5,evaluation,FXBS,2023p122368,Both,P only,0,1
+0.5,evaluation,HBHS,2019p882948,Both,Both,0,0
+0.5,evaluation,ORPS,2025p506857,Both,P only,0,1
+0.5,evaluation,PKGZ,2024p897079,Both,Both,0,0
+0.5,evaluation,PNRS,2021p794366,P only,P only,0,0
+0.5,evaluation,PYZ,2025p224518,Both,Both,0,0
+0.5,evaluation,RPZ,2023p707798,Both,P only,0,1
+0.5,evaluation,SCTS,2020p475488,Both,P only,0,1
+0.5,evaluation,TBAS,2021p169083,Both,Both,0,0
+0.5,evaluation,TCW,2022p714540,Both,P only,0,1
+0.5,evaluation,TSZ,2018p816466,Both,P only,0,1
+0.5,evaluation,WBFS,2023p310616,P only,P only,0,0
+0.5,new,APPS,2026p866048,P only,P only,0,0
+0.5,new,ARKS,2354133,Both,P only,0,1
+0.5,new,DAVS,2016p981371,Both,Both,0,0
+0.5,new,GRZ,2026p336037,C only,P only,0,0
+0.5,new,KAFS,2266243,Both,Both,0,0
+0.5,new,KFHS,1894490,P only,P only,0,0
+0.5,new,KUZ,2472801,C only,Neither,0,0
+0.5,new,LPOC,2012p392201,Both,P only,0,1
+0.5,new,MCAS,2022p816171,Both,Both,0,0
+0.5,new,MTHZ,2012p783751,Both,P only,0,1
+0.5,new,NCHS,2958743,P only,P only,0,0
+0.5,new,NGHS,1803016,Both,Both,0,0
+0.5,new,OTKS,2376455,Both,P only,0,1
+0.5,new,TRMS,2025p074148,Both,P only,0,1
+0.5,new,TUWZ,2020p092995,Neither,Neither,0,0
+0.5,new,URZ,1874833,Both,P only,0,1
+0.5,new,WAIS,2022p901216,Both,Both,0,0
+0.5,new,WCDS,1612426,P only,P only,0,0
+0.5,new,WNKS,2024p753169,Both,Both,0,0

@@ -1,0 +1,19 @@
+{
+  "event": "3124785",
+  "date": "2009-07-15",
+  "magnitude": "7.79999999999999982",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/3124785.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/3124785.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "1290aede1da6ab114af0762b729534f73574984cd7d97608f3fea9e8e5a9bcee",
+  "station": "RRKS",
+  "location": "20",
+  "rank": 2,
+  "pga1_mm_s2": "1471.597",
+  "distance_km": "80",
+  "member": "3124785/Filtered_time_series/3124785_NZ_RRKS_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0x42c368a8",
+  "sha256": "36899c92ea49d00fb313b54aa6060e078674e49f2c0239a43f8177e3623a1cce",
+  "nbytes": 7955665
+}

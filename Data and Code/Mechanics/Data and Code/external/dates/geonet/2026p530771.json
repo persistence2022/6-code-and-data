@@ -1,0 +1,19 @@
+{
+  "event": "2026p530771",
+  "date": "2026-07-16",
+  "magnitude": "6.329876576403882",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2026/2026p530771.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2026/2026p530771.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "697cb195c9984d4bc1750db7fb2532fb409c4fc0e2bd881caebc40a883bf78ec",
+  "station": "QTPS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "882.734",
+  "distance_km": "85",
+  "member": "2026p530771/Filtered_time_series/2026p530771_NZ_QTPS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x32d9919d",
+  "sha256": "61fcc17afb3ec3163c76ee4af12edf7c977f1e8797e7ce45861ea805c72dd079",
+  "nbytes": 7564536
+}

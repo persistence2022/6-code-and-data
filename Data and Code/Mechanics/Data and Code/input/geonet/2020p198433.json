@@ -1,0 +1,19 @@
+{
+  "event": "2020p198433",
+  "date": "2020-03-14",
+  "magnitude": "5.9899275",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2020/2020p198433.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2020/2020p198433.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "788aea242c8be69f2287345394e32f3b870e26e65beb865bbe933279936ce4c5",
+  "station": "ECLS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "52.242",
+  "distance_km": "169",
+  "member": "2020p198433/Filtered_time_series/2020p198433_NZ_ECLS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x35843363",
+  "sha256": "171b70dd22fada549c3da4e991af38c039469cd8f61eb372f87334a537f1468b",
+  "nbytes": 7634588
+}

@@ -1,0 +1,20 @@
+{
+  "event": "2839343",
+  "date": "2007-12-20",
+  "magnitude": "6.70000000000000018",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/2839343.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/2839343.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "222018d0c0cc3c9b1c77043549695a63822bbfe21928c4965ee1bc75ea29d927",
+  "station": "GISS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "2823.469",
+  "distance_km": "51",
+  "member": "2839343/Filtered_time_series/2839343_NZ_GISS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x484c609b",
+  "sha256": "76ef12730113618ee51a465f75b46c4211f9bc4ad1a330d546f5ee7d9804c8fb",
+  "nbytes": 2690188,
+  "recovery": "member CRC + both sizes"
+}

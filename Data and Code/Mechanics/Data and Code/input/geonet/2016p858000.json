@@ -1,0 +1,19 @@
+{
+  "event": "2016p858000",
+  "date": "2016-11-13",
+  "magnitude": "7.820379733",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2016/2016p858000.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2016/2016p858000.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "ffaa58478123a35c38fe0889c7cd17a63e721fedcc887dca4b72a09a02ea591f",
+  "station": "WTMC",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "9179.659",
+  "distance_km": "9",
+  "member": "2016p858000/Filtered_time_series/2016p858000_NZ_WTMC_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0xabe48d25",
+  "sha256": "daadeadd37fd0db604cc7143af5eb4f985537441e2dc28056665590a1eb69d03",
+  "nbytes": 9738751
+}

@@ -1,0 +1,8 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T01:44:46 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+1597193,2000-08-08T10:31:19,50,Mw,5.3,NZ,TPPS,20,-38.686,176.067,380,55,75.435,89.859,123.774,0.769,0.916,1.262,0.420,0.481,0.667,0.996,2.617,3.925,0.353,0.676,0.592,0.072,0.075,0.145,Taupo Police Station
+1597193,2000-08-08T10:31:19,50,Mw,5.3,NZ,NGHS,20,-39.486,176.915,70,66,94.355,179.590,230.290,0.962,1.831,2.347,0.726,1.356,1.047,2.824,7.445,8.647,0.543,1.531,1.094,0.073,0.117,0.160,Napier Girls High School
+1597193,2000-08-08T10:31:19,50,Mw,5.3,NZ,WCDS,20,-39.934,175.048,9,136,52.697,100.741,109.510,0.537,1.027,1.116,0.267,0.752,0.874,1.917,3.039,2.849,0.226,0.693,0.738,0.023,0.091,0.064,Wanganui Civil Defence Store

@@ -1,0 +1,8 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T15:07:48 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2017p795065,2017-10-22T04:10:59,8,M,5.6,NZ,LOKS,20,-42.012,173.482,1609,38,91.463,,,0.932,,,0.365,,,2.274,,,0.364,,,0.033,,,Mount Lookout
+2017p795065,2017-10-22T04:10:59,8,M,5.6,NZ,TCW,20,-41.210,174.276,197,144,4.526,10.430,9.023,0.046,0.106,0.092,0.037,0.088,0.062,0.089,0.254,0.256,0.070,0.091,0.050,0.006,0.014,0.007,Tory Channel
+2017p795065,2017-10-22T04:10:59,8,M,5.6,NZ,DUWZ,20,-40.802,173.922,484,177,4.209,7.697,6.836,0.043,0.078,0.070,0.042,0.124,0.066,0.084,0.129,0.136,0.083,0.190,0.102,0.004,0.016,0.009,D'Urville Island

@@ -1,0 +1,32 @@
+{
+  "EI_MN_m2": 105886.34955415454,
+  "GA_s_MN": 18722.66350180962,
+  "K80": [
+    [
+      1032.3852158253567,
+      4096.0
+    ],
+    [
+      4096.0,
+      29329.649615980823
+    ]
+  ],
+  "length_m": 65,
+  "first_boundary_m": 2,
+  "signal_pile": 16,
+  "target_piles": [
+    17,
+    18
+  ],
+  "depths_m": [
+    2.5,
+    6,
+    19.5,
+    20
+  ],
+  "section_step_m": 0.5,
+  "static_section_step_m": 0.125,
+  "interface_start_m": 5,
+  "interface_end_m": 8,
+  "intervals": 768
+}

@@ -1,0 +1,19 @@
+{
+  "event": "2022p714540",
+  "date": "2022-09-22",
+  "magnitude": "5.787389653",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2022/2022p714540.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2022/2022p714540.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "b239135b5b4eda784ef0da857b5d6bedafc3e8bedd65ad8477510c9d50b723e6",
+  "station": "TCW",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "484.625",
+  "distance_km": "45",
+  "member": "2022p714540/Filtered_time_series/2022p714540_NZ_TCW_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xfe9e27a4",
+  "sha256": "c830714ad54faf1b3ab4d32c7f9216642d87948c6e2db02526469652cfa9fc83",
+  "nbytes": 5657835
+}

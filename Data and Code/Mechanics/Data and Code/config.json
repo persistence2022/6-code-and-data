@@ -1,0 +1,74 @@
+{
+  "title": "When does foundation equivalence preserve local demand in jacket-supported offshore wind turbines?",
+  "seed": 20261222,
+  "bootstrap": 5000,
+  "gravity": 9.80665,
+  "nominal_MPa": 355,
+  "levels_g": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.5
+  ],
+  "damping": 0.02,
+  "subframes": 2,
+  "tower_split": 1,
+  "pile_steps_m": 2,
+  "cut_hz": 110,
+  "tail_s": 30,
+  "units": "SI",
+  "supported": [
+    "Fix",
+    "Head",
+    "K75",
+    "K80",
+    "P75d5",
+    "P75d8",
+    "P80d5",
+    "P80d8"
+  ],
+  "primary": [
+    "Fix",
+    "Head",
+    "K80",
+    "P80d5",
+    "P80d8"
+  ],
+  "pilot": [
+    "2013p124917",
+    "2013p543824",
+    "2013p944608",
+    "2014p051675"
+  ],
+  "main_direction": "Y",
+  "cpu_blas": 2,
+  "worker_count": 4,
+  "block": 8192,
+  "blade_kg": 65250,
+  "top_mass_factor": 1,
+  "bounds_pct": [
+    0,
+    0.5,
+    1,
+    2,
+    5
+  ],
+  "review_pct": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "review_parameter": 10,
+  "profile_grid_m": 0.25,
+  "output_step_m": 0.125,
+  "obs_depth_m": 6,
+  "check_seeds": [
+    "2013p543824",
+    "2014p051675",
+    "2016p858000"
+  ],
+  "eq_year_cut": 2018
+}

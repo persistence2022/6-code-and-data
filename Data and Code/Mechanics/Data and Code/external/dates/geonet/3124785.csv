@@ -1,0 +1,12 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T03:28:39 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,MANS,20,-45.521,167.278,260,60,253.478,378.223,415.231,2.584,3.855,4.233,3.680,4.286,7.390,5.500,6.758,8.170,3.869,2.352,6.611,1.111,1.473,1.712,Manapouri Power Station
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,RRKS,20,-46.147,167.473,59,80,680.012,1471.597,1098.089,6.932,15.001,11.194,4.739,7.637,7.154,11.028,28.518,23.195,5.221,8.293,11.777,1.410,3.234,3.091,Rarakau
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,TAFS,20,-45.417,167.719,221,97,336.368,895.653,736.062,3.429,9.130,7.503,7.820,29.130,25.810,5.892,14.032,15.585,12.372,20.739,23.356,2.609,17.893,27.986,Te Anau Fire Station
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,WHZ,20,-45.892,167.947,345,106,,7484.112,2.895,,76.291,0.030,,-100.000,0.017,,307291.632,0.035,,286267.895,0.014,,236355.871,0.002,Wether Hill Road
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,MLZ,20,-45.367,168.118,594,127,129.564,227.483,191.160,1.321,2.319,1.949,4.340,4.514,3.792,3.251,5.457,4.426,1.943,2.665,3.233,2.396,2.367,2.059,Mavora Lakes
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,ICCS,20,-46.412,168.347,23,153,111.273,255.460,237.140,1.134,2.604,2.417,2.231,5.247,5.307,3.451,4.988,5.678,2.742,4.834,8.452,0.670,3.044,2.540,Invercargill City Council
+3124785,2009-07-15T09:22:29,12,Mw,7.8,NZ,TUZ,20,-45.954,169.631,110,237,41.464,42.092,40.066,0.423,0.429,0.408,1.193,1.132,1.129,0.937,1.117,0.900,0.997,0.837,0.855,0.461,0.287,0.562,Tuapeka

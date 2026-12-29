@@ -1,0 +1,19 @@
+{
+  "event": "2021p254914",
+  "date": "2021-04-05",
+  "magnitude": "6.013555169",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2021/2021p254914.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2021/2021p254914.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "5cb1a3a1c664a595a328298abcb235d87d8299c6ed9b2b8e3dfad77e748637ed",
+  "station": "ECLS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "90.452",
+  "distance_km": "105",
+  "member": "2021p254914/Filtered_time_series/2021p254914_NZ_ECLS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x427f1cd2",
+  "sha256": "d50a5d1f877e5d0015c426b09049ca4607fdbf51306709ca7f52ce89689a8716",
+  "nbytes": 7601910
+}

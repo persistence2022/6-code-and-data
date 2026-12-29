@@ -1,0 +1,7 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T07:10:25 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2016p661332,2016-09-01T16:37:55,22,M,7.1,NZ,KUZ,20,-36.745,175.721,76,339,11.987,12.518,8.925,0.122,0.128,0.091,0.286,0.238,0.186,0.299,0.496,0.203,0.190,0.178,0.131,0.149,0.105,0.107,Kuaotunu
+2016p661332,2016-09-01T16:37:55,22,M,7.1,NZ,WEL,20,-41.284,174.768,138,629,16.998,36.007,47.662,0.173,0.367,0.486,0.192,0.234,0.295,0.264,0.542,1.172,0.116,0.240,0.395,0.101,0.082,0.106,Wellington

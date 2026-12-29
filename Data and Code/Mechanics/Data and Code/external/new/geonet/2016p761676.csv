@@ -1,0 +1,9 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T09:16:21 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2016p761676,2016-10-08T19:41:16,7,M,5.7,NZ,WMGZ,20,-37.819,178.415,190,90,45.392,115.061,136.980,0.463,1.173,1.396,0.362,0.840,0.839,1.841,3.496,4.315,0.437,0.742,1.110,0.055,0.147,0.145,Waiomatatini Station
+2016p761676,2016-10-08T19:41:16,7,M,5.7,NZ,PKGZ,20,-37.866,178.081,405,111,84.665,146.131,201.115,0.863,1.490,2.050,0.334,1.217,1.195,1.771,3.063,3.928,0.318,0.805,1.052,0.063,0.143,0.124,Pakihiroa
+2016p761676,2016-10-08T19:41:16,7,M,5.7,NZ,KUZ,20,-36.745,175.721,76,287,1.107,1.504,1.176,0.011,0.015,0.012,0.013,0.013,0.009,0.024,0.050,0.030,0.008,0.014,0.009,0.008,0.005,0.005,Kuaotunu
+2016p761676,2016-10-08T19:41:16,7,M,5.7,NZ,WEL,20,-41.284,174.768,138,584,1.832,3.712,5.096,0.019,0.038,0.052,0.012,0.023,0.028,0.043,0.112,0.160,0.013,0.018,0.019,0.008,0.007,0.006,Wellington

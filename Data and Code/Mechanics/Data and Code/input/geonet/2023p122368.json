@@ -1,0 +1,19 @@
+{
+  "event": "2023p122368",
+  "date": "2023-02-15",
+  "magnitude": "5.976956766",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2023/2023p122368.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2023/2023p122368.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "73704241e3f80f52aa460f94798ba525fcbaba66f5162ceb2c49e72e567fe9e6",
+  "station": "FXBS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "746.358",
+  "distance_km": "55",
+  "member": "2023p122368/Filtered_time_series/2023p122368_NZ_FXBS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xf3946752",
+  "sha256": "b0319904645e646404ec2a2bef59d18514b19b99226bdba0a36b9b384de5cae9",
+  "nbytes": 7537953
+}

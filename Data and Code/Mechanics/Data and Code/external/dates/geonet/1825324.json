@@ -1,0 +1,19 @@
+{
+  "event": "1825324",
+  "date": "2001-12-07",
+  "magnitude": "5.79999999999999982",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/1825324.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/1825324.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "c2ab52b35e674befe780965ed587a7044b5db274594abb418675dc4b4cb6f29f",
+  "station": "MSZS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "114.912",
+  "distance_km": "82",
+  "member": "1825324/Filtered_time_series/1825324_NZ_MSZS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xa31e9876",
+  "sha256": "9d032a1775b2dc550f6f4edb16dfc417d1aac28d13cccccaf856964a253b0926",
+  "nbytes": 1394566
+}

@@ -1,0 +1,16 @@
+﻿sample,count
+initial events,25
+development events,9
+holdout events,16
+additional events,15
+new sites,19
+total events,59
+stations,51
+initial support models,8
+additional support models,5
+initial profiles,26
+dense profiles,769
+observation depths,41
+plotted drifts,11009
+single depths,4
+pairs of depths,6

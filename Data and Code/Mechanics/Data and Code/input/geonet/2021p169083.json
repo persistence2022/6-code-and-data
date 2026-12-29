@@ -1,0 +1,19 @@
+{
+  "event": "2021p169083",
+  "date": "2021-03-04",
+  "magnitude": "7.235519568",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2021/2021p169083.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2021/2021p169083.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "d000355292b1512dc6a03242887e48eb7c64223484256a759ebc34dcc6ff6947",
+  "station": "TBAS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "693.207",
+  "distance_km": "181",
+  "member": "2021p169083/Filtered_time_series/2021p169083_NZ_TBAS_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0xf95ae115",
+  "sha256": "0851d63c99381f0e91f3f78b76898d342e83627442581833bc64275e9328327c",
+  "nbytes": 9951828
+}

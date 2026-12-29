@@ -1,0 +1,19 @@
+{
+  "event": "3528839",
+  "date": "2011-06-13",
+  "magnitude": "6.00000000000000000",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/3528839.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/3528839.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "d76f97e1df394f4ed1e7619bdff2acacbfe8a498b07f1a1371275071520889bc",
+  "station": "GODS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "20980.514",
+  "distance_km": "3",
+  "member": "3528839/Filtered_time_series/3528839_NZ_GODS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x1d17032f",
+  "sha256": "8ee6f8e257aeceea9a5664ec012c068e7a74e9086fe89bfbfbf851a5d16c5f98",
+  "nbytes": 5517578
+}

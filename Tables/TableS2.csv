@@ -1,0 +1,9 @@
+﻿axis,state,set,groups,local,joint,upper,no_miss_local,no_miss_joint,worst_no_miss
+X,DS2,All,45,10,14,46,23,24,47
+X,DS2,Full,2,0,0,0,0,0,0
+X,DS3,All,45,3,4,44,4,6,45
+X,DS3,Full,2,0,0,0,0,0,0
+Y,DS2,All,45,14,14,46,23,23,47
+Y,DS2,Full,12,5,5,6,8,9,9
+Y,DS3,All,45,5,6,46,9,9,48
+Y,DS3,Full,12,0,0,0,0,0,0

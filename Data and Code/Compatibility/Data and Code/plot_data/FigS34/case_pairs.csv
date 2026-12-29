@@ -1,0 +1,401 @@
+﻿mesh_m,group,station,event,b_m,single,pair,gain,loss
+0.25,dates,FXBS,2012p498491,5,Both,Both,0,0
+0.25,dates,FXBS,2012p498491,6,Both,Both,0,0
+0.25,dates,FXBS,2012p498491,7,Both,Both,0,0
+0.25,dates,FXBS,2012p498491,8,Both,Both,0,0
+0.25,dates,GDLC,3366146,5,Both,Both,0,0
+0.25,dates,GDLC,3366146,6,Both,Both,0,0
+0.25,dates,GDLC,3366146,7,Both,Both,0,0
+0.25,dates,GDLC,3366146,8,Both,Both,0,0
+0.25,dates,GISS,2839343,5,Both,Both,0,0
+0.25,dates,GISS,2839343,6,Both,Both,0,0
+0.25,dates,GISS,2839343,7,Both,Both,0,0
+0.25,dates,GISS,2839343,8,Both,Both,0,0
+0.25,dates,GKBS,3612641,5,C only,Neither,0,0
+0.25,dates,GKBS,3612641,6,C only,C only,0,0
+0.25,dates,GKBS,3612641,7,C only,C only,0,0
+0.25,dates,GKBS,3612641,8,C only,Neither,0,0
+0.25,dates,GODS,3528839,5,Both,Both,0,0
+0.25,dates,GODS,3528839,6,Both,Both,0,0
+0.25,dates,GODS,3528839,7,Both,Both,0,0
+0.25,dates,GODS,3528839,8,Both,Both,0,0
+0.25,dates,HAZ,3499092,5,C only,Neither,0,0
+0.25,dates,HAZ,3499092,6,C only,C only,0,0
+0.25,dates,HAZ,3499092,7,C only,C only,0,0
+0.25,dates,HAZ,3499092,8,C only,C only,0,0
+0.25,dates,HVSC,3468575,5,Both,Both,0,0
+0.25,dates,HVSC,3468575,6,Both,Both,0,0
+0.25,dates,HVSC,3468575,7,Both,Both,0,0
+0.25,dates,HVSC,3468575,8,Both,Both,0,0
+0.25,dates,HVSC,3631380,5,Both,P only,0,1
+0.25,dates,HVSC,3631380,6,Both,Both,0,0
+0.25,dates,HVSC,3631380,7,Both,Both,0,0
+0.25,dates,HVSC,3631380,8,Both,Both,0,0
+0.25,dates,KIKS,1515717,5,C only,Neither,0,0
+0.25,dates,KIKS,1515717,6,C only,C only,0,0
+0.25,dates,KIKS,1515717,7,C only,C only,0,0
+0.25,dates,KIKS,1515717,8,C only,C only,0,0
+0.25,dates,MANS,2103645,5,Both,P only,0,1
+0.25,dates,MANS,2103645,6,Both,P only,0,1
+0.25,dates,MANS,2103645,7,Both,Both,0,0
+0.25,dates,MANS,2103645,8,Both,Both,0,0
+0.25,dates,MSZS,1635267,5,Both,Both,0,0
+0.25,dates,MSZS,1635267,6,Both,Both,0,0
+0.25,dates,MSZS,1635267,7,Both,Both,0,0
+0.25,dates,MSZS,1635267,8,P only,P only,0,0
+0.25,dates,MSZS,1825324,5,Both,P only,0,1
+0.25,dates,MSZS,1825324,6,Both,Both,0,0
+0.25,dates,MSZS,1825324,7,Both,Both,0,0
+0.25,dates,MSZS,1825324,8,Both,Both,0,0
+0.25,dates,NSBS,2808298,5,Both,Both,0,0
+0.25,dates,NSBS,2808298,6,Both,Both,0,0
+0.25,dates,NSBS,2808298,7,Both,Both,0,0
+0.25,dates,NSBS,2808298,8,Both,Both,0,0
+0.25,dates,QTPS,2026p530771,5,Both,Both,0,0
+0.25,dates,QTPS,2026p530771,6,Both,Both,0,0
+0.25,dates,QTPS,2026p530771,7,Both,Both,0,0
+0.25,dates,QTPS,2026p530771,8,Both,Both,0,0
+0.25,dates,RRKS,2326055,5,Both,Both,0,0
+0.25,dates,RRKS,2326055,6,Both,Both,0,0
+0.25,dates,RRKS,2326055,7,Both,Both,0,0
+0.25,dates,RRKS,2326055,8,Both,Both,0,0
+0.25,evaluation,ECLS,2020p198433,5,Both,Both,0,0
+0.25,evaluation,ECLS,2020p198433,6,Both,Both,0,0
+0.25,evaluation,ECLS,2020p198433,7,Both,Both,0,0
+0.25,evaluation,ECLS,2020p198433,8,Both,Both,0,0
+0.25,evaluation,ECLS,2021p254914,5,Both,Both,0,0
+0.25,evaluation,ECLS,2021p254914,6,Both,Both,0,0
+0.25,evaluation,ECLS,2021p254914,7,Both,Both,0,0
+0.25,evaluation,ECLS,2021p254914,8,Both,Both,0,0
+0.25,evaluation,EKTS,2022p030948,5,Both,P only,0,1
+0.25,evaluation,EKTS,2022p030948,6,Both,P only,0,1
+0.25,evaluation,EKTS,2022p030948,7,Both,P only,0,1
+0.25,evaluation,EKTS,2022p030948,8,P only,P only,0,0
+0.25,evaluation,FXBS,2020p391429,5,Both,P only,0,1
+0.25,evaluation,FXBS,2020p391429,6,Both,Both,0,0
+0.25,evaluation,FXBS,2020p391429,7,Both,Both,0,0
+0.25,evaluation,FXBS,2020p391429,8,Both,Both,0,0
+0.25,evaluation,FXBS,2023p122368,5,Both,P only,0,1
+0.25,evaluation,FXBS,2023p122368,6,Both,Both,0,0
+0.25,evaluation,FXBS,2023p122368,7,Both,Both,0,0
+0.25,evaluation,FXBS,2023p122368,8,Both,Both,0,0
+0.25,evaluation,HBHS,2019p882948,5,Both,Both,0,0
+0.25,evaluation,HBHS,2019p882948,6,Both,Both,0,0
+0.25,evaluation,HBHS,2019p882948,7,Both,Both,0,0
+0.25,evaluation,HBHS,2019p882948,8,Both,Both,0,0
+0.25,evaluation,ORPS,2025p506857,5,Both,P only,0,1
+0.25,evaluation,ORPS,2025p506857,6,Both,Both,0,0
+0.25,evaluation,ORPS,2025p506857,7,Both,Both,0,0
+0.25,evaluation,ORPS,2025p506857,8,Both,Both,0,0
+0.25,evaluation,PKGZ,2024p897079,5,Both,Both,0,0
+0.25,evaluation,PKGZ,2024p897079,6,Both,Both,0,0
+0.25,evaluation,PKGZ,2024p897079,7,Both,Both,0,0
+0.25,evaluation,PKGZ,2024p897079,8,Both,Both,0,0
+0.25,evaluation,PNRS,2021p794366,5,Both,Both,0,0
+0.25,evaluation,PNRS,2021p794366,6,Both,Both,0,0
+0.25,evaluation,PNRS,2021p794366,7,Both,Both,0,0
+0.25,evaluation,PNRS,2021p794366,8,P only,P only,0,0
+0.25,evaluation,PYZ,2025p224518,5,Both,Both,0,0
+0.25,evaluation,PYZ,2025p224518,6,Both,Both,0,0
+0.25,evaluation,PYZ,2025p224518,7,Both,Both,0,0
+0.25,evaluation,PYZ,2025p224518,8,Both,Both,0,0
+0.25,evaluation,RPZ,2023p707798,5,Both,P only,0,1
+0.25,evaluation,RPZ,2023p707798,6,Both,Both,0,0
+0.25,evaluation,RPZ,2023p707798,7,Both,Both,0,0
+0.25,evaluation,RPZ,2023p707798,8,Both,Both,0,0
+0.25,evaluation,SCTS,2020p475488,5,Both,P only,0,1
+0.25,evaluation,SCTS,2020p475488,6,Both,Both,0,0
+0.25,evaluation,SCTS,2020p475488,7,Both,Both,0,0
+0.25,evaluation,SCTS,2020p475488,8,Both,Both,0,0
+0.25,evaluation,TBAS,2021p169083,5,Both,Both,0,0
+0.25,evaluation,TBAS,2021p169083,6,Both,Both,0,0
+0.25,evaluation,TBAS,2021p169083,7,Both,Both,0,0
+0.25,evaluation,TBAS,2021p169083,8,Both,Both,0,0
+0.25,evaluation,TCW,2022p714540,5,Both,P only,0,1
+0.25,evaluation,TCW,2022p714540,6,Both,Both,0,0
+0.25,evaluation,TCW,2022p714540,7,Both,Both,0,0
+0.25,evaluation,TCW,2022p714540,8,Both,Both,0,0
+0.25,evaluation,TSZ,2018p816466,5,Both,P only,0,1
+0.25,evaluation,TSZ,2018p816466,6,Both,Both,0,0
+0.25,evaluation,TSZ,2018p816466,7,Both,Both,0,0
+0.25,evaluation,TSZ,2018p816466,8,Both,Both,0,0
+0.25,evaluation,WBFS,2023p310616,5,Both,Both,0,0
+0.25,evaluation,WBFS,2023p310616,6,Both,Both,0,0
+0.25,evaluation,WBFS,2023p310616,7,Both,P only,0,1
+0.25,evaluation,WBFS,2023p310616,8,P only,P only,0,0
+0.25,new,APPS,2026p866048,5,Both,P only,0,1
+0.25,new,APPS,2026p866048,6,P only,P only,0,0
+0.25,new,APPS,2026p866048,7,P only,P only,0,0
+0.25,new,APPS,2026p866048,8,Both,P only,0,1
+0.25,new,ARKS,2354133,5,Both,P only,0,1
+0.25,new,ARKS,2354133,6,Both,Both,0,0
+0.25,new,ARKS,2354133,7,Both,Both,0,0
+0.25,new,ARKS,2354133,8,Both,Both,0,0
+0.25,new,DAVS,2016p981371,5,Both,Both,0,0
+0.25,new,DAVS,2016p981371,6,Both,Both,0,0
+0.25,new,DAVS,2016p981371,7,Both,Both,0,0
+0.25,new,DAVS,2016p981371,8,Both,Both,0,0
+0.25,new,GRZ,2026p336037,5,C only,P only,0,0
+0.25,new,GRZ,2026p336037,6,C only,P only,0,0
+0.25,new,GRZ,2026p336037,7,C only,Both,1,0
+0.25,new,GRZ,2026p336037,8,C only,Both,1,0
+0.25,new,KAFS,2266243,5,Both,Both,0,0
+0.25,new,KAFS,2266243,6,Both,Both,0,0
+0.25,new,KAFS,2266243,7,Both,Both,0,0
+0.25,new,KAFS,2266243,8,Both,Both,0,0
+0.25,new,KFHS,1894490,5,Both,Both,0,0
+0.25,new,KFHS,1894490,6,Both,Both,0,0
+0.25,new,KFHS,1894490,7,P only,P only,0,0
+0.25,new,KFHS,1894490,8,P only,P only,0,0
+0.25,new,KUZ,2472801,5,C only,Neither,0,0
+0.25,new,KUZ,2472801,6,C only,C only,0,0
+0.25,new,KUZ,2472801,7,C only,C only,0,0
+0.25,new,KUZ,2472801,8,C only,C only,0,0
+0.25,new,LPOC,2012p392201,5,Both,P only,0,1
+0.25,new,LPOC,2012p392201,6,Both,Both,0,0
+0.25,new,LPOC,2012p392201,7,Both,Both,0,0
+0.25,new,LPOC,2012p392201,8,Both,Both,0,0
+0.25,new,MCAS,2022p816171,5,Both,Both,0,0
+0.25,new,MCAS,2022p816171,6,Both,Both,0,0
+0.25,new,MCAS,2022p816171,7,Both,Both,0,0
+0.25,new,MCAS,2022p816171,8,Both,Both,0,0
+0.25,new,MTHZ,2012p783751,5,Both,P only,0,1
+0.25,new,MTHZ,2012p783751,6,Both,Both,0,0
+0.25,new,MTHZ,2012p783751,7,Both,Both,0,0
+0.25,new,MTHZ,2012p783751,8,Both,Both,0,0
+0.25,new,NCHS,2958743,5,Both,Both,0,0
+0.25,new,NCHS,2958743,6,Both,Both,0,0
+0.25,new,NCHS,2958743,7,P only,P only,0,0
+0.25,new,NCHS,2958743,8,P only,P only,0,0
+0.25,new,NGHS,1803016,5,Both,Both,0,0
+0.25,new,NGHS,1803016,6,Both,Both,0,0
+0.25,new,NGHS,1803016,7,Both,Both,0,0
+0.25,new,NGHS,1803016,8,Both,Both,0,0
+0.25,new,OTKS,2376455,5,Both,P only,0,1
+0.25,new,OTKS,2376455,6,Both,Both,0,0
+0.25,new,OTKS,2376455,7,Both,Both,0,0
+0.25,new,OTKS,2376455,8,Both,Both,0,0
+0.25,new,TRMS,2025p074148,5,Both,P only,0,1
+0.25,new,TRMS,2025p074148,6,Both,Both,0,0
+0.25,new,TRMS,2025p074148,7,Both,Both,0,0
+0.25,new,TRMS,2025p074148,8,Both,Both,0,0
+0.25,new,TUWZ,2020p092995,5,C only,Neither,0,0
+0.25,new,TUWZ,2020p092995,6,C only,Neither,0,0
+0.25,new,TUWZ,2020p092995,7,C only,C only,0,0
+0.25,new,TUWZ,2020p092995,8,Neither,Neither,0,0
+0.25,new,URZ,1874833,5,Both,P only,0,1
+0.25,new,URZ,1874833,6,Both,Both,0,0
+0.25,new,URZ,1874833,7,Both,Both,0,0
+0.25,new,URZ,1874833,8,Both,Both,0,0
+0.25,new,WAIS,2022p901216,5,Both,Both,0,0
+0.25,new,WAIS,2022p901216,6,Both,Both,0,0
+0.25,new,WAIS,2022p901216,7,Both,Both,0,0
+0.25,new,WAIS,2022p901216,8,Both,Both,0,0
+0.25,new,WCDS,1612426,5,Both,P only,0,1
+0.25,new,WCDS,1612426,6,Both,P only,0,1
+0.25,new,WCDS,1612426,7,P only,P only,0,0
+0.25,new,WCDS,1612426,8,P only,P only,0,0
+0.25,new,WNKS,2024p753169,5,Both,Both,0,0
+0.25,new,WNKS,2024p753169,6,Both,Both,0,0
+0.25,new,WNKS,2024p753169,7,Both,Both,0,0
+0.25,new,WNKS,2024p753169,8,Both,Both,0,0
+0.5,dates,FXBS,2012p498491,5,Both,Both,0,0
+0.5,dates,FXBS,2012p498491,6,Both,Both,0,0
+0.5,dates,FXBS,2012p498491,7,Both,Both,0,0
+0.5,dates,FXBS,2012p498491,8,Both,Both,0,0
+0.5,dates,GDLC,3366146,5,Both,Both,0,0
+0.5,dates,GDLC,3366146,6,Both,Both,0,0
+0.5,dates,GDLC,3366146,7,Both,Both,0,0
+0.5,dates,GDLC,3366146,8,Both,Both,0,0
+0.5,dates,GISS,2839343,5,Both,Both,0,0
+0.5,dates,GISS,2839343,6,Both,Both,0,0
+0.5,dates,GISS,2839343,7,Both,Both,0,0
+0.5,dates,GISS,2839343,8,Both,Both,0,0
+0.5,dates,GKBS,3612641,5,C only,Neither,0,0
+0.5,dates,GKBS,3612641,6,C only,C only,0,0
+0.5,dates,GKBS,3612641,7,C only,C only,0,0
+0.5,dates,GKBS,3612641,8,C only,Neither,0,0
+0.5,dates,GODS,3528839,5,Both,Both,0,0
+0.5,dates,GODS,3528839,6,Both,Both,0,0
+0.5,dates,GODS,3528839,7,Both,Both,0,0
+0.5,dates,GODS,3528839,8,Both,Both,0,0
+0.5,dates,HAZ,3499092,5,C only,Neither,0,0
+0.5,dates,HAZ,3499092,6,C only,C only,0,0
+0.5,dates,HAZ,3499092,7,C only,C only,0,0
+0.5,dates,HAZ,3499092,8,C only,C only,0,0
+0.5,dates,HVSC,3468575,5,Both,Both,0,0
+0.5,dates,HVSC,3468575,6,Both,Both,0,0
+0.5,dates,HVSC,3468575,7,Both,Both,0,0
+0.5,dates,HVSC,3468575,8,Both,Both,0,0
+0.5,dates,HVSC,3631380,5,Both,P only,0,1
+0.5,dates,HVSC,3631380,6,Both,Both,0,0
+0.5,dates,HVSC,3631380,7,Both,Both,0,0
+0.5,dates,HVSC,3631380,8,Both,Both,0,0
+0.5,dates,KIKS,1515717,5,C only,Neither,0,0
+0.5,dates,KIKS,1515717,6,C only,C only,0,0
+0.5,dates,KIKS,1515717,7,C only,C only,0,0
+0.5,dates,KIKS,1515717,8,C only,C only,0,0
+0.5,dates,MANS,2103645,5,Both,P only,0,1
+0.5,dates,MANS,2103645,6,Both,P only,0,1
+0.5,dates,MANS,2103645,7,Both,Both,0,0
+0.5,dates,MANS,2103645,8,Both,Both,0,0
+0.5,dates,MSZS,1635267,5,Both,Both,0,0
+0.5,dates,MSZS,1635267,6,Both,Both,0,0
+0.5,dates,MSZS,1635267,7,Both,Both,0,0
+0.5,dates,MSZS,1635267,8,P only,P only,0,0
+0.5,dates,MSZS,1825324,5,Both,P only,0,1
+0.5,dates,MSZS,1825324,6,Both,Both,0,0
+0.5,dates,MSZS,1825324,7,Both,Both,0,0
+0.5,dates,MSZS,1825324,8,Both,Both,0,0
+0.5,dates,NSBS,2808298,5,Both,Both,0,0
+0.5,dates,NSBS,2808298,6,Both,Both,0,0
+0.5,dates,NSBS,2808298,7,Both,Both,0,0
+0.5,dates,NSBS,2808298,8,Both,Both,0,0
+0.5,dates,QTPS,2026p530771,5,Both,Both,0,0
+0.5,dates,QTPS,2026p530771,6,Both,Both,0,0
+0.5,dates,QTPS,2026p530771,7,Both,Both,0,0
+0.5,dates,QTPS,2026p530771,8,Both,Both,0,0
+0.5,dates,RRKS,2326055,5,Both,Both,0,0
+0.5,dates,RRKS,2326055,6,Both,Both,0,0
+0.5,dates,RRKS,2326055,7,Both,Both,0,0
+0.5,dates,RRKS,2326055,8,Both,Both,0,0
+0.5,evaluation,ECLS,2020p198433,5,Both,Both,0,0
+0.5,evaluation,ECLS,2020p198433,6,Both,Both,0,0
+0.5,evaluation,ECLS,2020p198433,7,Both,Both,0,0
+0.5,evaluation,ECLS,2020p198433,8,Both,Both,0,0
+0.5,evaluation,ECLS,2021p254914,5,Both,Both,0,0
+0.5,evaluation,ECLS,2021p254914,6,Both,Both,0,0
+0.5,evaluation,ECLS,2021p254914,7,Both,Both,0,0
+0.5,evaluation,ECLS,2021p254914,8,Both,Both,0,0
+0.5,evaluation,EKTS,2022p030948,5,Both,P only,0,1
+0.5,evaluation,EKTS,2022p030948,6,Both,P only,0,1
+0.5,evaluation,EKTS,2022p030948,7,Both,P only,0,1
+0.5,evaluation,EKTS,2022p030948,8,P only,P only,0,0
+0.5,evaluation,FXBS,2020p391429,5,Both,P only,0,1
+0.5,evaluation,FXBS,2020p391429,6,Both,Both,0,0
+0.5,evaluation,FXBS,2020p391429,7,Both,Both,0,0
+0.5,evaluation,FXBS,2020p391429,8,Both,Both,0,0
+0.5,evaluation,FXBS,2023p122368,5,Both,P only,0,1
+0.5,evaluation,FXBS,2023p122368,6,Both,Both,0,0
+0.5,evaluation,FXBS,2023p122368,7,Both,Both,0,0
+0.5,evaluation,FXBS,2023p122368,8,Both,Both,0,0
+0.5,evaluation,HBHS,2019p882948,5,Both,Both,0,0
+0.5,evaluation,HBHS,2019p882948,6,Both,Both,0,0
+0.5,evaluation,HBHS,2019p882948,7,Both,Both,0,0
+0.5,evaluation,HBHS,2019p882948,8,Both,Both,0,0
+0.5,evaluation,ORPS,2025p506857,5,Both,P only,0,1
+0.5,evaluation,ORPS,2025p506857,6,Both,Both,0,0
+0.5,evaluation,ORPS,2025p506857,7,Both,Both,0,0
+0.5,evaluation,ORPS,2025p506857,8,Both,Both,0,0
+0.5,evaluation,PKGZ,2024p897079,5,Both,Both,0,0
+0.5,evaluation,PKGZ,2024p897079,6,Both,Both,0,0
+0.5,evaluation,PKGZ,2024p897079,7,Both,Both,0,0
+0.5,evaluation,PKGZ,2024p897079,8,Both,Both,0,0
+0.5,evaluation,PNRS,2021p794366,5,Both,Both,0,0
+0.5,evaluation,PNRS,2021p794366,6,Both,Both,0,0
+0.5,evaluation,PNRS,2021p794366,7,Both,Both,0,0
+0.5,evaluation,PNRS,2021p794366,8,P only,P only,0,0
+0.5,evaluation,PYZ,2025p224518,5,Both,Both,0,0
+0.5,evaluation,PYZ,2025p224518,6,Both,Both,0,0
+0.5,evaluation,PYZ,2025p224518,7,Both,Both,0,0
+0.5,evaluation,PYZ,2025p224518,8,Both,Both,0,0
+0.5,evaluation,RPZ,2023p707798,5,Both,P only,0,1
+0.5,evaluation,RPZ,2023p707798,6,Both,Both,0,0
+0.5,evaluation,RPZ,2023p707798,7,Both,Both,0,0
+0.5,evaluation,RPZ,2023p707798,8,Both,Both,0,0
+0.5,evaluation,SCTS,2020p475488,5,Both,P only,0,1
+0.5,evaluation,SCTS,2020p475488,6,Both,Both,0,0
+0.5,evaluation,SCTS,2020p475488,7,Both,Both,0,0
+0.5,evaluation,SCTS,2020p475488,8,Both,Both,0,0
+0.5,evaluation,TBAS,2021p169083,5,Both,Both,0,0
+0.5,evaluation,TBAS,2021p169083,6,Both,Both,0,0
+0.5,evaluation,TBAS,2021p169083,7,Both,Both,0,0
+0.5,evaluation,TBAS,2021p169083,8,Both,Both,0,0
+0.5,evaluation,TCW,2022p714540,5,Both,P only,0,1
+0.5,evaluation,TCW,2022p714540,6,Both,Both,0,0
+0.5,evaluation,TCW,2022p714540,7,Both,Both,0,0
+0.5,evaluation,TCW,2022p714540,8,Both,Both,0,0
+0.5,evaluation,TSZ,2018p816466,5,Both,P only,0,1
+0.5,evaluation,TSZ,2018p816466,6,Both,Both,0,0
+0.5,evaluation,TSZ,2018p816466,7,Both,Both,0,0
+0.5,evaluation,TSZ,2018p816466,8,Both,Both,0,0
+0.5,evaluation,WBFS,2023p310616,5,Both,Both,0,0
+0.5,evaluation,WBFS,2023p310616,6,Both,Both,0,0
+0.5,evaluation,WBFS,2023p310616,7,Both,P only,0,1
+0.5,evaluation,WBFS,2023p310616,8,P only,P only,0,0
+0.5,new,APPS,2026p866048,5,Both,P only,0,1
+0.5,new,APPS,2026p866048,6,P only,P only,0,0
+0.5,new,APPS,2026p866048,7,P only,P only,0,0
+0.5,new,APPS,2026p866048,8,Both,P only,0,1
+0.5,new,ARKS,2354133,5,Both,P only,0,1
+0.5,new,ARKS,2354133,6,Both,Both,0,0
+0.5,new,ARKS,2354133,7,Both,Both,0,0
+0.5,new,ARKS,2354133,8,Both,Both,0,0
+0.5,new,DAVS,2016p981371,5,Both,Both,0,0
+0.5,new,DAVS,2016p981371,6,Both,Both,0,0
+0.5,new,DAVS,2016p981371,7,Both,Both,0,0
+0.5,new,DAVS,2016p981371,8,Both,Both,0,0
+0.5,new,GRZ,2026p336037,5,C only,P only,0,0
+0.5,new,GRZ,2026p336037,6,C only,P only,0,0
+0.5,new,GRZ,2026p336037,7,C only,Both,1,0
+0.5,new,GRZ,2026p336037,8,C only,Both,1,0
+0.5,new,KAFS,2266243,5,Both,Both,0,0
+0.5,new,KAFS,2266243,6,Both,Both,0,0
+0.5,new,KAFS,2266243,7,Both,Both,0,0
+0.5,new,KAFS,2266243,8,Both,Both,0,0
+0.5,new,KFHS,1894490,5,Both,Both,0,0
+0.5,new,KFHS,1894490,6,Both,Both,0,0
+0.5,new,KFHS,1894490,7,P only,P only,0,0
+0.5,new,KFHS,1894490,8,P only,P only,0,0
+0.5,new,KUZ,2472801,5,C only,Neither,0,0
+0.5,new,KUZ,2472801,6,C only,C only,0,0
+0.5,new,KUZ,2472801,7,C only,C only,0,0
+0.5,new,KUZ,2472801,8,C only,C only,0,0
+0.5,new,LPOC,2012p392201,5,Both,P only,0,1
+0.5,new,LPOC,2012p392201,6,Both,Both,0,0
+0.5,new,LPOC,2012p392201,7,Both,Both,0,0
+0.5,new,LPOC,2012p392201,8,Both,Both,0,0
+0.5,new,MCAS,2022p816171,5,Both,Both,0,0
+0.5,new,MCAS,2022p816171,6,Both,Both,0,0
+0.5,new,MCAS,2022p816171,7,Both,Both,0,0
+0.5,new,MCAS,2022p816171,8,Both,Both,0,0
+0.5,new,MTHZ,2012p783751,5,Both,P only,0,1
+0.5,new,MTHZ,2012p783751,6,Both,Both,0,0
+0.5,new,MTHZ,2012p783751,7,Both,Both,0,0
+0.5,new,MTHZ,2012p783751,8,Both,Both,0,0
+0.5,new,NCHS,2958743,5,Both,Both,0,0
+0.5,new,NCHS,2958743,6,Both,Both,0,0
+0.5,new,NCHS,2958743,7,P only,P only,0,0
+0.5,new,NCHS,2958743,8,P only,P only,0,0
+0.5,new,NGHS,1803016,5,Both,Both,0,0
+0.5,new,NGHS,1803016,6,Both,Both,0,0
+0.5,new,NGHS,1803016,7,Both,Both,0,0
+0.5,new,NGHS,1803016,8,Both,Both,0,0
+0.5,new,OTKS,2376455,5,Both,P only,0,1
+0.5,new,OTKS,2376455,6,Both,Both,0,0
+0.5,new,OTKS,2376455,7,Both,Both,0,0
+0.5,new,OTKS,2376455,8,Both,Both,0,0
+0.5,new,TRMS,2025p074148,5,Both,P only,0,1
+0.5,new,TRMS,2025p074148,6,Both,Both,0,0
+0.5,new,TRMS,2025p074148,7,Both,Both,0,0
+0.5,new,TRMS,2025p074148,8,Both,Both,0,0
+0.5,new,TUWZ,2020p092995,5,C only,Neither,0,0
+0.5,new,TUWZ,2020p092995,6,C only,Neither,0,0
+0.5,new,TUWZ,2020p092995,7,C only,C only,0,0
+0.5,new,TUWZ,2020p092995,8,Neither,Neither,0,0
+0.5,new,URZ,1874833,5,Both,P only,0,1
+0.5,new,URZ,1874833,6,Both,Both,0,0
+0.5,new,URZ,1874833,7,Both,Both,0,0
+0.5,new,URZ,1874833,8,Both,Both,0,0
+0.5,new,WAIS,2022p901216,5,Both,Both,0,0
+0.5,new,WAIS,2022p901216,6,Both,Both,0,0
+0.5,new,WAIS,2022p901216,7,Both,Both,0,0
+0.5,new,WAIS,2022p901216,8,Both,Both,0,0
+0.5,new,WCDS,1612426,5,Both,P only,0,1
+0.5,new,WCDS,1612426,6,Both,P only,0,1
+0.5,new,WCDS,1612426,7,P only,P only,0,0
+0.5,new,WCDS,1612426,8,P only,P only,0,0
+0.5,new,WNKS,2024p753169,5,Both,Both,0,0
+0.5,new,WNKS,2024p753169,6,Both,Both,0,0
+0.5,new,WNKS,2024p753169,7,Both,Both,0,0
+0.5,new,WNKS,2024p753169,8,Both,Both,0,0

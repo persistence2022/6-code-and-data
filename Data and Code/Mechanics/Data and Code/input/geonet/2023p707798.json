@@ -1,0 +1,19 @@
+{
+  "event": "2023p707798",
+  "date": "2023-09-19",
+  "magnitude": "5.973363132",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2023/2023p707798.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2023/2023p707798.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "3fa2e047efe235de647babfb2fb22946b8152e87a63db151e2b386c9f4f57429",
+  "station": "RPZ",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "6191.021",
+  "distance_km": "3",
+  "member": "2023p707798/Filtered_time_series/2023p707798_NZ_RPZ_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xbbdf9ce9",
+  "sha256": "7fd26ee9620d8264a7d052f8cfd7d785588cd6001a1f5feeddbc8c7bc9e6bf32",
+  "nbytes": 7470229
+}

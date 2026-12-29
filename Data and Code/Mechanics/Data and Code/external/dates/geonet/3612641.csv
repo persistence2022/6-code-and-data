@@ -1,0 +1,7 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T05:51:16 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+3612641,2011-11-18T07:51:21,33,Mw,5.8,NZ,GKBS,20,-38.682,178.032,30,217,6.514,19.079,9.659,0.066,0.194,0.098,0.065,0.074,0.098,0.107,0.344,0.495,0.019,0.034,0.038,0.033,0.043,0.027,Kaiti Beach
+3612641,2011-11-18T07:51:21,33,Mw,5.8,NZ,MTHZ,20,-38.852,176.841,620,314,3.500,11.552,8.850,0.036,0.118,0.090,0.022,0.074,0.054,0.125,0.669,0.326,0.016,0.057,0.058,0.009,0.013,0.015,Maungataniwha

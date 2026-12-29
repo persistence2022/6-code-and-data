@@ -1,0 +1,6 @@
+{
+  "output_step_m": 0.125,
+  "profile_grid_m": 0.25,
+  "cpu_blas": 2,
+  "seed": 20261222
+}

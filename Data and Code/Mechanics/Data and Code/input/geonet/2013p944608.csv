@@ -1,0 +1,10 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T07:03:27 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2013p944608,2013-12-16T12:07:24,5,MLv,6.1,NZ,PYZ,20,-46.166,166.681,277,48,121.291,174.714,152.729,1.236,1.781,1.557,0.421,0.789,1.021,2.111,5.559,5.529,0.379,0.401,1.373,0.078,0.078,0.116,Puysegur Point
+2013p944608,2013-12-16T12:07:24,5,MLv,6.1,NZ,RRKS,20,-46.147,167.473,59,109,48.801,101.486,84.715,0.497,1.035,0.864,0.278,0.585,0.433,0.774,2.319,1.831,0.394,0.805,0.663,0.065,0.063,0.165,Rarakau
+2013p944608,2013-12-16T12:07:24,5,MLv,6.1,NZ,DCZ,20,-45.465,167.154,71,115,25.468,,,0.260,,,0.120,,,0.333,,,0.120,,,0.054,,,Deep Cove
+2013p944608,2013-12-16T12:07:24,5,MLv,6.1,NZ,MSZ,20,-44.673,167.926,55,220,5.781,10.147,11.957,0.059,0.103,0.122,0.065,0.090,0.118,0.086,0.180,0.208,0.132,0.197,0.261,0.010,0.014,0.018,Milford Sound
+2013p944608,2013-12-16T12:07:24,5,MLv,6.1,NZ,SYZ,20,-46.537,169.139,52,240,1092.677,1054.463,700.443,11.138,10.749,7.140,56.141,39.274,36.962,15.475,16.868,11.606,14.676,27.112,18.085,23.644,11.465,10.245,Scrubby Hill

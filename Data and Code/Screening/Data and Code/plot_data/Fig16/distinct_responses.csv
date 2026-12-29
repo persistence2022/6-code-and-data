@@ -1,0 +1,4 @@
+﻿scenario,total,sent,pairs,retained,crossings,pairs_reaching,events
+Six levels,1500,230,250,146,91,44,50
+Scale ≤ 5,500,22,180,14,5,5,36
+Recorded,250,4,250,4,4,4,50

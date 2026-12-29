@@ -1,0 +1,10 @@
+﻿layout,state,count,cases
+2.5,No target,4,200
+2.5,Single,28,200
+2.5,Joint,0,200
+6,No target,4,200
+6,Single,8,200
+6,Joint,0,200
+2.5+6,No target,4,200
+2.5+6,Single,33,200
+2.5+6,Joint,11,200

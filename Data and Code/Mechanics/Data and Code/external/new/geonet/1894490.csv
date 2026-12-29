@@ -1,0 +1,9 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T01:55:46 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+1894490,2002-06-29T12:27:28,33,ML,5.5,NZ,KNZ,20,-39.022,177.674,32,55,2.771,18.664,17.205,0.028,0.190,0.175,0.001,0.139,0.085,0.001,0.316,0.368,0.000,0.110,0.100,0.000,0.009,0.012,Kokohu
+1894490,2002-06-29T12:27:28,33,ML,5.5,NZ,TBAS,20,-38.373,178.301,8,107,31.661,30.314,61.022,0.323,0.309,0.622,0.123,0.263,0.238,0.813,0.738,1.139,0.086,0.436,0.313,0.006,0.023,0.010,Tolaga Bay Area School
+1894490,2002-06-29T12:27:28,33,ML,5.5,NZ,KFHS,20,-39.433,176.467,425,147,29.561,49.197,31.171,0.301,0.502,0.318,0.122,0.320,0.195,0.593,1.395,0.864,0.073,0.250,0.129,0.004,0.014,0.009,Kaweka Forest Headquarters
+1894490,2002-06-29T12:27:28,33,ML,5.5,NZ,URZ,20,-38.259,177.111,95,150,9.951,13.826,21.113,0.101,0.141,0.215,0.018,0.053,0.075,0.068,0.209,0.414,0.023,0.038,0.066,0.001,0.003,0.005,Urewera

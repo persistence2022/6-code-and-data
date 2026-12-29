@@ -1,0 +1,19 @@
+{
+  "event": "2016p661332",
+  "date": "2016-09-01",
+  "magnitude": "7.07989947300000022",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2016/2016p661332.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2016/2016p661332.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "9d0381fa7728d76e7d511748e57e865ea8940444e5dafe62806b089c088c6a2f",
+  "station": "WEL",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "36.007",
+  "distance_km": "629",
+  "member": "2016p661332/Filtered_time_series/2016p661332_NZ_WEL_20HN_BP4_0.025_80.filtered.geocsv.csv",
+  "crc32": "0xfd66f614",
+  "sha256": "178289526caf209c52a86ebeb928123a9769dac6e0090f9d5ed85f20aa68dac7",
+  "nbytes": 10080125
+}

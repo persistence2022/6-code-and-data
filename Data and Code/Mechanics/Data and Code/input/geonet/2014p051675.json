@@ -1,0 +1,19 @@
+{
+  "event": "2014p051675",
+  "date": "2014-01-20",
+  "magnitude": "6.22976159999999979",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2014/2014p051675.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2014/2014p051675.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "4287de38adeca06d260245c644bed5c5839ac71cf66c403cf142b410e6cf0c3e",
+  "station": "WDPS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "2603.479",
+  "distance_km": "31",
+  "member": "2014p051675/Filtered_time_series/2014p051675_NZ_WDPS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x5938a69e",
+  "sha256": "a78619c5c16ec60ebcd4a27ed6f3d97c07611ce49db9638fa805373b7044a895",
+  "nbytes": 2471346
+}

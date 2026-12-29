@@ -1,0 +1,9 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T01:55:35 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2123248,2003-09-30T19:37:49,10,Mw,5.5,NZ,MANS,20,-45.521,167.278,260,30,67.568,148.010,120.088,0.689,1.509,1.224,0.482,0.565,0.705,1.320,1.649,1.706,0.381,0.408,0.447,0.195,0.183,0.205,Manapouri Power Station
+2123248,2003-09-30T19:37:49,10,Mw,5.5,NZ,WHZ,20,-45.892,167.947,345,84,33.621,47.001,65.620,0.343,0.479,0.669,0.108,0.107,0.155,0.468,0.583,0.530,0.073,0.058,0.059,0.004,0.004,0.005,Wether Hill Road
+2123248,2003-09-30T19:37:49,10,Mw,5.5,NZ,MLZ,20,-45.367,168.118,594,98,26.846,63.267,41.574,0.274,0.645,0.424,0.120,0.276,0.190,0.342,1.396,0.636,0.114,0.154,0.111,0.044,0.037,0.036,Mavora Lakes
+2123248,2003-09-30T19:37:49,10,Mw,5.5,NZ,QTPS,20,-45.032,168.663,327,151,117.474,186.810,147.891,1.197,1.904,1.508,0.497,0.960,0.959,4.952,5.753,6.239,0.319,1.082,1.222,0.051,0.041,0.056,Queenstown Police Station

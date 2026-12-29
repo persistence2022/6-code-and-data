@@ -1,0 +1,9 @@
+Interfaces,Depth_m,Cases,Valid,Cover,Fixed,Generator,Other,Both_events,Common_events
+Ends,2.5,100,76,73,73,51,22,24,24
+Ends,6,100,93,93,92,86,7,43,41
+Ends,19.5,100,76,74,74,55,19,25,0
+Ends,20,100,74,74,71,47,27,24,0
+Interior,2.5,100,100,94,94,50,44,45,45
+Interior,6,100,100,95,95,86,9,46,45
+Interior,19.5,100,100,90,90,53,37,42,0
+Interior,20,100,98,80,80,42,38,35,0

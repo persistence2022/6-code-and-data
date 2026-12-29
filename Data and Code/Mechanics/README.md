@@ -1,0 +1,39 @@
+# Mechanical response, static equivalence and angular extrema
+
+## Inputs
+
+The `Data and Code` folder contains the primary scripts. The 24 vector files under `external/drift` supply the marker coordinates and thresholds for Section S1. The table `input/stage1/points.csv` retains the ordinates on the intensity grid. The six off-grid markers have no assigned level. Each cell has capacity 50 per foundation. Unobserved positions enter the bounds as unknown responses.
+
+The [reference input description](Data%20and%20Code/input/reference/README.md) gives joint coordinates, member connectivity and the sign and unit conventions for head stiffness. In the three-dimensional solution the horizontal axes are X and Y. The soil calculation measures depth downward from the mudline. Angles are in radians unless a column specifies degrees. SI units apply except where MPa, MN, MN m, tonnes, g or percentages are indicated. The gravitational acceleration is 9.80665 m/s².
+
+The `input` directory carries the original earthquake selection, station records and processed motions. The corresponding extensions are in `external/dates` and `external/new`. Retain event identifiers as strings. The 25 original earthquakes, 15 additional dates and 19 new stations give 59 paired motions. The first horizontal component acts along Y for the primary comparison. Rotating both components by a common angle preserves their phasing and relative amplitudes.
+
+The additional station search in `external/new` starts with 218 catalogue entries. In `summary_selection.csv`, the filter value `waveform candidate` identifies the 21 records selected for waveform retrieval. The final `selection.csv` gives the outcome for each entry. The retained set contains 19 motions. The archives for events 2019p738432 and 2019p428761 did not yield complete records.
+
+The separate table `input/stage1/context/component_candidates.csv` lists 50 possible horizontal component pairs for the earlier drift data. Candidate identifiers and file paths describe the available matches. The two COSMOS entries include component accelerations in centimetres per second squared. Blank COSMOS fields denote missing comparison data. The necessary amplitude condition compares a lower bound on the stronger component with the upper rounding limit of the printed acceleration. The 59 GeoNet earthquakes come from the selection tables described above.
+
+The values in `config.json` define the initial calculations. In particular, the initial mesh has two elements per jacket member. The primary comparison uses the value of eight in `production.json`. The separate mesh calculations change one resolution at a time as specified in Section S2. The primary pile spacing is 0.5 m, the modal cutoff is 110 Hz, the damping ratio is 0.02 and free vibration continues for 30 s. The statistical seed in the configuration is 20261222. Calculations use double precision except where integer, rational or directed interval bounds are prescribed.
+
+## Commands
+
+Run from the directory containing `recover.py`. The first command checks the archived plots and public model tables, reads the supplied numerical results and reconstructs Tables S1 to S8 and Figs. S1 to S9. The second command starts from the input data and repeats the calculations, including the signed section bounds in Section S3.5. The third also invokes MATLAB R2024b. The fourth isolates the section calculation and starts from the supplied static solutions. Select the route needed and use a fresh external destination.
+
+```text
+python -B -X utf8 recover.py "../../../Graphics" --emf
+python -B -X utf8 recover.py "../../../Solution" --raw --emf
+python -B -X utf8 recover.py "../../../SolutionWithMatlab" --raw --matlab --emf
+python -B -X utf8 recover.py "../../../Sections" --sections-only
+```
+
+The driver creates a working copy and a scratch directory. Each numerical child process uses at most two threads for the configured numerical libraries. Remove the EMF flag to obtain the other graphics formats alone. Local inputs suffice for the calculations. The optional acquisition routines are separate from the numerical driver.
+
+## Dependencies and tests
+
+1. `check_inputs.py` reads the graphical markers from the source SVGs and executes the reference extraction using the supplied files. It checks the reference tables in an isolated directory.
+2. `reproduce.py numeric` runs 146 calls in dependency order. The sequence includes cache and input checks, structural solutions, refinement studies, angular and time envelopes, positive layered solutions, profile families, continuous bounds and sensor calculations. Small checks and pilot calculations precede their full counterparts where available.
+3. `reproduce.py matlab` invokes the R2024b checks after the numerical solution. With this option, `tracecheck.py` checks the recalculated traces. Otherwise it reads the supplied nine comparisons. The largest absolute pointwise difference in each trace divided by the Python peak magnitude must be at most 0.000001. The table is in `results/matlab/crosscheck.csv` when recomputed. The stored alternative is `reference_checks/crosscheck.csv`.
+4. `make_tables.py` writes full-precision numerical tables. `plot.py` and the modules in `Figures/Sources` write plotting data, PDF and SVG. On Windows, `vector_emf.py` writes editable vector paths. The final comparisons check the serialized figure inputs and tables against the supplied files. Floating-point output can vary across numerical libraries. Any differences near a decision threshold require comparison of the unrounded margin and the decision.
+5. A full run and a run with `--sections-only` each construct four intermediate grids under `plot_data/Fig5` from the common static recovery rows, the section coordinates and the enclosed stiffness solutions. These grids correspond to Fig. 5 of the main article. The computation uses `section_envelopes` in `Figures/Sources/bounds.py`. It enumerates 135,460 pairs of depths at 521 sections for each of the 156 within-family profile pairs. The integer calculation in `section_check.py` tests the geometry on analytic examples, checks one profile pair and then evaluates all pairs. The directory `results/section_check/all` contains the bounds on the 26 profiles, the directional minima, the selected pairs and the common optima. Moment and fractional differences are compared with the calculated intervals using tolerances of 0.00000002 MN m and 0.000003, respectively. The four supplied interval tables are checked by exact file comparison.
+6. The four source tables in `plot_data/FigS10` describe the 817 original loading steps, equilibrium checks, selected levels and PowerPoint objects of the centrifuge diagram. The analysis of those tests is in the Centrifuge study.
+
+For an interrupted run, keep the working copy and its scratch directory together. Check the last completed step and its status in `Data and Code/results/logs`. From the working directory named `Data and Code`, repeat the numerical driver with `--work "../scratch"` and `--start` followed by the exact quoted name of the interrupted call. Reuse intermediate files only when inputs, code, numerical settings and dependencies agree. The command `python -B -X utf8 reproduce.py numeric --work "../scratch" --start "mesh_extension.py"` illustrates the syntax. After completion run `python -B make_tables.py` and `python -B plot.py` in that directory. To recover the section tables after an interruption, use the fourth command with a new destination once the recomputed static inputs agree with the supplied files. Use a fresh run after changes to an upstream input.

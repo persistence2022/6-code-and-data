@@ -1,0 +1,19 @@
+{
+  "event": "2020p475488",
+  "date": "2020-06-24",
+  "magnitude": "5.888094491",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2020/2020p475488.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2020/2020p475488.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "c1dc17c93464745b8f991dc7b9b82786de60a5ac77bd697fd6db4ba3c604a33b",
+  "station": "SCTS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "475.827",
+  "distance_km": "83",
+  "member": "2020p475488/Filtered_time_series/2020p475488_NZ_SCTS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x3ad78aac",
+  "sha256": "cd6e3231579f9c630e339f6ae35370ff3e232282d6af1810ab3adbe119573029",
+  "nbytes": 5637003
+}

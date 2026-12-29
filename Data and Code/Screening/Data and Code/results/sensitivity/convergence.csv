@@ -1,0 +1,16 @@
+﻿model,coarse,fine,difference_pct,changed,delta_s,same_end,ok
+Fix,H1,mesh,-0.072399905250397634,False,,True,True
+Fix,H1,half,-0.029083863476331295,False,,True,True
+Fix,half,quarter,-0.0030996641275815584,False,,True,True
+Head,H1,mesh,-0.094831985368770688,False,0,True,True
+Head,H1,half,-4.3298697960381105e-13,False,0.002500000000001279,True,True
+Head,half,quarter,3.6992631180510216e-11,False,0.0012499999999988631,True,True
+K80,H1,mesh,-0.094716059567823141,False,0,True,True
+K80,H1,half,-0.0064401638743882827,False,0.0024999999999995026,True,True
+K80,half,quarter,-0.0027750603214138359,False,0,True,True
+P80d5,H1,mesh,-0.096180214967434008,False,0,True,True
+P80d5,H1,half,-0.019771337865315264,False,0,True,True
+P80d5,half,quarter,-3.9850345245895369e-10,False,0.0012500000000006395,True,True
+P80d8,H1,mesh,-0.098346169637686387,False,0,True,True
+P80d8,H1,half,-0.01494242477589891,False,0,True,True
+P80d8,half,quarter,1.127542503809309e-10,False,0.0012500000000006395,True,True

@@ -1,0 +1,20 @@
+{
+  "event": "2020p391429",
+  "date": "2020-05-24",
+  "magnitude": "5.84628854",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2020/2020p391429.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2020/2020p391429.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "5624554b1062519fded397831a4d244d762ba40a540befd19d1055756f536ff5",
+  "station": "FXBS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "1105.168",
+  "distance_km": "21",
+  "member": "2020p391429/Filtered_time_series/2020p391429_NZ_FXBS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x2177aa20",
+  "sha256": "bc90c7649806417c713f53cdca46dfa5709d8953f8503a0124a64a3cdacf23c6",
+  "nbytes": 5638538,
+  "recovery": "member CRC + both sizes"
+}

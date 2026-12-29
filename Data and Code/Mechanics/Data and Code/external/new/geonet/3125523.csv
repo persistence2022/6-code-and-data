@@ -1,0 +1,7 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T03:25:27 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+3125523,2009-07-16T22:18:23,33,Mw,5.7,NZ,RRKS,20,-46.147,167.473,59,104,55.038,131.112,127.933,0.561,1.337,1.304,0.365,0.874,0.655,1.377,4.281,3.301,0.404,0.618,0.498,0.121,0.116,0.146,Rarakau
+3125523,2009-07-16T22:18:23,33,Mw,5.7,NZ,WHZ,20,-45.892,167.947,345,145,12.082,25.635,17.798,0.123,0.261,0.181,0.115,0.145,0.115,0.361,0.694,0.509,0.052,0.105,0.051,0.017,0.015,0.007,Wether Hill Road

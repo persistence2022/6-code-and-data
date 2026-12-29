@@ -1,0 +1,19 @@
+{
+  "event": "2808298",
+  "date": "2007-10-15",
+  "magnitude": "6.70000000000000018",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/2808298.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/2808298.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "2812351f310fddbacdf6acc56c34b85d7525d9b72ab8a2c0e0339d1c21c1d386",
+  "station": "NSBS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "583.140",
+  "distance_km": "128",
+  "member": "2808298/Filtered_time_series/2808298_NZ_NSBS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x8246e81e",
+  "sha256": "a8c3a99f5bd7544fcd15367c724e9ed5ae9fc5a64e4de4e7acd5fb6983fad674",
+  "nbytes": 2768556
+}

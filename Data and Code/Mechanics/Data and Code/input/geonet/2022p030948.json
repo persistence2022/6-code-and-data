@@ -1,0 +1,19 @@
+{
+  "event": "2022p030948",
+  "date": "2022-01-12",
+  "magnitude": "5.816731316",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2022/2022p030948.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2022/2022p030948.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "d010b0a5a7b590f60b88afd6e1d4be708cf6c23b6cc89ea30013afa0a51970d5",
+  "station": "EKTS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "619.557",
+  "distance_km": "176",
+  "member": "2022p030948/Filtered_time_series/2022p030948_NZ_EKTS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xa5ae6d30",
+  "sha256": "132980c75bf7c476cd6567a6d1ad6e2c08c9ebd4d8a80ac460929fed0800cb61",
+  "nbytes": 5699097
+}

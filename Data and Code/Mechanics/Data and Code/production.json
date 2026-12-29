@@ -1,0 +1,10 @@
+{
+  "subframes": 8,
+  "changed_parameter": "jacket elements per original member",
+  "reason": "Development-set mesh convergence. The 2 to 4 and 4 to 8 comparisons exceeded the 1 percent diagnostic on pile response. All other primary decisions are fixed.",
+  "extra_damping": [
+    0.01,
+    0.05
+  ],
+  "gravity_sensitivity": true
+}

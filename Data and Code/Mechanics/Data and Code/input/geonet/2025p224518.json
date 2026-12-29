@@ -1,0 +1,19 @@
+{
+  "event": "2025p224518",
+  "date": "2025-03-25",
+  "magnitude": "6.773499071097496",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2025/2025p224518.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2025/2025p224518.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "258a1f93e56f4f39d7b8450c78e2bf7ef3a93136a2ec15e55e0f29462d6ca14f",
+  "station": "PYZ",
+  "location": "21",
+  "rank": 1,
+  "pga1_mm_s2": "283.524",
+  "distance_km": "102",
+  "member": "2025p224518/Filtered_time_series/2025p224518_NZ_PYZ_21HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xc8150bba",
+  "sha256": "9b8581767b818d915f1dcd2d1c46c71e0f6ba128bae0543bc60304d85f4a1e52",
+  "nbytes": 7516304
+}

@@ -1,0 +1,12 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T01:58:42 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,MANS,20,-45.521,167.278,260,51,1196.078,1710.400,1313.334,12.192,17.435,13.388,6.572,9.506,12.330,20.926,43.707,20.941,3.982,6.048,9.649,1.519,1.136,1.412,Manapouri Power Station
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,TAFS,20,-45.417,167.719,221,74,1398.371,1415.286,1505.100,14.255,14.427,15.343,7.904,15.989,19.439,16.243,35.865,42.558,11.877,32.361,17.454,3.459,6.052,9.495,Te Anau Fire Station
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,MSZS,20,-44.673,167.926,18,104,695.324,690.000,773.182,7.088,7.034,7.882,3.947,5.025,5.243,11.764,16.742,25.646,3.134,4.840,4.837,0.487,0.611,0.392,Milford Sound
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,WHZ,20,-45.892,167.947,345,117,208.559,231.089,305.989,2.126,2.356,3.119,0.677,0.989,1.730,2.282,4.408,10.237,0.499,0.802,1.065,0.079,0.072,0.094,Wether Hill Road
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,MOSS,20,-45.668,168.238,303,122,577.673,662.356,731.160,5.889,6.752,7.453,7.064,6.377,7.871,11.730,14.395,15.286,8.964,10.272,11.893,1.795,1.280,2.229,Mossburn School
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,QTPS,20,-45.032,168.663,327,145,742.389,1027.568,874.614,7.568,10.475,8.916,6.092,6.396,6.660,21.996,35.146,23.591,3.728,12.474,10.730,0.776,0.623,0.489,Queenstown Police Station
+2103645,2003-08-21T12:12:49,24,Mw,7.1,NZ,WNPS,20,-44.695,169.143,287,190,374.684,594.422,503.919,3.819,6.059,5.137,5.038,10.655,9.966,6.426,10.267,14.450,6.682,10.448,7.891,1.286,5.085,5.764,Wanaka National Park Headquarters

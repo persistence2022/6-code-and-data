@@ -1,0 +1,12 @@
+{
+  "url": "https://raw.githubusercontent.com/mmrocze2/IEA-15-240-RWT/da77a393569b6c5ddf7aa424e5b0a92d37eba833/OpenFAST/IEA-15-240-RWT/IEA-15-240-RWT_ElastoDyn_blade.dat",
+  "sha256": "26e734c27277052b612200f32fd19189b98b9399126e983c8722eb7deecc0813",
+  "git_item": {
+    "path": "OpenFAST/IEA-15-240-RWT/IEA-15-240-RWT_ElastoDyn_blade.dat",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "1402b0b444bc97e12e1eb2b6401420b5d6002f67",
+    "size": 9247,
+    "url": "https://api.github.com/repos/mmrocze2/IEA-15-240-RWT/git/blobs/1402b0b444bc97e12e1eb2b6401420b5d6002f67"
+  }
+}

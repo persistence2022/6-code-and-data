@@ -1,0 +1,19 @@
+{
+  "event": "2015p305812",
+  "date": "2015-04-24",
+  "magnitude": "6.23312055099999984",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2015/2015p305812.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2015/2015p305812.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "bbf15d5b8e298a9cd60740953d3eb71da3cd94d4fd8f4a245576e9c360714ce0",
+  "station": "MOLS",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "3012.555",
+  "distance_km": "16",
+  "member": "2015p305812/Filtered_time_series/2015p305812_NZ_MOLS_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xa6bc6feb",
+  "sha256": "8f715384335f82c4827e85daf444fbcc3212b3616f38659756b121968f1856d6",
+  "nbytes": 2252759
+}

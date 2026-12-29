@@ -1,0 +1,9 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T01:45:56 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+1803016,2001-10-15T03:49:38,40,Mw,5.5,NZ,NGHS,20,-39.486,176.915,70,28,102.673,285.689,183.031,1.047,2.912,1.866,0.936,1.958,1.505,2.361,10.714,5.614,0.679,2.090,1.494,0.103,0.205,0.396,Napier Girls High School
+1803016,2001-10-15T03:49:38,40,Mw,5.5,NZ,PWZ,20,-40.030,176.862,66,39,74.918,262.725,193.376,0.764,2.678,1.971,0.785,2.519,1.795,1.900,7.900,4.512,1.096,3.747,2.416,0.139,0.326,0.240,Pawanui
+1803016,2001-10-15T03:49:38,40,Mw,5.5,NZ,KNZ,20,-39.022,177.674,32,110,4.193,7.936,6.922,0.043,0.081,0.071,0.035,0.123,0.139,0.090,0.145,0.155,0.064,0.176,0.257,0.011,0.053,0.045,Kokohu
+1803016,2001-10-15T03:49:38,40,Mw,5.5,NZ,TPPS,20,-38.686,176.067,380,125,19.235,38.811,45.004,0.196,0.396,0.459,0.361,0.548,0.727,0.475,0.977,0.962,0.422,0.677,0.940,0.120,0.134,0.223,Taupo Police Station

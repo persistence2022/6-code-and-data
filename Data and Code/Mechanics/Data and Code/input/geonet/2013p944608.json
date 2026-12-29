@@ -1,0 +1,19 @@
+{
+  "event": "2013p944608",
+  "date": "2013-12-16",
+  "magnitude": "6.13637722899999982",
+  "filter": "retained",
+  "split": "development",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=2013/2013p944608.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=2013/2013p944608.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "73ff06c1a07fe09bc337cc297c7b6015e9e6058ae6b278c2e755f9da7e6c4e67",
+  "station": "SYZ",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "1054.463",
+  "distance_km": "240",
+  "member": "2013p944608/Filtered_time_series/2013p944608_NZ_SYZ_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0xe7dfbedf",
+  "sha256": "48ffb2e1f4cad1eb364daeb2ef6ae4f1cba760bc5ad0b94966a1775149a2b377",
+  "nbytes": 3337849
+}

@@ -1,0 +1,11 @@
+# dataset: GeoCSV 2.0
+# field_unit: UTF-8,UTC,km,UTF-8,,UTF-8,UTF-8,UTF-8,degree,degree,m,km,mm/s/s,mm/s/s,mm/s/s,%g,%g,%g,cm/s,cm/s,cm/s,%g,%g,%g,%g,%g,%g,%g,%g,%g,UTF-8
+# field_type: string,datetime,float,string,float,string,string,string,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,float,string
+# creation_date: 2021-08-25T02:01:31 UTC
+Event Id,Origin,Depth,Mag Type,Magnitude,Network,Station,Location,Latitude,Longitude,Elevation,Epicentral Distance,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGA Vertical,PGA Horizontal 1,PGA Horizontal 2,PGV Vertical,PGV Horizontal 1,PGV Horizontal 2,PSA 0.3 Vertical,PSA 0.3 Horizontal 1,PSA 0.3 Horizontal 2,PSA 1.0 Vertical,PSA 1.0 Horizontal 1,PSA 1.0 Horizontal 2,PSA 3.0 Vertical,PSA 3.0 Horizontal 1,PSA 3.0 Horizontal 2,Site Name
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,KAFS,20,-38.084,176.709,39,19,457.080,652.623,482.688,4.659,6.653,4.920,1.451,2.866,2.955,4.532,11.448,19.794,1.705,3.614,3.540,0.286,0.964,0.576,Kawerau Fire Station
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,ROPS,20,-38.136,176.255,294,27,196.121,266.229,220.239,1.999,2.714,2.245,0.531,1.386,0.731,2.417,5.384,3.702,0.307,0.793,0.369,0.041,0.149,0.141,Rotorua Police Station
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,WKHS,20,-37.962,176.985,10,42,101.454,125.735,110.837,1.034,1.282,1.130,0.264,0.832,1.117,1.921,2.344,2.362,0.443,0.996,1.024,0.069,0.117,0.107,Whakatane High School
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,TBCS,20,-37.703,176.157,33,46,63.955,110.196,111.703,0.652,1.123,1.139,0.479,0.994,1.068,1.429,2.274,1.862,0.441,1.594,1.337,0.164,0.366,0.361,Tauranga Boys College
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,RUAS,20,-38.148,177.008,46,46,30.591,28.074,30.135,0.312,0.286,0.307,0.266,0.775,0.386,0.704,0.545,0.672,0.399,0.542,0.695,0.089,0.360,0.211,Ruatoki School
+2266243,2004-07-18T04:22:22,5,Mw,5.4,NZ,URZ,20,-38.259,177.111,95,59,18.345,17.265,16.254,0.187,0.176,0.166,0.116,0.142,0.100,0.654,0.185,0.374,0.128,0.112,0.102,0.026,0.062,0.046,Urewera

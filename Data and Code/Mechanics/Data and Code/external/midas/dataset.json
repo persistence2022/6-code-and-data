@@ -1,0 +1,16 @@
+{
+  "doi": "10.4121/d04edde3-c05d-4818-9f64-bf1a2f3f86a6.v1",
+  "archive": "https://data.4tu.nl/file/d04edde3-c05d-4818-9f64-bf1a2f3f86a6/4a214cd7-6bb4-46e6-8975-8e45c9d69297",
+  "archive_sha256": "3b22040b9ec7a5d0384b71d443e229d48402909ab06310fb33225c57914ec4de",
+  "publisher": "4TU.ResearchData",
+  "year": 2026,
+  "version": 1,
+  "creator": [
+    "Huan Wang",
+    "Amin Askarinejad",
+    "Federico Pisanò"
+  ],
+  "title": "MIDAS centrifuge dataset: Cyclic lateral response of monopiles in sand from centrifuge tests conducted at TU Delft",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "use": "M1 and M2 are unmodified CSV files in model units. Only derived results are transformed."
+}

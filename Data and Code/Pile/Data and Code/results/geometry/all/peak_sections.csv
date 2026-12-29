@@ -1,0 +1,2 @@
+﻿family,grid_step_m,b5_m,b8_first_m,b8_second_m,projection_lower,projection_upper,peak5_lower_MNm,peak5_upper_MNm,peak8_lower_MNm,peak8_upper_MNm,gap_lower_MNm,gap_upper_MNm,other_upper_MNm,angle_deg,next5_margin_MNm,next8_margin_MNm
+80,0.125,6.5,6.625,6.75,0.743560820502,0.743560820504,65.907455054075,65.907455054102,61.293065208802,61.293065208827,4.614389845272,4.614389845275,4.610674604130,140.79579605309007,0.025035132739,0.031788367421

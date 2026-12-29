@@ -1,0 +1,5 @@
+﻿mesh_m,event,b_m,station,group,admissible_sets,union,intersection,leaves,accepted,side,gap_halfwidth_lower,shared_m,low_partner_m,high_partner_m,low_tick,high_tick,low_end,high_start,overlap_lower
+0.25,2023p310616,7,WBFS,evaluation,8,31,3,7795,0,HLHH,0.00019147341800000001,,,,,,,,
+0.25,2958743,7,NCHS,new,8,31,3,221,0,HLHH,0.171092202119,,,,,,,,
+0.5,1894490,7,KFHS,new,8,31,3,192,1,,,2.5,19.5,6,33161216,36306944,0.70052541824299996,0.27799963389400001,0.42252578434900001
+0.5,2958743,7,NCHS,new,8,31,3,223,0,HLHH,0.0041536515410000004,,,,,,,,

@@ -1,0 +1,19 @@
+{
+  "event": "3499092",
+  "date": "2011-04-18",
+  "magnitude": "6.59999999999999964",
+  "filter": "retained",
+  "split": "evaluation",
+  "summary_url": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/summary-latest/id_prefix=0000/3499092.summary.geocsv.csv",
+  "archive": "https://geonet-open-data.s3.ap-southeast-2.amazonaws.com/seismic-products/strong-motion/geocsv/filtered-ts/id_prefix=0000/3499092.filtered-ts.geocsv.csv.zip",
+  "summary_sha256": "16aebc8522c8a5e68b93647556f396612fb802b3b70d4c375ca99dcf6026ec3b",
+  "station": "HAZ",
+  "location": "20",
+  "rank": 1,
+  "pga1_mm_s2": "11.411",
+  "distance_km": "423",
+  "member": "3499092/Filtered_time_series/3499092_NZ_HAZ_20HN_BP4_0.05_80.filtered.geocsv.csv",
+  "crc32": "0x225c21",
+  "sha256": "93f7f4bcc88196ded7d0977a16fcc29a69ad1918b08bee62186f227e1de487c2",
+  "nbytes": 7576583
+}
