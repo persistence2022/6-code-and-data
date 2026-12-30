@@ -2,10 +2,10 @@ from pathlib import Path
 import hashlib,json
 def sha(p):
     with Path(p).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
-VERSION=sha(__file__)
+GUARD_DIGEST=sha(__file__)
 def side(p):return p.with_name(p.name+'.receipt')
 def record(p,key):
-    return {'key':key,'item':p.name,'sha':sha(p),'length':p.stat().st_size,'guard':VERSION}
+    return {'key':key,'item':p.name,'sha':sha(p),'length':p.stat().st_size,'guard':GUARD_DIGEST}
 def signed(p,key):
     try:return p.is_file() and side(p).is_file() and json.loads(side(p).read_text(encoding='utf8'))==record(p,key)
     except (OSError,ValueError):return False

@@ -30,7 +30,7 @@ def doc(archive,dest):
     with (dest/'inventory.csv').open('w',encoding='utf-8-sig',newline='')as f:
         w=csv.DictWriter(f,list(rows[0]));w.writeheader();w.writerows(rows)
     (dest/'dataset.json').write_text(json.dumps(dict(doi=doi,archive=link,archive_sha256=expected,
-       publisher='4TU.ResearchData',year=2026,version=1,creator=['Huan Wang','Amin Askarinejad','Federico Pisanò'],
+       publisher='4TU.ResearchData',year=2026,creator=['Huan Wang','Amin Askarinejad','Federico Pisanò'],
        title='MIDAS centrifuge dataset: Cyclic lateral response of monopiles in sand from centrifuge tests conducted at TU Delft',
        license='https://creativecommons.org/licenses/by/4.0/',use='M1 and M2 are unmodified CSV files in model units. Only derived results are transformed.'),
        ensure_ascii=False,indent=2),encoding='utf8')

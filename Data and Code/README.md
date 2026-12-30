@@ -2,7 +2,7 @@
 
 ## Reproducing the article
 
-Run the commands below from the top level of `Data and Code` after cloning the repository or extracting the supplied archive. Retain the directory structure. The numerical workflow uses the data and plotting scripts within each study. References to editable diagrams in the adjacent `Figures/Sources` folder refer to the manuscript artwork package. A short path on a drive with sufficient free space helps on Windows. Each analysis command writes to a new directory outside the article. Use a 64-bit Python environment with assertions enabled. The calculations use CPython 3.12 and the packages specified in `requirements.txt`. Install them in an activated virtual environment with `python -m pip install -r requirements.txt`. The full calculation needs at least 30 GB of free space for intermediate results.
+Start in `Data and Code` after cloning the repository or extracting the archive. Keep the directory structure intact. In an active 64-bit CPython environment, install the dependencies with `python -m pip install -r requirements.txt`. The interpreter must provide `hashlib.file_digest` and support assertions. Each command writes to a new directory outside the source tree. Allow at least 30 GB of working space for the full calculation. On Windows, use a short path.
 
 ### Restore the motion archives
 
@@ -31,7 +31,7 @@ Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison wit
 
 | Directory | Article item | Instructions |
 | --- | --- | --- |
-| [Overview](Overview/Data%20and%20Code/README.md) | Figure 1 | Coordinates, record traces, gauge moments and peak intervals used in the drawing |
+| [Overview](Overview/Data%20and%20Code/README.md) | Figure 1 | Jacket geometry, records, moment profiles, sensor layouts and the reading domain |
 | [Model](Model/Data%20and%20Code/README.md) | Figure 2 and Table 1 | Jacket geometry, support properties, modal results and section sampling |
 | [Pile](Pile/Data%20and%20Code/README.md) | Figures 3 to 5 and Table 2 | Static recovery, convex hulls, moment bounds and signed measurements |
 | [Direction](Direction/Data%20and%20Code/README.md) | Figures 6 to 8 and Table 3 | Exchange of head histories, changes in peak moment and rotation of the recorded pair |
@@ -40,7 +40,7 @@ Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison wit
 | [Screening](Screening/Data%20and%20Code/README.md) | Figures 15 and 16 and Table 6 | Stress thresholds, station resampling and modal estimates |
 | [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 17 and Table 7 | Shared profiles, sensor combinations and continuous recovery |
 
-The calculations in `comparisons.py` support the discussion. Keep its topic directories in the relative positions shown here. The drawings for Figures 1, 2, S10 and S18 are editable PowerPoint slides in `../Figures/Sources`. The other 50 figures come from numerical plotting programs. The plotting programs use the same numerical series for each export format. The numerical values in `../Tables` correspond to the seven article tables and 26 supplementary tables. The study folders contain local copies used by the programs.
+The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 50 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 26 supplementary tables. The programs use local copies in the study folders.
 
 ### Reflected member ends
 
@@ -51,7 +51,7 @@ The columns `mirror_only` and `group_change` in `critical_sets.csv` and `preload
 ### Motion archives
 
 * `Histories/Pile_recovery.zip` contains 100 condensed support histories for 25 earthquakes, two structural axes and two stiffness families. The three pile heads and 13 profiles per family give 3900 peak comparisons. The compact table records 307 governing states.
-* `Histories/Inference.zip` contains the data for 512 response histories from 59 earthquakes. The extraction compares the arrays used in inference with the compact inputs. These cases share earthquakes with the static recovery calculations. Neither the number of arrays nor the number of recovered peaks is a count of independent observations.
+* `Histories/Inference.zip` contains the data for 512 response histories from 59 earthquakes. The extraction compares the arrays used in inference with the compact inputs. These cases share earthquakes with the static recovery calculations. The independent sampling unit is the earthquake.
 * The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes.
 
 ### Contributions by depth and robustness to measurement error
@@ -70,7 +70,7 @@ python -B -X utf8 reproduce_article.py "../../Matched" --mode matched --analysis
 
 ## Numerical studies and source files
 
-Keep this directory beside `Figures` and `Tables`. Each study has its own input, analysis and plotting routines. The CSV files in the adjacent Tables directory retain the numerical values used for display. The Word tables use display precision. Figure and table numbers without S refer to the main article.
+Keep the research folders together. The CSV tables preserve numerical inputs and derived values at their stored precision. The corresponding Word tables round values for display. The prefix S identifies supplementary figures and tables. For Table S6, multiply the gap in meganewton metres by 1000 to obtain kilonewton metres. Multiply the radius in percent by 10 000 to obtain parts per million. The percentage conversion also applies to the drift change in Table S22. Lower and upper bounds are rounded outwards after conversion. The event counts and threshold decisions use the stored values.
 
 | Study | Supplementary sections | Figures | Tables | Basis of the calculation |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Keep this directory beside `Figures` and `Tables`. Each study has its own input,
 | Compatibility | S8 | S28 to S36 | S21 to S26 | Rotated responses, common head histories, interval enclosures and admissible measurements |
 | Tolerance | S8.16 | S37 | | Error range, continuous radii and station weighting |
 
-The project uses 64-bit CPython 3.12.16 on Windows. The combined `requirements.txt` lists the numerical and graphics dependencies. The individual dependency lists accompany the corresponding programs. Keep assertions enabled. Use Times New Roman for the artwork. EMF export requires Windows GDI. MATLAB R2024b is needed only to repeat the separate MATLAB calculations described below.
+The calculations use 64-bit CPython on Windows. The main dependency list covers numerical analysis and plotting. Each study also has its own list. Use Times New Roman for figures and Windows GDI for EMF export. MATLAB is needed to repeat the separate calculations described below.
 
 ## Running the five numerical studies separately
 
@@ -101,7 +101,7 @@ python -B -X utf8 study_all.py "../../Selected" --mode full --study Inference Co
 
 The complete Mechanics calculation starts from the input files, runs for several hours and needs substantial temporary storage. Allow at least 30 GB for its outputs and scratch files. The reference machine has 64 GB of memory. Set `JACKET_WORKERS` to 1 to serialize the primary structural loop. The other studies can run separately from the supplied inputs. The `--workers` setting applies to Inference and Screening. The latter accepts up to eight workers.
 
-To repeat the MATLAB checks as part of a fresh Mechanics calculation, make the R2024b executable available as `matlab` or set the environment variable `MATLAB` to its full path. The following command includes the full Python solution.
+To repeat the MATLAB checks as part of a fresh Mechanics calculation, make the MATLAB executable available as `matlab` or set the environment variable `MATLAB` to its full path. The following command includes the full Python solution.
 
 ```text
 python -B -X utf8 study_all.py "../../IndependentSolver" --study Mechanics --mode full --matlab --emf
@@ -114,8 +114,8 @@ Without `--matlab`, Fig. S5(d) uses the supplied solver comparison. The optional
 * In the output for Mechanics, `Data and Code/production/results/main` holds the primary results, `Data and Code/results` contains the other analyses, `Data and Code/table_data` holds the tabulations and `Figures` contains the plots.
 * Centrifuge and Inference write the numerical results in `analysis` and the supplied article and supplementary artwork in `art`. The collocation solutions for the centrifuge profiles are in `collocation.csv`.
 * Screening writes its analyses under `analysis/results` and prepares plots and tables under `analysis/generated`. Compatibility writes the numerical comparisons under `analysis/results`, the tables under `analysis/Tables` and the plots under `analysis/artwork`. In plots mode these four studies each use `art`.
-* Figures S10 and S18 are editable PowerPoint diagrams. Their slide files are in the manuscript folder under `Figures/Sources`. The analysis programs reconstruct the quantitative plots. The PowerPoint drawings retain the instrument positions, member geometry and annotations separately.
-* The accompanying directories under `Figures/Sources` preserve the plotting programs. Executable copies are placed next to the data in each study. The `plot_data` folders contain the numerical series used for the artwork.
+* Figures S10 and S18 are editable PowerPoint diagrams. Their slide files are in the artwork package under `Figures/Supplementary_Information/Sources`. The analysis programs reconstruct the quantitative plots. The PowerPoint drawings retain the instrument positions, member geometry and annotations separately.
+* The Sources folders in the main and supplementary artwork directories preserve the plotting programs. Executable copies are placed next to the data in each study. The `plot_data` folders contain the numerical series used for the artwork.
 
 ## Data sources and processing
 
@@ -139,3 +139,16 @@ python -B -X utf8 compare_studies.py --mechanics "../../ModuleAnalysis/Mechanics
 ```
 
 See [Mechanics](Mechanics/README.md), [Centrifuge](Centrifuge/Data%20and%20Code/README.md), [Inference](Inference/Data%20and%20Code/README.md), [Screening](Screening/Data%20and%20Code/README.md) and [Compatibility](Compatibility/Data%20and%20Code/README.md) for individual commands, units, data types and numerical criteria.
+
+
+## Editable artwork in the full article package
+
+The numerical analyses run from Data and Code. The separate artwork directory in the full package contains the grouped PowerPoint slides, figure data and drawing programs. The manuscript and supplementary figures are organized by figure number within PDF, SVG, EMF and Sources. The two summary drawings also have complete drawing programs. For these programs use Windows, desktop Microsoft PowerPoint, Times New Roman and Cambria Math. Install the artwork dependencies from a PowerShell prompt in Data and Code. Give each command a new output directory and retain the relative positions of the manuscript, data, tables and artwork folders.
+
+~~~powershell
+python -m pip install python-pptx pywin32 lxml Pillow numpy PyMuPDF XlsxWriter
+python -B -X utf8 ../Figures/Figure_1_Methodology_final/Sources/draw.py ../../Method_diagram
+python -B -X utf8 ../Figures/graphical_abstract_final/Sources/draw.py ../../Visual_summary
+~~~
+
+Each command builds an editable drawing from the article data and exports a single slide as PDF and EMF. The SVG contains vector outlines from the PDF. The embedded chart workbooks in the graphical abstract are also available separately under Source_Data. The software used for the quantitative models and plots is specified in the numerical requirements file.

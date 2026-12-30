@@ -2,7 +2,7 @@
 
 ## Running the analysis
 
-Use CPython 3.12.16 with the dependencies in `requirements.txt`. Numerical calculations use NumPy, SciPy and pandas. The figure programs require Matplotlib and Times New Roman. Windows GDI, Pillow and PDFium provide the EMF export and the independent image comparison. Keep the sibling folders `Figures/Sources`, `Tables` and `Data and Code` together. The calculations read local inputs. An internet connection and a separate data download are unnecessary.
+Use CPython with the dependencies in `requirements.txt`. Numerical calculations use NumPy, SciPy and pandas. The figure programs require Matplotlib and Times New Roman. Windows GDI, Pillow and PDFium provide the EMF export and the independent image comparison. Keep the sibling folders `Figures/Sources`, `Tables` and `Data and Code` together. The calculations read local inputs. An internet connection and a separate data download are unnecessary.
 
 Start in `Data and Code/Centrifuge/Data and Code`. Choose different, new output directories outside the distributed material. Keep Python assertions enabled. The examples use sibling directories above the manuscript folder.
 

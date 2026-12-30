@@ -2,7 +2,7 @@
 
 ## Fig. 2
 
-The editable drawing is in `../../../Figures/Sources/Fig2.pptx`. The coordinates, connectivity, tube properties and reference pile head matrix in the Fig2 directory were extracted and reorganized from the [public jacket model](https://github.com/mmrocze2/IEA-15-240-RWT/tree/da77a393569b6c5ddf7aa424e5b0a92d37eba833/OpenFAST/IEA-15-240-RWT-Jacket_60m_water_depth) described by [Mroczek et al.](https://doi.org/10.5194/wes-8-807-2023). The upstream license accompanies the numerical input files.
+The full article package includes the editable drawing in `../../../Figures/Main_Manuscript/Sources/Fig2.pptx`. The coordinates, connectivity, tube properties and reference pile head matrix in the Fig2 directory were extracted and reorganized from the [public jacket model](https://github.com/mmrocze2/IEA-15-240-RWT/tree/da77a393569b6c5ddf7aa424e5b0a92d37eba833/OpenFAST/IEA-15-240-RWT-Jacket_60m_water_depth) described by [Mroczek et al.](https://doi.org/10.5194/wes-8-807-2023). The upstream license accompanies the numerical input files.
 
 The joint coordinates are in metres relative to mean sea level. Member endpoints refer to joint IDs and section numbers refer to the property file. The six coordinates of the head matrix comprise three translations and three rotations about the global axes, in that order. Forces are in newtons, moments in newton metres, displacements in metres and rotations in radians. Drawing positions in objects.csv are in points. The colours are hexadecimal RGB values.
 
@@ -14,7 +14,7 @@ Modal_data.csv contains the model outputs used by the table. Run the following c
 python make_table.py
 ```
 
-Table1.csv contains the corresponding values before display rounding. Division by 1000 converts support mass from kilograms to tonnes. Multiplication by 100 converts the retained effective mass fraction along the second horizontal axis to a percentage. The natural frequency is in hertz. Active coordinates and retained modes are integer counts. The original Word table is editable.
+Table1.csv contains the corresponding values before display rounding. Division by 1000 converts support mass from kilograms to tonnes. Multiplication by 100 converts the retained effective mass fraction along the second horizontal axis to a percentage. The natural frequency is in hertz. Active coordinates and retained modes are integer counts. The table reports mass per horizontal axis.
 
 ## Pile depth resolution
 
@@ -40,4 +40,4 @@ To extract the envelopes again from a complete set of model outputs, supply the 
 python compare_depths.py --source "../../../../Analysis/Mechanics/Data and Code" --save "../../../../extracted.npz"
 ```
 
-The extraction pairs the two meshes by earthquake and model. It reads pile_depth_MNm from the corresponding Y histories. Python 3.11 or later is required for the file digest check.
+The extraction pairs the two meshes by earthquake and model. It reads pile_depth_MNm from the corresponding Y histories. The file integrity check uses the standard library function `hashlib.file_digest`.

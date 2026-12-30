@@ -4,7 +4,7 @@ The calculations condition on simulated pile head motions. A simulated reading o
 
 ## Run the analysis
 
-Extract the complete study folder. Keep the Figures and Data and Code folders side by side under the study folder. Open a shell in `Data and Code/Inference/Data and Code`. Use Python 3.12.16 with the packages in requirements.txt. Numerical analysis uses NumPy, SciPy and pandas. Matplotlib and Times New Roman are required for the figures. Windows GDI, PDFium and Pillow support vector EMF production. Supply new output paths outside the study folder.
+Extract the complete study folder. Keep the Figures and Data and Code folders side by side under the study folder. Open a shell in `Data and Code/Inference/Data and Code`. Use Python with the packages in requirements.txt. Numerical analysis uses NumPy, SciPy and pandas. Matplotlib and Times New Roman are required for the figures. Windows GDI, PDFium and Pillow support vector EMF production. Supply new output paths outside the study folder.
 
 ```text
 python -B analyse.py --test

@@ -14,7 +14,6 @@ def run(*args):
 def main():
     if not __debug__ or os.environ.get('PYTHONOPTIMIZE'):
         raise RuntimeError("Run with Python assertions enabled")
-    print("Interpreter",sys.version.split()[0],"NumPy",np.__version__,"SciPy",scipy.__version__,flush=True)
     for t in table("context/sources.csv"):
         assert digest(ROOT/"context"/t["filename"])==t["SHA256"]
     files=[q for q in (ROOT/"reference").glob("*.csv")]+[ROOT/"reference"/"LICENSE.txt"]

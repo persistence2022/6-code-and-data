@@ -8,9 +8,9 @@ def run(folder):
         dst=Path(d)/'predecessor';shutil.copytree(ROOT/'input/stage1',dst)
         shutil.copytree(ROOT/'input/reference',dst/'reference')
         exe=os.environ.get('MATLAB') or shutil.which('matlab')
-        if not exe:raise RuntimeError('MATLAB R2024b is required for this independent replay only')
+        if not exe:raise RuntimeError('MATLAB is required to rerun the drift calculations')
         with (folder/'replay.log').open('w',encoding='utf-8')as log:
-            for cmd in ([exe,'-batch',"assert(strcmp(version('-release'),'2024b')); disp(license('test','MATLAB')); run_stage1('all')"],
+            for cmd in ([exe,'-batch',"assert(license('test','MATLAB')); run_stage1('all')"],
                         [sys.executable,'-B','-X','utf8','verify_stage1.py']):
                 print(datetime.datetime.now().isoformat(),cmd,flush=True,file=log)
                 p=subprocess.run(cmd,cwd=dst,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,

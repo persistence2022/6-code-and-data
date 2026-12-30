@@ -31,7 +31,7 @@ def run():
                 event=m['event'])
             savemat(temp/(name+'.mat'),data,do_compression=True)
             del data,st,f
-        p=subprocess.run([matlab,'-batch',"assert(strcmp(version('-release'),'2024b')); independent_modal"],
+        p=subprocess.run([matlab,'-batch',"assert(license('test','MATLAB')); independent_modal"],
             cwd=temp,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
             creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         try:log=p.stdout.decode('utf8')

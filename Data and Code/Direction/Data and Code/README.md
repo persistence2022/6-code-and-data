@@ -22,7 +22,7 @@ One earthquake is the sampling unit. The site records are ground accelerations. 
 
 Keep `Data and Code` and `Figures` side by side. Run the commands in this guide from `Data and Code/Direction/Data and Code` after extracting the complete package. Use a new output directory for each command that generates data. The examples place the outputs outside the manuscript directory. Python assertions must be enabled.
 
-The numerical environment uses Python 3.12.16 and the packages in `requirements.txt`. The figures use Times New Roman. Use Windows with GDI and the listed PDFium binding for EMF output. Omitting `--emf` generates the PDF and SVG figures and Table 3.
+The numerical environment uses Python and the packages in `requirements.txt`. The figures use Times New Roman. Use Windows with GDI and the listed PDFium binding for EMF output. Omitting `--emf` generates the PDF and SVG figures and Table 3.
 
 ```shell
 python -B -X utf8 rebuild.py "../../../../artwork" --emf

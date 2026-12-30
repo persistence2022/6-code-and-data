@@ -1,5 +1,4 @@
 function independent_modal()
-fprintf("MATLAB %s, platform %s, licensed %d\n",version,computer,license('test','MATLAB'));
 names=["K80","P80d5"]; channels=["D","R","J","normal_MPa","pile_MNm"];
 T=table();
 for name=names

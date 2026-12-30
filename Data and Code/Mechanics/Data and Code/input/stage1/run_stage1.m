@@ -3,7 +3,6 @@ if nargin==0,mode="all";end
 mode=string(mode);
 assert(isscalar(mode)&&ismember(mode,["test","small","all"]))
 root=fileparts(mfilename('fullpath'));
-fprintf('Drift and foundation calculations | MATLAB %s | %s | %s\n',version,computer,mode)
 run_pilot("test");
 run_reference("test");
 run_layers;

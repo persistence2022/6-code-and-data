@@ -115,6 +115,54 @@ def records(file):
     return dict(bounds=struct.unpack_from('<4i',raw,8),frame=struct.unpack_from('<4i',raw,24),
         device=struct.unpack_from('<4i',raw,72),records=dict(cnt),binary_ops=bits,
         bitmaps=sum(v[2]>0 for v in bits),length=i,sha256=hashlib.sha256(raw).hexdigest())
+def solid_region(path):
+    colors = {'Fig3': bytes.fromhex('d6e8f500'), 'Fig12': bytes.fromhex('e7eef300')}
+    if path.stem not in colors:
+        return 0
+    raw = path.read_bytes()
+    pos = 0
+    stream = []
+    while pos < len(raw):
+        kind, length = struct.unpack_from('<II', raw, pos)
+        if length < 8 or pos + length > len(raw):
+            raise ValueError('Invalid drawing record')
+        stream.append([kind, raw[pos:pos+length]])
+        pos += length
+    sequence = [kind for kind, record in stream]
+    center = [i for i, kind in enumerate(sequence) if kind == 94]
+    if not center:
+        return 0
+    expected = [33,98,17,75,39,37,76,20,24,36,94,37,19,37,86,37,19,37,36,24,20,76,37,34]
+    for i in reversed(center):
+        if sequence[i-10:i+14] != expected:
+            raise ValueError('Unrecognized vector fill sequence')
+        color = stream[i-6][1][16:20]
+        if color != colors[path.stem] or struct.unpack_from('<ii', stream[i][1], 40) != (8, 8):
+            raise ValueError('Unrecognized fill material')
+        for k in (i-4, i+11):
+            mode = struct.unpack_from('<I', stream[k][1], 40)[0]
+            n = struct.unpack_from('<I', stream[k][1], 96)[0]
+            if mode != 0x5a0049 or n:
+                raise ValueError('Unexpected bitmap source')
+        if sequence[i+14:i+18] != [19,39,37,59] or stream[i+15][1][16:20] != color:
+            raise ValueError('Expected solid fill path')
+        handles = [stream[j][1][8:12] for j in [i-6,i]]
+        cleanup = []
+        for handle in handles:
+            j = next((k for k in range(i+14,len(stream)) if stream[k][0] in (37,38,39,40,82,93,94,95) and stream[k][1][8:12] == handle),None)
+            if j is None:
+                continue
+            if stream[j][0] != 40:
+                raise ValueError('Unexpected brush reuse')
+            cleanup.append(j)
+        for k in sorted(cleanup,reverse=True):
+            del stream[k]
+        del stream[i-10:i+14]
+    result = bytearray(b''.join(item for _,item in stream))
+    struct.pack_into('<II',result,48,len(result),len(stream))
+    path.write_bytes(result)
+    return len(center)
+
 def execute(code):
     path=folder/'PDF'/(code+'.pdf');emf=folder/'EMF'/(code+'.emf')
     doc=pdf.PdfDocument(path);page=doc[0]
@@ -122,6 +170,7 @@ def execute(code):
     if '--proof-only' not in sys.argv:
         vector(page,emf)
         if '--retain-outlines' not in sys.argv:adjust=remove_duplicate_outline(emf)
+        solid_region(emf)
     info=records(emf);info['extra_outlines']=adjust
     ref=page.render(scale=6).to_pil().convert('RGB')
     verify=proof(emf,*ref.size)

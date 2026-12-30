@@ -51,7 +51,7 @@ def cli():
         d={'time':datetime.datetime.now().astimezone().isoformat(timespec='seconds'),**kw}
         with target.open('a',encoding='utf8') as f:print(json.dumps(d,ensure_ascii=False),file=f)
         print('DRIVER',d,flush=True)
-    emit(action='open',python=sys.version,task=a.task,steps=tasks,driver=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+    emit(action='open',task=a.task,steps=tasks,driver=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
     for cmd in tasks:
         args=cmd.split()
         emit(action='begin',step=cmd,entry=hashlib.sha256((home/args[0]).read_bytes()).hexdigest())

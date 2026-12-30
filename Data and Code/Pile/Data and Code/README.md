@@ -2,7 +2,7 @@
 
 ## Reproducing the calculations
 
-Keep `Data and Code`, `Figures` and `Tables` together under `Pile`. Run the following commands from `Data and Code/Pile/Data and Code` in a Python environment with the packages listed in `requirements.txt`. The numerical implementation uses Python 3.12.16 in 64-bit Windows. The plots use Times New Roman and STIX mathematical glyphs. The EMF exporter requires PDFium and Windows GDI. Leave Python assertions enabled.
+Keep `Data and Code`, `Figures` and `Tables` together under `Pile`. Run the following commands from `Data and Code/Pile/Data and Code` in a Python environment with the packages listed in `requirements.txt`. The numerical implementation uses Python on 64-bit Windows. The plots use Times New Roman and STIX mathematical glyphs. The EMF exporter requires PDFium and Windows GDI. Leave Python assertions enabled.
 
 ```text
 python -B rebuild.py all --emf --output "../../../../pile_calculation"

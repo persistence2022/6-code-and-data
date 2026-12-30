@@ -71,7 +71,7 @@ if __name__ == '__main__':
     parser.add_argument('--mode', choices=('full', 'test', 'plots'), default='full')
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--emf', action='store_true')
-    parser.add_argument('--matlab', action='store_true', help='Run the R2024b checks in a complete Mechanics calculation')
+    parser.add_argument('--matlab', action='store_true', help='Run the MATLAB checks in a complete Mechanics calculation')
     args = parser.parse_args()
     if args.matlab and ('Mechanics' not in args.study or args.mode != 'full'):
         parser.error('The MATLAB step requires Mechanics and full mode')

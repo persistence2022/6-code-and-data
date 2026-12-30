@@ -4,7 +4,7 @@ This analysis asks which simulated readings a family of soil profiles can explai
 
 ## Run from this directory
 
-Start in `Data and Code/Compatibility/Data and Code`. Keep the sibling Figures directory in place. The reference environment uses 64-bit Python 3.12.16 on Windows and the numerical and graphics packages in requirements.txt. Use a standard interpreter with assertions enabled. Windows GDI and Times New Roman are used for EMF export. The figures use Times New Roman. Each command that produces files expects a separate empty or new output directory outside the study folder.
+Start in `Data and Code/Compatibility/Data and Code`. The study folder contains the analysis and plotting inputs. The reference environment uses 64-bit Python on Windows and the numerical and graphics packages in requirements.txt. Keep assertions enabled. Windows GDI and Times New Roman are used for EMF export. The figures use Times New Roman. Each command that produces files expects a separate empty or new output directory outside the study folder.
 
 ```text
 python -B study.py --test

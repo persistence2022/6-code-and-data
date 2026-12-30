@@ -159,7 +159,7 @@ def main():
         'miss_model','U_prev_incl','gap_pp','L_at_K_excl','U_at_K_incl'],witness)
     put('enumeration.csv',['axis','state','IM','level','unit','full','K','Kworst','noMiss','worstNoMiss',
         'candidates','fields_checked'],comparisons)
-    print('Python',sys.version.split()[0],'NumPy',np.__version__,'oracle cases',oracle)
+    print('Reference cases',oracle)
     print(len(comparisons),'cases,',sum(x[-1] for x in comparisons),'field checks,',
           sum(x[-2] for x in comparisons),'thresholds,',len(axes),'pooled rows;',len(witness),'DS2 conflict certificates')
 if __name__=='__main__':

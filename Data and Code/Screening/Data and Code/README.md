@@ -2,7 +2,7 @@
 
 ## Run the calculation
 
-Keep the folders `Figures`, `Tables` and `Data and Code` together under the study folder. Use an environment with Python 3.12.16 and the packages specified in `requirements.txt`. The numerical workflow uses NumPy, SciPy and pandas. Matplotlib and Times New Roman supply the charts. The Windows EMF exporter also uses PDFium, Pillow and GDI. The supplied PowerPoint slide is the editable source for Fig. S18.
+Keep the folders `Figures`, `Tables` and `Data and Code` together under the study folder. Use an environment with Python and the packages specified in `requirements.txt`. The numerical workflow uses NumPy, SciPy and pandas. Matplotlib and Times New Roman supply the charts. The Windows EMF exporter also uses PDFium, Pillow and GDI. The supplied PowerPoint slide is the editable source for Fig. S18.
 
 From the `Data and Code/Screening/Data and Code` directory, run the commands below in order. Each output path must be new or empty and outside the manuscript directory. Use standard Python execution with assertions enabled. No network requests are required.
 
@@ -27,7 +27,7 @@ The optional `--from-analysis` argument accepts a replacement `results` folder w
 ## Data and identifiers
 
 - `input/selection.csv` describes the initial record set. The corresponding files in `external/dates` and `external/new` define additional dates and new stations. Read the event field as text. Within each folder use rows marked `retained` and join on the event identifier to the compressed GeoNet time series in `motions`. The archive links, member names and SHA-256 values identify the source records. The digest applies to the decompressed bytes.
-- The observations consist of ground motions. The displacements, forces, stresses and threshold decisions are computed responses. The nine development records provide the calibration data. The evaluation sets contain 16 holdout events, 15 additional dates and 19 events at new stations. The `without_KUZ` subset omits one of the last 19 events. Exclude that subset when pooling evaluation cases.
+- The observations consist of ground motions. The displacements, forces, stresses and threshold decisions are computed responses. The nine calibration records provide the calibration data. The evaluation sets contain 16 holdout events, 15 additional dates and 19 events at new stations. The `without_KUZ` subset omits one of the last 19 events. Exclude that subset when pooling evaluation cases.
 - `input/reference` supplies the joint coordinates, member connectivity, sectional properties, condensed stiffness, tower files and the upstream licence. `input/soil` supplies the depth profiles. `external/source.json` identifies the blade data used in the inertia calculation. The reference files preserve their original technical identifiers.
 - The label `model` identifies the support condition. The primary set contains Fix, Head, K80, P80d5 and P80d8. K75, P75d5 and P75d8 enter the expanded calibration comparison. Member and node numbers follow the input geometry. End 0 is the start node and end 1 is the finish node. For member 10 these are nodes 10 and 13.
 - Internal quantities use metres, seconds, kilograms and newtons. The first horizontal channel is in metres per second squared. Catalogue values are in millimetres per second squared. A suffix of `_g` denotes a multiple of 9.80665 metres per second squared. Stress columns in MPa contain nominal normal stress. Columns D, R and J are dimensionless peak ratios. Presentation as percentages is confined to the indicated table columns.

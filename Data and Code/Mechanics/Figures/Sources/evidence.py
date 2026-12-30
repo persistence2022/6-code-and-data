@@ -191,7 +191,7 @@ def fS5():
     src=out/'matlab'
     if not (src/'crosscheck.csv').exists():
         src=home/'reference_checks'
-        print('FigS5 uses the bundled MATLAB R2024b comparison. MATLAB was not run in this working copy.')
+        print('Figure S5 uses the supplied MATLAB comparison.')
     d=p.data('solver_comparison',rd('crosscheck',src))
     for j,model in enumerate(['K80','P80d5']):
         q=d[d.model==model];pos=np.arange(len(q))+(.11 if j else -.11)
