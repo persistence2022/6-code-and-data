@@ -70,8 +70,8 @@ def fS34():
         a.vlines(x,0,v,color=col,lw=1.12)
         dot(a,x,v,0,txt,color=col,marker=symbol,mfc='white'if sign>0 else col,ms=4.6)
         for q,h in zip(x,v):
-            val=sign*math.floor(abs(h)*100)/100
-            a.text(q,h+sign*3.3,('%.2f'%val).replace('-','−'),ha='center',va='bottom'if sign>0 else'top',
+            val=sign*math.floor(abs(h)*10000)/10000
+            a.text(q,h+sign*3.3,('%.4f'%val).replace('-','−'),ha='center',va='bottom'if sign>0 else'top',
                    fontsize=8.6,color=col)
     axes(a,'True interface (m)','Bound minus 1% (ppm)',xt=[5,6,7,8],yt=[-10,0,10,20,30,40,50],xl=(4.55,8.45),yl=(-18.2,60.8))
     p.legend(a)

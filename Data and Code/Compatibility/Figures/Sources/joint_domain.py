@@ -59,7 +59,7 @@ def fS33():
             a.vlines(at,lows,highs,color=col,lw=1.12)
             dot(a,at,lows,0,color=col,marker=m,mfc='white',ms=3.9,label=label+' lower')
             dot(a,at,highs,0,color=col,marker=m,mfc=col,ms=3.9,label=label+' upper')
-            value=(lows if j else highs)[-1]
+            value=(math.floor(lows[-1]*1.e4) if j else math.ceil(highs[-1]*1.e4))/1.e4
             a.text(at[-1]+(-.04 if not k else .04),.972 if j else 1.03,f'{value:.4f}',ha='left' if k else 'right',
                    va='top'if j else'bottom',color=col,fontsize=8.4)
         axes(a,'Interface intervals','Worst radius (%)',yt=[.8,.9,1,1.1,1.2],xl=(-.48,len(trial)-.39),yl=(.785,1.213))
@@ -92,13 +92,14 @@ def fS33():
         col,m,st=styles2[i]
         vals=[r.allowed_min_kNm,r.allowed_max_kNm]
         L(a,vals,[i,i],0,r.band,True,color=col,ls=st,marker=m,ms=4.1,lw=1.28)
-        for x in vals:a.text(x,i+.15,f'{x:.4f}',ha='center',va='bottom',color=col,fontsize=8.5)
+        for k,x in enumerate(vals):a.text(x,i+.15,f'{(math.ceil(x*1.e7) if k else math.floor(x*1.e7))/1.e4:.4f}',ha='center',va='bottom',color=col,fontsize=8.5)
     l,r=cases.allowed_max_kNm.iat[0],cases.allowed_min_kNm.iat[1]
     assert l<r
     a.add_patch(Rectangle((l,.34),r-l,.45,facecolor=gold,ec='none',zorder=2.2))
     a.annotate(f'Gap ≥ {math.floor(1000*(r-l)*1.e4)/1.e4:.4f} N m',(.5*(l+r),.565),xytext=(26.568,.565),
         fontsize=8.7,color=gold,ha='center',va='center',arrowprops=dict(arrowstyle='-',color=gold,lw=.68,shrinkB=1.5))
-    axes(a,'Estimate bounds (kN m)','Interface interval',xt=[26.1,26.3,26.5,26.7],xl=(26.03,26.77),yl=(-.37,1.68))
+    axes(a,'Estimate bounds (N m)','Interface interval',xt=[26.1,26.3,26.5,26.7],xl=(25.99,26.82),yl=(-.37,1.68))
+    a.set_xticks([26.1,26.3,26.5,26.7],['26100','26300','26500','26700'])
     a.set_yticks([0,1],['P','Q']);p.legend(a,2)
     keys=['layout','group','event','station']
     summary=c.groupby(keys,as_index=False).agg(lo=('radius_lower_pct','max'),hi=('radius_upper_pct','max'),

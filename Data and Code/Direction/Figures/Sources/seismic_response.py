@@ -107,10 +107,10 @@ def f7():
         a.vlines(x0,m.loc[x0,median.event],16 if x0==2 else -32,color=grey,lw=.65,ls=dots)
     a.plot([6.,6.,5.81],[m.loc[6,median.event],-2.15,-3.3],lw=.58,c=grey,ls=solid)
     L(a,profile.depth_m,profile.centre,0,lw=1.25)
-    for dd,ha,dx,dy in [(2,'right',-.12,-3.0),(5,'right',-.14,2.6),(6,'right',.06,-11.8)]:
+    for dd,ha,dx,dy in [(2,'right',-.12,-3.0),(5,'right',-.14,3.12),(6,'right',.06,-11.8)]:
         y0=m.loc[dd,median.event]
         dot(a,[dd],[y0],0,ms=3.65)
-        a.text(dd+dx,y0+dy,fmt(y0,2),ha=ha,va='center',fontsize=8.25,color=dark)
+        a.text(dd+dx,y0+dy,('%.4f'%y0).replace('-','−'),ha=ha,va='center',fontsize=8.25,color=dark)
     axes(a,'Integration limit below mudline (m)','Cumulative change (%)',list(range(7)),[-30,-20,-10,0,10],(-.06,6.19),(-32,16))
     p.legend(a,1,handles=[keyline(a,median.station+', pile 16 at 6 m',blue)])
     a=p.panel(1,1,left=42)

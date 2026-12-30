@@ -228,9 +228,9 @@ def fS20():
     a=p.panel(1,1,left=39)
     z=g[g.group=='evaluation'].set_index('proxy_band').loc[['total','pair','rest']]
     for idx,key1,tag in [(0,'baseline',r'Tower drift $D$'),(2,'mean_abs_log',r'Jacket distortion $J$')]:
-        x=np.arange(3)+(.18 if idx==2 else -.18)
-        a.bar(x,z[key1],width=.35,fc=cols[idx],hatch='///' if idx==2 else '',ec='white',lw=.43,label=tag)
-        for pos,w in zip(x,z[key1]):a.text(pos,w+.026,f'{w:.2f}',ha='center',fontsize=8.15)
+        x=np.arange(3)+(.21 if idx==2 else -.21)
+        a.bar(x,z[key1],width=.38,fc=cols[idx],hatch='///' if idx==2 else '',ec='white',lw=.43,label=tag)
+        for pos,w in zip(x,z[key1]):a.text(pos,w+.026,f'{w:.4f}',ha='center',fontsize=8.15)
     a.set_xticks(range(3),['All modes','First pair','Remaining'])
     axes(a,'Displacement modes retained','Mean absolute log error',yt=[0,.3,.6,.9,1.2],xl=(-.52,2.52),yl=(0,1.34))
     p.legend(a)

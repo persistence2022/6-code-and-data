@@ -23,7 +23,7 @@ def f3():
             [-.8,-.4,0,.4,.8]if not i else [-100,-50,0,50],xl=(0,24),yl=(-.88,.84)if not i else (-106,85))
         k=abs(v).argmax()
         dot(a,x[k],v[k],2 if i else 3,ms=4.)
-        a.text(.45,.18 if not i else .16,'Minimum  '+fmt(v.min(),3),transform=a.transAxes,color=navy)
+        a.text(.45,.18 if not i else .16,'Minimum  '+('%.4f'%v.min()).replace('-','−'),transform=a.transAxes,color=navy)
         p.legend(a,3,handles=[keyline(a,r'$\eta=0.'+str(fam)+'$',teal if i else purple,solid if i else dashes),Patch(fc='#D6E8F5',label='Positive'),Patch(fc='#F6E2D9',label='Negative')])
     p.done()
 def f4():
@@ -32,18 +32,17 @@ def f4():
     a=p.panel(0,0,left=44)
     for f,idx in [(75,3),(80,2)]:
         u=d[d.family==f]
-        q=u.groupby(u.high_m-u.low_m).peak_gap_MNm.agg(['min','median','max'])
+        q=1000*u.groupby(u.high_m-u.low_m).peak_gap_MNm.agg(['min','median','max'])
         a.vlines(q.index,q['min'],q['max'],color=cols[idx],lw=.92,zorder=4)
         dot(a,q.index,q['median'],idx,r'$\eta=0.'+str(f)+'$',ms=5.2,mfc='white',mew=.7)
         first=q.loc[.25]
-        row_y=.38 if f==80 else .091
-        digits=4 if f==80 else 6
-        endpoints=' to '.join(fmt(t,digits) for t in (first['min'],first['max']))
+        row_y=425 if f==80 else 62
+        endpoints=' to '.join('%.4f'%(t) for t in (first['min'],first['max']))
         a.plot([.25,.38,.46],[first['median']*(.75 if f==80 else 1.35),row_y,row_y],
                color=cols[idx],lw=.58)
         a.text(.51,row_y,endpoints,va='center',ha='left',fontsize=8.45,color=cols[idx])
-    logaxis(a,'y',[.005,.01,.03,.1,.3,1,3,10])
-    axes(a,'Interface separation (m)','Sharp section bound (MN m)',[.5,1.,1.5,2.,2.5,3],xl=(.1,3.15),yl=(.0038,11))
+    logaxis(a,'y',[5,10,30,100,300,1000,3000,10000])
+    axes(a,'Interface separation (m)','Sharp section bound (kN m)',[.5,1.,1.5,2.,2.5,3],xl=(.1,3.15),yl=(3.8,11000))
     p.legend(a)
     a=p.panel(0,1,left=39)
     for fam,idx in [(75,3),(80,2)]:

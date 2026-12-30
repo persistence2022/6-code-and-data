@@ -81,11 +81,11 @@ def fS32():
         a.vlines(at,0,v,colors=cols[i],lw=1.)
         dot(a,at,v,i,label,ms=4.35,mfc=shade(cols[i],.14))
         for pos,val in zip(at,v):
-            a.text(pos,val+np.sign(val)*13,fmt(val,2 if abs(val)<10 else 1),fontsize=8.5,
+            a.text(pos,val+np.sign(val)*(26 if k==1 and .65<pos<1.5 else 15),('%.4f'%val).replace('-','−'),fontsize=8.5,
                   color=cols[i],ha='center',va='bottom' if val>=0 else 'top')
     a.set_xticks(range(3),[f'{b:.6f}'for b in s.interface_m])
     axes(a,'Three trial interfaces (m)','Lower shortfall (ppm)',yt=[-150,-75,0,75,150],
-         xl=(-.55,2.55),yl=(-200,163))
+         xl=(-.55,2.55),yl=(-208,170))
     compact(p,a,2)
     r=rd('target_lower',obs/'target')
     assert len(r)==384 and (r.pile==17).all() and (r.depth_m==5.5).all()
@@ -97,7 +97,7 @@ def fS32():
     low=100*d.gap_min.to_numpy()
     L(a,edge,np.r_[low,low[-1]],0,'Pile 17 at 5.5 m',drawstyle='steps-post',color=navy,lw=1.1)
     i=int(low.argmin())
-    a.annotate(f'{low[i]:.4f}%',xy=((edge[i]+edge[i+1])/2,low[i]),xytext=(7.02,1.52),
+    a.annotate(f'{np.floor(low[i]*10000)/10000:.4f}%',xy=((edge[i]+edge[i+1])/2,low[i]),xytext=(7.02,1.52),
         color=navy,fontsize=8.9,ha='center',va='center',
         arrowprops=dict(arrowstyle='-',color=grey,lw=.66,shrinkB=2.4))
     axes(a,'Trial interface (m)','Lower bound on excess (%)',xt=[5,5.5,6,6.5,7,7.5,8],
