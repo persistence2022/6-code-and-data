@@ -185,9 +185,74 @@ def allowance():
     p.done()
 
 
+
+def interface_contrasts():
+    p=Plate('S42',h=190,rows=1)
+    a=p.panel(0,0,left=47,top=23,right=9,ygrid=False)
+    b=p.panel(0,1,left=37,top=23,right=9)
+    df=frame('contrast','positions')
+    df=df[(df.mesh_m==.5)&(df.step_m==.5)].copy()
+    df['change']=df.reference_m-df.b_m
+    df=df.sort_values(['change','b_m'],ascending=[False,True])
+    p.data('peaks',df)
+    y=np.arange(len(df))[::-1]
+    for j in y:a.axhline(j,color=grid,lw=.5,zorder=1)
+    ref(a,0,True,color=grey,ls=solid,lw=.58)
+    ref(a,5,True,color=grey,ls=dashes,lw=.76)
+    for field,idx,shift,tag in [('overall',0,.145,'All piles'),('other',1,-.145,'Piles 17 and 18')]:
+        lo,med,hi=[df[field+'_'+s+'_pct'].to_numpy() for s in ['min','median','max']]
+        a.hlines(y+shift,lo,hi,color=cols[idx],lw=1.17)
+        a.plot(np.r_[lo,hi],np.tile(y+shift,2),marker='|',ms=4.7,mew=.85,color=cols[idx],ls='none')
+        dot(a,med,y+shift,idx,tag,ms=4.45,mfc=cols[idx] if idx==1 else 'white')
+    a.set_yticks(y,[str(i)+' to '+str(j) for i,j in zip(df.reference_m,df.b_m)])
+    axes(a,'Change in peak moment (%)','Interface depths (m)',xt=np.arange(-1,7),xl=(-1.48,6.5),yl=(-.58,5.58))
+    p.legend(a,3,handles=[key(blue,'o',solid,'All piles'),key(rust,'s',solid,'Piles 17 and 18',mfc=rust),
+                          key(grey,'',dashes,'5%')],handlelength=1.64,columnspacing=.8,handletextpad=.3)
+    q=p.data('thresholds',frame('contrast','thresholds'))
+    x=np.arange(len(q))
+    for j,(field,c,pattern,title) in enumerate([('baseline',blue,'','Reference setting'),('all_six',teal,'///','All six settings')]):
+        z=q[field].to_numpy()
+        b.bar(x+.195*(2*j-1),z,.38,color=c,edgecolor='white',linewidth=.32,hatch=pattern,label=title)
+        for i,v in enumerate(z):
+            b.text(x[i]+.195*(2*j-1),v+.95,str(v),ha='center',va='bottom',fontsize=8.2,color=c,fontweight='bold')
+    b.set_xticks(x,[fmt(z) for z in q.threshold_pct])
+    axes(b,'Moment change threshold (%)','Events out of 59',yt=[0,10,20,30,40,50,59],xl=(-.63,6.63),yl=(0,66))
+    p.legend(b,2,handlelength=1.5,columnspacing=1.,handletextpad=.35)
+    p.done()
+
+
+def gain_effects():
+    p=Plate('S43',h=309,rows=2)
+    fixed=frame('gain','specified_counts')
+    fixed=fixed[fixed.mesh_m==.5]
+    bands=frame('gain','uniform_counts')
+    common=p.data('common',fixed[fixed.kind=='common'])
+    bounded=p.data('independent',bands[bands.mesh_m==.5])
+    floors=p.data('floors',fixed[(fixed.kind=='floor')|((fixed.kind=='common')&(fixed.bias16_pct==0))])
+    for i,(d,col,metric,xt,xl,lab) in enumerate([
+        (common,'bias16_pct','joint',[-1,-.5,0,.5,1],(-1.07,1.07),'Common gain error (%)'),
+        (bounded,'band_pct','joint',[0,.05,.1,.2,.3,.4,.5],(-.018,.52),'Gain error bound (%)'),
+        (floors,'floor_ue','precision',[.002,.005,.01,.02,.05,.1,.2,.5,1],(.00165,1.23),'Strain floor (microstrain)'),
+        (floors,'floor_ue','joint',[.002,.005,.01,.02,.05,.1,.2,.5,1],(.00165,1.23),'Strain floor (microstrain)')]):
+        a=p.panel(i//2,i%2,left=36,top=21,right=10)
+        if i==0:ref(a,0,True,ls=dots,color=grey)
+        if i>1:logaxis(a,'x',xt)
+        for layout,j,tag in [('6',2,'6 m'),('2.5+6',3,'2.5 and 6 m')]:
+            f=d[d.layout==layout].sort_values(col)
+            L(a,f[col],f[metric],j,tag,True,ms=5.55 if j==2 else 3.35,ls=solid if j==2 else dashes,
+              mfc='white' if j==2 else purple,mew=.9)
+        if i<2:a.set_xticks(xt,[fmt(z) for z in xt])
+        axes(a,lab,'Precision passes out of 50' if metric=='precision' else 'Joint passes out of 50',
+             yt=range(0,51,10),xl=xl,yl=(-2.8,51))
+        p.legend(a,2,handlelength=2.1,columnspacing=1.42)
+    p.done()
+
+
 if __name__=='__main__':
     event_counts()
     couple()
     inertia()
     transfer()
     allowance()
+    interface_contrasts()
+    gain_effects()

@@ -42,6 +42,13 @@ def run(dest, mode, workers, emf, matlab, source=None):
     def contrasts(which):
         call('', 'Response/analyse.py', dest / 'Response', which, '--workers', workers, *flags)
 
+    if mode == 'bounds':
+        call('', 'Response/boundary.py', dest / 'Response/results/boundary')
+        return
+    if mode in ('integration','pilot'):
+        call('', 'Response/integration.py', dest / 'Response/results/integration', '--workers', workers,
+             *(['--pilot'] if mode=='pilot' else []))
+        return
     if mode in ('response','example'):
         contrasts(mode)
         return
@@ -105,6 +112,9 @@ def run(dest, mode, workers, emf, matlab, source=None):
     call('', 'study_all.py', dest, '--mode', mode, '--workers', workers, *flags, *(['--matlab'] if matlab else []))
     if mode == 'full':
         contrasts('response')
+        call('', 'Response/integration.py', dest / 'Response/results/integration',
+             '--results', dest / 'Response/results', '--workers', workers)
+        call('', 'Response/boundary.py', dest / 'Response/results/boundary', '--results', dest / 'Response/results')
         src = dest / 'Mechanics' / 'Data and Code'
         paired(dest)
         call('Model', 'compare_depths.py', '--source', src, out='Depth_from_histories.csv')
@@ -114,7 +124,7 @@ def run(dest, mode, workers, emf, matlab, source=None):
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description='Reproduce the numerical comparisons in the article and supplement.')
     cli.add_argument('destination', type=Path)
-    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched', 'response', 'example'), default='test')
+    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched', 'response', 'example', 'integration', 'pilot', 'bounds'), default='test')
     cli.add_argument('--analysis', type=Path, help='Existing numerical studies for matched mode')
     cli.add_argument('--workers', type=int, default=4)
     cli.add_argument('--emf', action='store_true')

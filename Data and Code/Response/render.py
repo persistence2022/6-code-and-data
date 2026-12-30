@@ -23,7 +23,7 @@ def render(destination, results, emf):
     if emf:
         (destination/'Figures'/'EMF').mkdir()
         shutil.copyfile(data/'Screening'/'Data and Code'/'vector_emf.py',code/'vector_emf.py')
-        subprocess.run(exe+[str(code/'vector_emf.py'),'15','S38','S39','S40','S41'],check=True,env=env)
+        subprocess.run(exe+[str(code/'vector_emf.py'),'15','S38','S39','S40','S41','S42','S43'],check=True,env=env)
 
 
 if __name__=='__main__':

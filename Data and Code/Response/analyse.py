@@ -17,10 +17,16 @@ def run(destination, mode, workers, emf):
         subprocess.run([sys.executable,'-X','utf8','-B','-u',str(root/script),*map(str,args)],
                        env=env,check=True,cwd=root)
     d=destination/'results'
+    def sensitivity(short=False):
+        opts=['--example'] if short else []
+        call('position.py',d,d/'contrast',*opts)
+        call('peak_location.py',d/'location')
+        call('motion_error.py',d,d/'gain',*opts)
     if mode=='example':
         call('mass.py',d/'mass','example')
         call('roles.py',d/'roles','--example')
         call('margin.py',d/'margin','pilot')
+        sensitivity(True)
         return
     if mode=='plots':
         d=root/'results'
@@ -34,6 +40,7 @@ def run(destination, mode, workers, emf):
         call('observations.py',d/'observations')
         call('roles.py',d/'roles')
         call('summaries.py',d)
+        sensitivity()
     else:
         raise ValueError(mode)
     call('render.py',destination/'art','--results',d,*(['--emf'] if emf else []))

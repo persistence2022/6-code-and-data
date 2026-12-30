@@ -6,13 +6,15 @@ Start in `Data and Code` after cloning the repository or extracting the archive.
 
 ### Restore the motion archives
 
-The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories, matched or full modes. These three modes check the size and digest of each archive before creating any outputs. The test, example, response and plots modes use the compact inputs directly. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
+The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories, matched or full modes. These three modes check the size and digest of each archive before creating any outputs. The test, example, response, pilot, integration, bounds and plots modes use the compact inputs directly. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
 
 ### Run the analysis
 
 ```text
 python -B -X utf8 reproduce_article.py "../../Examples" --mode test
 python -B -X utf8 reproduce_article.py "../../LocalResponse" --mode response --workers 3
+python -B -X utf8 reproduce_article.py "../../Modes" --mode integration --workers 4
+python -B -X utf8 reproduce_article.py "../../Bounds" --mode bounds
 python -B -X utf8 reproduce_article.py "../../Motions" --mode histories
 python -B -X utf8 reproduce_article.py "../../Plots" --mode plots --emf
 python -B -X utf8 reproduce_article.py "../../Analysis" --mode full --workers 4 --emf --matlab
@@ -22,14 +24,17 @@ python -B -X utf8 reproduce_article.py "../../Pairs" --mode matched --analysis "
 | Mode | Calculation | Outputs to inspect |
 | --- | --- | --- |
 | test | Section moment ranges, the modal table, depth comparisons, cross-study inputs, compact peak recovery, analytical checks and small examples | `moment_ranges.csv`, `Table1.csv`, `Depth_comparisons.csv`, `comparisons.csv`, `recovered`, `Tolerance/grid` and topic folders |
-| example | Two baseline earthquakes and small gauge and allowance comparisons | `Response/results` |
-| response | Paired inertia models, static recovery, changes of gauge and target, and model error thresholds | `Response/results` and `Response/art` |
+| example | Short structural and sensor comparisons, two interface records and both fits to the gauge maximum | `Response/results` |
+| response | Paired inertia models, profile contrasts, gauge allocation, centrifuge peak locations, head motion errors and instrument floors | `Response/results` and `Response/art` |
+| pilot | The alternative time integrator at three stations | `Response/results/integration` |
+| integration | Full eigenbasis and complex recurrence for the paired inertia models | `Response/results/integration` |
+| bounds | Sparse pile solutions, polygon distances and a second reading coverage algorithm | `Response/results/boundary` |
 | histories | Static peak recovery from the full simulated pile head motions and extraction of the responses used to infer peak bending | `pile_series`, `pile`, `inference` and `Layers` |
 | plots | Reconstruction of the numerical artwork from the supplied results, including generation of plotting data | Figures in the topic folders and the comparison tables |
 | full | Static calculations, single-axis and rotated responses, mesh and depth comparisons, the five numerical studies and comparisons with the resulting histories | Topic folders, `DirectionalResponses`, `Depth_from_histories.csv` and the article tables |
 | matched | Depth contributions, all calibration intervals and continuous profile bounds from completed studies | `Layers`, `Direction`, `Responses` and `Tolerance` |
 
-Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison with the independent time integrator. Set the MATLAB executable as described below to regenerate that comparison. The complete analysis and the motion extraction address different questions. The full mode performs new numerical solutions. The histories mode checks recovery from the archived trajectories. Each study uses local inputs. The driver compares shared quantities after the complete solution. The last command repeats the paired comparison using completed studies in Analysis. It checks the shared inputs, reconstructs the dynamic head histories from Mechanics and takes the condensed foundation histories from Pile_recovery.zip. The full run already includes this comparison.
+Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison with the independent time integrator. Set the MATLAB executable as described below to regenerate that comparison. The complete analysis and the motion extraction address different questions. The full mode performs new numerical solutions and includes the integration and bounds calculations. The histories mode checks recovery from the archived trajectories. Each study uses local inputs. The driver compares shared quantities after the complete solution. The last command repeats the paired comparison using completed studies in Analysis. It checks the shared inputs, reconstructs the dynamic head histories from Mechanics and takes the condensed foundation histories from Pile_recovery.zip. The full run already includes this comparison.
 
 ### Reading the article results
 
@@ -41,11 +46,11 @@ Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison wit
 | [Direction](Direction/Data%20and%20Code/README.md) | Figures 6 to 8 and Table 3 | Exchange of head histories, changes in peak moment and rotation of the recorded pair |
 | [Centrifuge](Centrifuge/Data%20and%20Code/README.md) | Figure 9 and Table 4 | Measurements and bending predictions at model scale |
 | [Inference](Inference/Data%20and%20Code/README.md) | Figures 10 to 14 and Table 5 | Bounds on the two target piles, precision, target coverage and issued estimates |
-| [Response](Response/README.md) | Figure 15, Figures S38 to S41 and Tables S27 to S29 | Static peak formation, sensitivity to inertia, gauge allocation and joint performance |
+| [Response](Response/README.md) | Figure 15, Figures S38 to S43 and Tables S27 to S30 | Static peak formation, sensitivity to inertia, gauge allocation and joint performance |
 | [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 16 and Table 6 | Shared profiles, sensor combinations and continuous recovery |
 | [Screening](Screening/Data%20and%20Code/README.md) | Figures 17 and 18 and Table 7 | Stress thresholds, station resampling and modal estimates |
 
-The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 55 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 29 supplementary tables. The programs use local copies in the study folders.
+The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 57 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 30 supplementary tables. The programs use local copies in the study folders.
 
 ### Reflected member ends
 
@@ -57,7 +62,7 @@ The columns `mirror_only` and `group_change` in `critical_sets.csv` and `preload
 
 * `Histories/Pile_recovery.zip` contains 100 condensed support histories for 25 earthquakes, two structural axes and two stiffness families. The three pile heads and 13 profiles per family give 3900 peak comparisons. The compact table records 307 governing states.
 * `Histories/Inference.zip` contains the data for 512 response histories from 59 earthquakes. The extraction compares the arrays used in inference with the compact inputs. These cases share earthquakes with the static recovery calculations. The independent sampling unit is the earthquake.
-* The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes.
+* The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes. The gain and floor comparisons use those events again. Changes to inverse inputs leave the simulated observations and reference peaks fixed.
 
 ### Contributions by depth and robustness to measurement error
 
@@ -85,6 +90,7 @@ Keep the research folders together. The CSV tables preserve numerical inputs and
 | Screening | S7 | S18 to S27 | S16 to S20 | Simultaneous stresses and displacement indicators in the jacket |
 | Compatibility | S8 | S28 to S36 | S21 to S26 | Rotated responses, common head histories, interval enclosures and admissible measurements |
 | Tolerance | S8.16 | S37 | | Error range, continuous radii and station weighting |
+| Response | S5 and S9 | S38 to S43 | S27 to S30 | Peak location, load transfer, inertia, interface position, monitoring layout and errors in the prescribed motions |
 
 The calculations use 64-bit CPython on Windows. The main dependency list covers numerical analysis and plotting. Each study also has its own list. Use Times New Roman for figures and Windows GDI for EMF export. MATLAB is needed to repeat the separate calculations described below.
 
