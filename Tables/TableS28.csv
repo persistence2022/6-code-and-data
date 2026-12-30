@@ -1,0 +1,9 @@
+gauge,target,setting,shallow,deep,both,gained,lost
+16,other,frozen,23,36,20,0,16
+16,pile18,pooled,38,37,38,2,1
+16,pile18,recalibrated,23,36,20,0,16
+17,other,frozen,24,0,16,16,0
+17,other,recalibrated,32,0,32,32,0
+17,other,redesigned,33,0,33,33,0
+17,pile18,pooled,36,23,36,15,2
+17,pile18,recalibrated,36,23,36,15,2

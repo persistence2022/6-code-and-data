@@ -108,8 +108,8 @@ def implication(p):
     b.set_xticks(range(3),['Holdout (13)','Dates (11)','Sites (12)'])
     axes(b,'Events passing at 6 m','Events with all pairs excluded',yt=[0,2,4,6],xl=(-.55,2.55),yl=(0,7))
     p.legend(a);p.legend(b)
-def f17():
-    p=Plate('17',h=488,rows=3)
+def f16():
+    p=Plate('16',h=488,rows=3)
     s=rd('summary',area).set_index('mesh_m')
     assert s.events.eq(50).all()
     bounds(p,s);conflict(p);implication(p)

@@ -125,7 +125,7 @@ def analyse(root,d,pilot):
     for r in load(src/'attainment/points.csv'):
         if key(r)in d:tests[key(r)].append((5+int(r['tick'])/TICK,r['role']))
     if not pilot:
-        for r in load(root/'Tables/Table7.csv'):
+        for r in load(root/'Tables/Table6.csv'):
             tests[key(r)].append((float(r['admissible_interface_m']),'required'))
         for mesh in meshes:
             for dep in [5.98828125,5.9921875,5.6015625,5.60546875]:

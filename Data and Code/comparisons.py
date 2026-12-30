@@ -178,7 +178,7 @@ def stress():
         assert len(s)==3 and s.replicates.eq(5000).all()
         yield 'Station intervals against '+label,'strictly negative',int(s.upper.lt(0).sum()),'groups'
         yield 'Station intervals against '+label,'include zero',int((s.lower.le(0)&s.upper.ge(0)).sum()),'groups'
-    recorded=plot(16,'recorded')
+    recorded=plot(18,'recorded')
     assert len(recorded)==250 and recorded.event.nunique()==50
     pos=recorded[recorded.peak_MPa.ge(355)]
     d=table('Stress','results/response/demands')
@@ -192,7 +192,7 @@ def stress():
         x=gods[gods.case.eq(label)]
         assert len(x)==5
         yield 'GODS '+label,'cases reaching threshold',int(x.peak_MPa.ge(355).sum()),'cases'
-    fx=one(plot(16,'positive_calls').query("event=='2012p498491' and station=='FXBS' and model=='Head' and level_g==1.50"))
+    fx=one(plot(18,'positive_calls').query("event=='2012p498491' and station=='FXBS' and model=='Head' and level_g==1.50"))
     assert fx.true_g<fx.level_g and fx.level_g/fx.pred_g<.90
     yield 'FXBS at 1.50 g','direct critical acceleration',fx.true_g,'g'
     yield 'FXBS at 1.50 g','estimated ratio',fx.level_g/fx.pred_g,'ratio'

@@ -27,6 +27,6 @@ def main():
     call(src/'figures.py')
     if a.emf:
         (out/'Figures'/'EMF').mkdir()
-        call(dst/'vector_emf.py','17',*['S'+str(x)for x in range(28,37)])
+        call(dst/'vector_emf.py','16',*['S'+str(x)for x in range(28,37)])
     call(root/'tables.py',out/'Tables')
 if __name__=='__main__':main()

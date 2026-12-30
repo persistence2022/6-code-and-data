@@ -1,0 +1,4 @@
+﻿layout,mesh_m,gauge,target,allowances,selected,precision,coverage,joint
+2.5,0.5,17,other,recalibrated,True,40,35,32
+6,0.5,17,other,recalibrated,False,0,42,0
+2.5+6,0.5,17,other,recalibrated,True,40,35,32

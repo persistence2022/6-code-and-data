@@ -12,13 +12,13 @@ python -B study.py --example --output "../../../../Compatibility_Example"
 python -B study.py --output "../../../../Compatibility_Analysis" --emf
 ```
 
-The first command tests mechanical boundary conditions, simultaneous components, endpoints, interval contacts and pair selection. The example uses the NCHS evaluation earthquake at four generating interfaces on two meshes. Calibration retains all nine development events. The full command produces numerical results in results, Table 7 and Tables S21 to S26 in Tables, and vector artwork under artwork. Use --figures in place of --emf for PDF and SVG. With neither option the full command writes numerical files and tables only.
+The first command tests mechanical boundary conditions, simultaneous components, endpoints, interval contacts and pair selection. The example uses the NCHS evaluation earthquake at four generating interfaces on two meshes. Calibration retains all nine development events. The full command produces numerical results in results, Table 6 and Tables S21 to S26 in Tables, and vector artwork under artwork. Use --figures in place of --emf for PDF and SVG. With neither option the full command writes numerical files and tables only.
 
 ```text
 python -B rebuild.py "../../../../Compatibility_Artwork" --emf
 ```
 
-This last command rebuilds just the ten figures with their forty plotting datasets and the six supplementary tables. Table 7 comes from the full selection calculation. Figure programs are in the sibling Figures/Sources directory. Graphics files use a common physical width of 180 mm. Layout and EMF comparisons remain in the requested output directory. No network services or precomputed output directory are required. The single numerical thread setting precedes the NumPy import. The randomized interval test uses seed 20261223. All study cases use deterministic inputs.
+This last command rebuilds just the ten figures with their forty plotting datasets and the six supplementary tables. Table 6 comes from the full selection calculation. Figure programs are in the sibling Figures/Sources directory. Graphics files use a common physical width of 180 mm. Layout and EMF comparisons remain in the requested output directory. No network services or precomputed output directory are required. The single numerical thread setting precedes the NumPy import. The randomized interval test uses seed 20261223. All study cases use deterministic inputs.
 
 ## Cases and units
 

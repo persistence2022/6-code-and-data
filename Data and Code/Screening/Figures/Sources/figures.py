@@ -57,8 +57,8 @@ groups=cohorts[1:]
 names=[g[0]for g in groups]
 titles=[k[2]for k in groups]
 contrasts=[('D',r'$J-D$'),('R',r'$J-R$'),('PGA',r'$J-\mathrm{PGA}$'),('RSSfit',r'$J-\mathrm{RSS}_{\mathrm{fit}}$')]
-def f15():
-    p=Plate(15,h=361)
+def f17():
+    p=Plate(17,h=361)
     q=rd('contrasts',rp)
     q=p.data('losses',q[(q.method=='J')&q.group.isin(names)&q.reference.isin([v for v,_ in contrasts])])
     assert len(q)==36
@@ -76,8 +76,8 @@ def f15():
         axes(a,'Evaluation set','Difference in loss  '+lab,yt=yt,xl=(-.54,2.54),yl=lim)
         compact(p,a,3)
     p.done()
-def f16():
-    p=Plate(16,h=502,rows=3)
+def f18():
+    p=Plate(18,h=502,rows=3)
     t=rd('flagged',rp)
     t=t[(t.method=='J')&(t.true)&(t.original==0)].copy()
     t['estimated_ratio']=t.level_g/t.pred_g
@@ -557,5 +557,5 @@ def fS27():
     p.done()
 
 if __name__=='__main__':
-    for fn in (f15,f16,fS19,fS20,fS21,fS22,fS23,fS24,fS25,fS26,fS27):
+    for fn in (f17,f18,fS19,fS20,fS21,fS22,fS23,fS24,fS25,fS26,fS27):
         fn()

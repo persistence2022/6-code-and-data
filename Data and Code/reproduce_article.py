@@ -1,5 +1,7 @@
 from pathlib import Path
 import argparse
+import json
+from fetch_histories import valid
 import os
 import re
 import shutil
@@ -11,6 +13,15 @@ root = Path(__file__).resolve().parent
 
 
 def run(dest, mode, workers, emf, matlab, source=None):
+    if mode in ('matched','histories','full'):
+        archives=json.loads((root/'history_files.json').read_text(encoding='utf-8-sig'))
+        expected={'Inference.zip','Pile_recovery.zip'}
+        if len(archives)!=2 or {r['name'] for r in archives}!=expected:
+            raise ValueError('Expected the two motion archives in history_files.json')
+        for spec in archives:
+            if not valid(root/'Histories'/spec['name'],spec):
+                raise FileNotFoundError('Missing or inconsistent motion archive '+spec['name']+
+                                        '. Check Histories and run python fetch_histories.py before '+mode+' mode.')
     dest.mkdir(parents=True, exist_ok=False)
     env = dict(os.environ, MPLCONFIGDIR=str(dest / 'fonts'), PYTHONDONTWRITEBYTECODE='1')
     for key in ('OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'OMP_NUM_THREADS', 'NUMEXPR_NUM_THREADS'):
@@ -27,6 +38,13 @@ def run(dest, mode, workers, emf, matlab, source=None):
                 subprocess.run(cmd, cwd=cwd, env=env, check=True, stdout=file)
 
     flags = ['--emf'] if emf else []
+
+    def contrasts(which):
+        call('', 'Response/analyse.py', dest / 'Response', which, '--workers', workers, *flags)
+
+    if mode in ('response','example'):
+        contrasts(mode)
+        return
 
     def paired(analysis):
         call('', 'compare_studies.py', '--mechanics', analysis / 'Mechanics' / 'Data and Code')
@@ -67,11 +85,13 @@ def run(dest, mode, workers, emf, matlab, source=None):
     call('', 'comparisons.py', dest / 'comparisons.csv')
     call('Pile', 'recover_peaks.py', '--output', dest / 'recovered')
     if mode == 'test':
+        contrasts('example')
         call('', 'tolerance.py', dest / 'Tolerance/grid', '--grid-only')
         call('Direction', 'earthquakes.py', 'test', dest / 'direction_tests')
     if mode in ('plots', 'full'):
         call('Pile', 'rebuild.py', 'all' if mode == 'full' else 'figures', '--output', dest / 'Pile', *flags)
     if mode == 'plots':
+        contrasts('plots')
         call('Direction', 'rebuild.py', dest / 'Direction', *flags)
         call('', 'tolerance_plot.py', dest / 'Tolerance/art', *flags)
     if mode == 'full':
@@ -84,6 +104,7 @@ def run(dest, mode, workers, emf, matlab, source=None):
         call('Direction', 'compare.py', 'sections', folder)
     call('', 'study_all.py', dest, '--mode', mode, '--workers', workers, *flags, *(['--matlab'] if matlab else []))
     if mode == 'full':
+        contrasts('response')
         src = dest / 'Mechanics' / 'Data and Code'
         paired(dest)
         call('Model', 'compare_depths.py', '--source', src, out='Depth_from_histories.csv')
@@ -93,7 +114,7 @@ def run(dest, mode, workers, emf, matlab, source=None):
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description='Reproduce the numerical comparisons in the article and supplement.')
     cli.add_argument('destination', type=Path)
-    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched'), default='test')
+    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched', 'response', 'example'), default='test')
     cli.add_argument('--analysis', type=Path, help='Existing numerical studies for matched mode')
     cli.add_argument('--workers', type=int, default=4)
     cli.add_argument('--emf', action='store_true')

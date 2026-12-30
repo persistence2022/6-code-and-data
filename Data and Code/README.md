@@ -6,26 +6,30 @@ Start in `Data and Code` after cloning the repository or extracting the archive.
 
 ### Restore the motion archives
 
-The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories mode. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
+The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories, matched or full modes. These three modes check the size and digest of each archive before creating any outputs. The test, example, response and plots modes use the compact inputs directly. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
 
 ### Run the analysis
 
 ```text
 python -B -X utf8 reproduce_article.py "../../Examples" --mode test
+python -B -X utf8 reproduce_article.py "../../LocalResponse" --mode response --workers 3
 python -B -X utf8 reproduce_article.py "../../Motions" --mode histories
 python -B -X utf8 reproduce_article.py "../../Plots" --mode plots --emf
 python -B -X utf8 reproduce_article.py "../../Analysis" --mode full --workers 4 --emf --matlab
+python -B -X utf8 reproduce_article.py "../../Pairs" --mode matched --analysis "../../Analysis" --emf
 ```
 
 | Mode | Calculation | Outputs to inspect |
 | --- | --- | --- |
 | test | Section moment ranges, the modal table, depth comparisons, cross-study inputs, compact peak recovery, analytical checks and small examples | `moment_ranges.csv`, `Table1.csv`, `Depth_comparisons.csv`, `comparisons.csv`, `recovered`, `Tolerance/grid` and topic folders |
+| example | Two baseline earthquakes and small gauge and allowance comparisons | `Response/results` |
+| response | Paired inertia models, static recovery, changes of gauge and target, and model error thresholds | `Response/results` and `Response/art` |
 | histories | Static peak recovery from the full simulated pile head motions and extraction of the responses used to infer peak bending | `pile_series`, `pile`, `inference` and `Layers` |
 | plots | Reconstruction of the numerical artwork from the supplied results, including generation of plotting data | Figures in the topic folders and the comparison tables |
 | full | Static calculations, single-axis and rotated responses, mesh and depth comparisons, the five numerical studies and comparisons with the resulting histories | Topic folders, `DirectionalResponses`, `Depth_from_histories.csv` and the article tables |
 | matched | Depth contributions, all calibration intervals and continuous profile bounds from completed studies | `Layers`, `Direction`, `Responses` and `Tolerance` |
 
-Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison with the independent time integrator. Set the MATLAB executable as described below to regenerate that comparison. The complete analysis and the motion extraction address different questions. The full mode performs new numerical solutions. The histories mode checks recovery from the archived trajectories. Each study uses local inputs. The driver compares shared quantities after the complete solution. The matched calculation uses the newly computed motion histories and numerical results after checking shared inputs.
+Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison with the independent time integrator. Set the MATLAB executable as described below to regenerate that comparison. The complete analysis and the motion extraction address different questions. The full mode performs new numerical solutions. The histories mode checks recovery from the archived trajectories. Each study uses local inputs. The driver compares shared quantities after the complete solution. The last command repeats the paired comparison using completed studies in Analysis. It checks the shared inputs, reconstructs the dynamic head histories from Mechanics and takes the condensed foundation histories from Pile_recovery.zip. The full run already includes this comparison.
 
 ### Reading the article results
 
@@ -37,10 +41,11 @@ Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison wit
 | [Direction](Direction/Data%20and%20Code/README.md) | Figures 6 to 8 and Table 3 | Exchange of head histories, changes in peak moment and rotation of the recorded pair |
 | [Centrifuge](Centrifuge/Data%20and%20Code/README.md) | Figure 9 and Table 4 | Measurements and bending predictions at model scale |
 | [Inference](Inference/Data%20and%20Code/README.md) | Figures 10 to 14 and Table 5 | Bounds on the two target piles, precision, target coverage and issued estimates |
-| [Screening](Screening/Data%20and%20Code/README.md) | Figures 15 and 16 and Table 6 | Stress thresholds, station resampling and modal estimates |
-| [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 17 and Table 7 | Shared profiles, sensor combinations and continuous recovery |
+| [Response](Response/README.md) | Figure 15, Figures S38 to S41 and Tables S27 to S29 | Static peak formation, sensitivity to inertia, gauge allocation and joint performance |
+| [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 16 and Table 6 | Shared profiles, sensor combinations and continuous recovery |
+| [Screening](Screening/Data%20and%20Code/README.md) | Figures 17 and 18 and Table 7 | Stress thresholds, station resampling and modal estimates |
 
-The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 50 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 26 supplementary tables. The programs use local copies in the study folders.
+The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 55 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 29 supplementary tables. The programs use local copies in the study folders.
 
 ### Reflected member ends
 
@@ -143,7 +148,7 @@ See [Mechanics](Mechanics/README.md), [Centrifuge](Centrifuge/Data%20and%20Code/
 
 ## Editable artwork in the full article package
 
-The numerical analyses run from Data and Code. The separate artwork directory in the full package contains the grouped PowerPoint slides, figure data and drawing programs. The manuscript and supplementary figures are organized by figure number within PDF, SVG, EMF and Sources. The two summary drawings also have complete drawing programs. For these programs use Windows, desktop Microsoft PowerPoint, Times New Roman and Cambria Math. Install the artwork dependencies from a PowerShell prompt in Data and Code. Give each command a new output directory and retain the relative positions of the manuscript, data, tables and artwork folders.
+The numerical analyses run from Data and Code. The separate artwork directory in the full package contains the grouped PowerPoint slides, figure data and drawing programs. The manuscript and supplementary figures are organized by figure number within PDF, SVG, EMF and Sources. The two summary drawings also have complete drawing programs. These drawing programs use the accompanying Figures directory. The numerical plots use the code and inputs in Data and Code. For these programs use Windows, desktop Microsoft PowerPoint, Times New Roman and Cambria Math. Install the artwork dependencies from a PowerShell prompt in Data and Code. Give each command a new output directory and retain the relative positions of the manuscript, data, tables and artwork folders.
 
 ~~~powershell
 python -m pip install python-pptx pywin32 lxml Pillow numpy PyMuPDF XlsxWriter

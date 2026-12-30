@@ -17,7 +17,7 @@ def summary(root,dest):
     for group,key in groups+[('without_KUZ','Excl. KUZ')]:
         z=loss[loss.group==group].set_index('method')
         rows.append([key,int(z.events.iloc[0])]+[z.loc[t,'log_loss'] for t in methods])
-    save(6,'Set Events '+' '.join(methods),rows)
+    save(7,'Set Events '+' '.join(methods),rows)
     z=read('sensitivity/threshold_floors')
     cols=['model','D_pct','R_pct','J_pct','static_J_pct','D_floor','J_floor']
     save('S16',' '.join(cols),z[cols].to_numpy().tolist())

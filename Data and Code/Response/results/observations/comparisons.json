@@ -1,0 +1,286 @@
+{
+  "paired_Y": {
+    "75": 0.012063489747293765,
+    "80": 5.869201646700195,
+    "difference_pp": 5.860322994088274
+  },
+  "base": {
+    "axis": "Y",
+    "family": 80,
+    "mesh_m": 0.5,
+    "depth_grid_m": 0.5,
+    "events": 59,
+    "min_dom": 12.973890261888087,
+    "dominance": 59,
+    "both": 59,
+    "median": 5.826141496787218,
+    "minimum": 4.924175125377016,
+    "maximum": 6.1249028551626505,
+    "max_drift": 0.0323818663818809,
+    "joint": 57
+  },
+  "splits": {
+    "dates": 15,
+    "development": 9,
+    "evaluation": 16,
+    "new": 19
+  },
+  "station_weighted_median": 5.825654257256074,
+  "station_resampling_quantiles": [
+    5.750209365638696,
+    5.8593738977820395
+  ],
+  "directions": [
+    {
+      "cut": 80,
+      "separate": 59,
+      "all_angles": 55,
+      "mixed": [
+        "WCDS",
+        "FXBS",
+        "RPZ",
+        "GRZ"
+      ],
+      "min_D": -0.024027315240793268,
+      "max_D": 0.0005214445300660842
+    },
+    {
+      "cut": 110,
+      "separate": 59,
+      "all_angles": 56,
+      "mixed": [
+        "WCDS",
+        "RPZ",
+        "GRZ"
+      ],
+      "min_D": -0.024029434911354564,
+      "max_D": 0.0006270914332695554
+    },
+    {
+      "cut": 150,
+      "separate": 59,
+      "all_angles": 57,
+      "mixed": [
+        "WCDS",
+        "RPZ"
+      ],
+      "min_D": -0.024010182088896048,
+      "max_D": 0.0002966261471115672
+    },
+    {
+      "cut": 200,
+      "separate": 59,
+      "all_angles": 57,
+      "mixed": [
+        "WCDS",
+        "RPZ"
+      ],
+      "min_D": -0.02402651155919422,
+      "max_D": 0.0005244382531355285
+    }
+  ],
+  "layer": {
+    "positive": 59,
+    "negative_top": 59,
+    "negative_bottom": 59,
+    "closure_pp": 5.624833931960893e-12,
+    "min_pct": 5.526545303767357,
+    "max_pct": 6.085553239225855
+  },
+  "sensor": {
+    "advantage_by_group": {
+      "dates": 3,
+      "evaluation": 7,
+      "new": 6
+    },
+    "events": 50,
+    "stations": 45,
+    "station_mean_pp": 30.37037037037037,
+    "equal_station_percentiles_pp": [
+      17.77777777777778,
+      43.333333333333336
+    ]
+  },
+  "continuous": [
+    {
+      "layout": "2.5+6",
+      "mesh": 0.25,
+      "events": {
+        "coverage": 20,
+        "precision": 45,
+        "joint": 20
+      },
+      "cases": {
+        "coverage": 153,
+        "precision": 180,
+        "joint": 141
+      }
+    },
+    {
+      "layout": "2.5+6",
+      "mesh": 0.5,
+      "events": {
+        "coverage": 20,
+        "precision": 45,
+        "joint": 20
+      },
+      "cases": {
+        "coverage": 153,
+        "precision": 180,
+        "joint": 141
+      }
+    },
+    {
+      "layout": "6",
+      "mesh": 0.25,
+      "events": {
+        "coverage": 41,
+        "precision": 44,
+        "joint": 36
+      },
+      "cases": {
+        "coverage": 187,
+        "precision": 176,
+        "joint": 164
+      }
+    },
+    {
+      "layout": "6",
+      "mesh": 0.5,
+      "events": {
+        "coverage": 41,
+        "precision": 44,
+        "joint": 36
+      },
+      "cases": {
+        "coverage": 187,
+        "precision": 176,
+        "joint": 164
+      }
+    }
+  ],
+  "accurate_issued": {
+    "every_good": {
+      "2.5+6": 20,
+      "6": 38
+    },
+    "guaranteed": {
+      "2.5+6": 20,
+      "6": 36
+    }
+  },
+  "table4": {
+    "max_diff": 0.0,
+    "peak2": {
+      "level": 2.0,
+      "M2_Nm": 4.828758008619734,
+      "pred_Nm": 4.435167346661149,
+      "error_pct": -8.150970938199686,
+      "rms_pct": 26.00553946103571,
+      "repeat_rms_pct": 3.0602346281835473,
+      "z2_mm": 24.0,
+      "zfit_mm": 12.0
+    }
+  },
+  "shear": [
+    {
+      "force": "LoadCell",
+      "M2_implied_N": 47.425560184353635,
+      "constrained_N": -2.6786997064013707,
+      "measured_delta_Nm": -0.2845533611061217,
+      "constrained_delta_Nm": 0.01607219823840822
+    },
+    {
+      "force": "SG",
+      "M2_implied_N": 48.68900269417954,
+      "constrained_N": -29.741887160888925,
+      "measured_delta_Nm": -0.29213401616507717,
+      "constrained_delta_Nm": 0.1784513229653335
+    }
+  ],
+  "screen_split": {
+    "dates": 75,
+    "evaluation": 80,
+    "new": 95
+  },
+  "loss": {
+    "dates": {
+      "D_loss": 0.6267254352924041,
+      "R_loss": 0.23641547361899354,
+      "J_loss": 0.2487667930168256,
+      "PGA_loss": 0.4419786556194562,
+      "RSS_loss": 0.06655268372145581,
+      "RSSfit_loss": 0.0618875539343195,
+      "Sum_loss": 0.5238643977107776,
+      "J_D": -0.3779586422755786,
+      "J_R": 0.012351319397832055
+    },
+    "evaluation": {
+      "D_loss": 0.8392874817275071,
+      "R_loss": 0.39538130839366153,
+      "J_loss": 0.39946451809391353,
+      "PGA_loss": 0.6797421104161459,
+      "RSS_loss": 0.09233538099179213,
+      "RSSfit_loss": 0.07572120255071238,
+      "Sum_loss": 0.516021844071473,
+      "J_D": -0.4398229636335935,
+      "J_R": 0.0040832097002519675
+    },
+    "new": {
+      "D_loss": 1.2508048864558814,
+      "R_loss": 0.6371816873906228,
+      "J_loss": 0.6454006655065191,
+      "PGA_loss": 0.604108724105031,
+      "RSS_loss": 0.07070947917393618,
+      "RSSfit_loss": 0.06105328202061019,
+      "Sum_loss": 0.5974754627712858,
+      "J_D": -0.6054042209493624,
+      "J_R": 0.008218978115896359
+    }
+  },
+  "under_RSSfit": 142,
+  "screens": {
+    "scaled": {
+      "all": 1500,
+      "pairs": 250,
+      "events": 50,
+      "cross": 91,
+      "events_with_cross": 10,
+      "still_test": 230,
+      "still_pairs": 146,
+      "review": 32,
+      "flag": 73,
+      "miss": 1,
+      "false_flag": 0,
+      "flagged_cross": 73
+    },
+    "recorded": {
+      "all": 250,
+      "pairs": 250,
+      "events": 50,
+      "cross": 4,
+      "events_with_cross": 1,
+      "still_test": 4,
+      "still_pairs": 4,
+      "review": 4,
+      "flag": 0,
+      "miss": 0,
+      "false_flag": 0,
+      "flagged_cross": 0
+    },
+    "cap5": {
+      "all": 500,
+      "pairs": 180,
+      "events": 36,
+      "cross": 5,
+      "events_with_cross": 1,
+      "still_test": 22,
+      "still_pairs": 14,
+      "review": 1,
+      "flag": 5,
+      "miss": 0,
+      "false_flag": 0,
+      "flagged_cross": 5
+    }
+  }
+}

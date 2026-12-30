@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'Data and Code'))
 if __name__=='__main__':
     import options
-    options.f17()
+    options.f16()
     import symmetry
     symmetry.fS28()
     import modespan

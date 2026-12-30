@@ -28,7 +28,7 @@ def main():
     call(src/'figures.py')
     if a.emf:
         (out/'Figures'/'EMF').mkdir()
-        call(dst/'vector_emf.py','15','16',*['S'+str(x)for x in range(19,28)])
+        call(dst/'vector_emf.py','17','18',*['S'+str(x)for x in range(19,28)])
     for kind in ('PDF','EMF','SVG'):
         if kind=='EMF' and not a.emf:continue
         target=out/'Figures'/kind/('FigS18.'+kind.lower())

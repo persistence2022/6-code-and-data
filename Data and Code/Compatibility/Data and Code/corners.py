@@ -16,7 +16,7 @@ def load(p):
     with (gzip.open if p.suffix=='.gz'else open)(p,'rt',encoding='utf-8-sig',newline='')as f:yield from csv.DictReader(f)
 def save(name,rows,checking,root):
     out=root/'results'/'paired_sensors'/'necessity'
-    destination=out/(name+'.csv') if name!='Table7' else root/'Tables/Table7.csv'
+    destination=out/(name+'.csv') if name!='Table6' else root/'Tables/Table6.csv'
     buf=io.StringIO(newline='')
     w=csv.DictWriter(buf,rows[0].keys(),lineterminator='\n')
     w.writeheader()
@@ -252,7 +252,7 @@ def calculate(root,pilot=False,checking=False):
         item=lookup[r['mesh_m'],r['event'],r['mask_without']]
         assert (r['b_m'],r['side'])==(item['blocked_interface'],item['blocked_corner'])
     assert len(rights)==252 and len(resources)==63
-    for name,items in [('corners',forcing),('cover',rights),('options',resources),('Table7',short)]:
+    for name,items in [('corners',forcing),('cover',rights),('options',resources),('Table6',short)]:
         save(name,items,checking,root)
     print('Necessary pairs',len(short),'witnesses,',len(rights),'positive covers,',verify,'directions,',
           nleaves,'tiles,',npoints,'points. Common events',len(common),'additional events',sorted(A['0.25',63]-common))
