@@ -53,7 +53,7 @@ def demands():
 
 
 def adjacent():
-    p = Plate('S45', h=188, rows=1)
+    p = Plate('S45', h=354, rows=2)
     a = p.panel(0, 0, left=39, top=23, right=8)
     b = p.panel(0, 1, left=38, top=23, right=12)
     rec = p.data('shear', values('adjacent_moments'))
@@ -82,6 +82,20 @@ def adjacent():
          xt=[-1, -.5, 0, .5, 1], yt=[-35, -25, -15, -5, 0, 5],
          xl=(-1.035, 1.035), yl=(-37, 6.7))
     p.legend(b, 3, handlelength=1.52, columnspacing=.79, handletextpad=.4)
+    more = p.data('series', values('shear_series'))
+    for col, name in enumerate(['LoadCell', 'SG']):
+        ax = p.panel(1, col, left=39 if not col else 38, top=22, right=12)
+        w = more[more.force == name].sort_values('level_pct')
+        ref(ax, 0, ls=dashes, color=grey, lw=.72)
+        for feature, j, label, mark, stroke in [('M1_N', 0, 'M1', 's', dots),
+                                                ('M2_N', 2, 'M2', '^', solid),
+                                                ('model_N', 1, 'Surface fit', 'o', dashes)]:
+            L(ax, w.level_pct, w[feature], j, label, True, ms=4.4,
+              ls=stroke, mfc=teal if j == 2 else 'white', marker=mark)
+        instrument = 'load cell' if col == 0 else 'strain gauges'
+        axes(ax, 'M1 displacement (% of diameter)', 'Mean shear (N), ' + instrument,
+             xl=(.02, 10.5), yl=(-88, 90), xt=[1, 2, 4, 6, 8, 10], yt=[-80, -40, 0, 40, 80])
+        p.legend(ax, 3, handlelength=1.8)
     p.done()
 
 
@@ -254,10 +268,77 @@ def constrained():
     p.done()
 
 
+
+def information():
+    p = Plate('S49', h=365, rows=2)
+    a = p.panel(0, 0, left=36, right=10, top=23)
+    base = values('information_by_event').sort_values(['single_radius_pct', 'event']).copy()
+    base['order'] = np.arange(1, len(base) + 1)
+    p.data('radii', base)
+    ref(a, 1, ls=dashes, lw=.85, color=grey)
+    for tag, j, desc in [('radius_pct', 1, 'Head motions only'), ('single_radius_pct', 2, 'With 6 m gauge')]:
+        dot(a, base.order, base[tag], j, desc, ms=3.6, mfc='white' if j == 1 else teal)
+    axes(a, 'Event rank by radius at 6 m', 'Global radius (%)', xl=(-.6, 51.5),
+         yl=(.40, 3.46), xt=[1, 10, 20, 30, 40, 50], yt=[.5, 1, 1.5, 2, 2.5, 3, 3.5])
+    p.legend(a, 2, handlelength=1.25)
+    b = p.panel(0, 1, left=36, right=10, top=23)
+    sample = base[base.single_all == 1].sort_values(['single_error_pct', 'event']).copy()
+    sample['order'] = np.arange(1, len(sample) + 1)
+    assert len(sample) == 38
+    p.data('errors', sample)
+    ref(b, 1, ls=dashes, lw=.85, color=grey)
+    for k, (field, j, desc) in enumerate([('minimax_pct', 1, 'All profiles'),
+                                         ('single_error_pct', 2, '6 m'),
+                                         ('projected_error_pct', 0, 'Projected')]):
+        dot(b, sample.order + (.22 if k == 2 else -.22 if k == 1 else 0),
+            sample[field], j, desc, ms=3.6, mfc='white' if k != 1 else teal)
+    axes(b, 'Event rank by error at 6 m', 'Worst error (%)', xl=(-.4, 39.4),
+         yl=(-.04, 3.09), xt=[1, 10, 20, 30, 38], yt=[0, .5, 1, 1.5, 2, 2.5, 3])
+    p.legend(b, 3, handlelength=1.18)
+    c = p.panel(1, 0, left=37, right=10, top=23)
+    table = values('calibration_summary').set_index('rule')
+    floors = table.loc[['zero', 'original', 'low', 'high']].reset_index()
+    p.data('floors', floors)
+    u = np.arange(4)
+    for k, (col, clr, title) in enumerate([('single_good', teal, '6 m'),
+                                            ('pair_good', purple, '2.5 and 6 m')]):
+        at = u + (k - .5) * .34
+        c.bar(at, floors[col], width=.31, color=clr, hatch='' if k == 0 else '///',
+              edgecolor='white', lw=.42, label=title)
+        for x, y in zip(at, floors[col]):
+            c.text(x, y + 1.1, str(int(y)), color=clr, fontsize=8.65, ha='center', va='bottom')
+    c.set_xticks(u, ['0', '0.0021', '0.01', '0.1'])
+    axes(c, 'Equivalent strain floor (microstrain)', 'Events meeting 1% throughout',
+         xl=(-.54, 3.54), yl=(0, 50), yt=[0, 10, 20, 30, 40, 50])
+    p.legend(c, 2, handlelength=1.5)
+    d = p.panel(1, 1, left=58, right=9, top=23, ygrid=False)
+    w = values('target_intervals')
+    w = w[(w.omitted == 'SYZ') & (w.b_m == 6)].iloc[0]
+    truth, deep, extra = w.target_MNm * 1000, w.single_MNm * 1000, w.estimate_MNm * 1000
+    bands = [('6 m targets', 2, w.interval_min_MNm * 1000, w.interval_max_MNm * 1000, teal),
+             ('Admissible', 1, w.fit_min_MNm * 1000, w.fit_max_MNm * 1000, blue),
+             ('Within 1%', 0, truth * .99, truth * 1.01, rust)]
+    p.data('intervals', pd.DataFrame(
+        [dict(range=k, lower_kNm=x0, upper_kNm=x1, target_kNm=truth, single_kNm=deep,
+              projected_kNm=extra) for k, i, x0, x1, clr in bands]))
+    ref(d, truth * 1.01, True, ls=dashes, color=rust, lw=.84)
+    for k, y, x0, x1, clr in bands:
+        d.plot([x0, x1], [y, y], color=clr, lw=1.45, marker='|', ms=9., mew=1.15)
+    dot(d, [truth], [2], 1, 'Target', marker='s', ms=5.3, mfc=rust)
+    dot(d, [deep, deep], [1, 0], 2, '6 m', mfc='white', ms=5.3, mew=1.25)
+    dot(d, [extra, extra], [1, 0], 0, 'Projected', ms=4.8, mfc=blue)
+    d.set_yticks([0, 1, 2], [v[0] for v in bands[::-1]])
+    axes(d, 'Peak bending moment (kN m)', '', xl=(229, 235.7), yl=(-.42, 2.42),
+         xt=[229, 230, 231, 232, 233, 234, 235])
+    p.legend(d, 3, handlelength=1.2)
+    p.done()
+
+
 if __name__ == '__main__':
     demands()
     adjacent()
     if '--trial' not in sys.argv:
         errors()
         constrained()
+        information()
     radius()

@@ -22,4 +22,4 @@ def export(destination, results, emf, trial):
     if emf:
         (destination/'Figures'/'EMF').mkdir()
         shutil.copyfile(data/'Screening'/'Data and Code'/'vector_emf.py',code/'vector_emf.py')
-        subprocess.run(exe+[str(code/'vector_emf.py'),'S44','S45','S47']+([] if trial else ['S46','S48']),check=True,env=env)
+        subprocess.run(exe+[str(code/'vector_emf.py'),'S44','S45','S47']+([] if trial else ['S46','S48','S49']),check=True,env=env)

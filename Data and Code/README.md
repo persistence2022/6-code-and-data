@@ -8,7 +8,7 @@ Start in `Data and Code` after cloning the repository or extracting the archive.
 
 The `histories` mode also evaluates `history_peaks.csv` from the complete motion histories. It compares all 521 section depths at every retained time step with static peaks from the compact inputs and checks the ratios in Figure S38. For the two static bounds and both recovered ratios, the denominator is the maximum equivalent head moment obtained from the common stiffness matrix. The dynamic ratio uses the maximum head moment in the dynamic model. The relative tolerance on these five quantities is 1e-8. Use `--workers 3` to split the event calculations across three processes.
 
-The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories, matched or full modes. These three modes check the size and digest of each archive before creating any outputs. The test, example, response, pilot, integration, bounds and plots modes use the compact inputs directly. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
+The distribution on [GitHub](https://github.com/persistence2022/6-code-and-data) stores the two motion archives as [separate files](https://github.com/persistence2022/6-code-and-data/releases/tag/motion-histories). Run `python fetch_histories.py` from this directory to obtain both archives before using the histories, matched or full modes. These three modes check the size and digest of each archive before creating any outputs. The test, example, response, pilot, integration, bounds, trial, evidence and plots modes use the compact inputs directly. The script checks the SHA-256 digest of each part and of each assembled archive against `history_files.json`. It reuses verified downloads after an interruption. Allow 6 GB of free space during assembly. When both archives are already present, the command only checks their integrity. Leave the files compressed in `Histories`.
 
 ### Run the analysis
 
@@ -34,7 +34,7 @@ python -B -X utf8 reproduce_article.py "../../Pairs" --mode matched --analysis "
 | integration | Full eigenbasis and complex recurrence for the paired inertia models | `Response/results/integration` |
 | bounds | Sparse pile solutions, critical load ratios, polygon distances and a second reading coverage algorithm | `Response/results/boundary` |
 | trial | Two motion records for the depth calculations, the end values of the coupling fraction, a short set of centrifuge fits and the paired demand calculation | `Decision/results` and example plots |
-| evidence | All six coupling levels, the full set of local fits, seismic contrasts, both sensor layouts, alternative decisions and depth sampling | `Decision/results` and `Decision/art` |
+| evidence | All coupling levels, centrifuge fits, seismic contrasts, depth sampling, the head-motion baseline, instrument errors and calibration by station | `Decision/results` and `Decision/art` |
 | histories | Static peak recovery from the full simulated pile head motions and extraction of the responses used to infer peak bending | `pile_series`, `pile`, `inference`, `Layers` and `history_peaks.csv` |
 | plots | Reconstruction of the numerical artwork from the supplied results, including generation of plotting data | Figures in the topic folders and the comparison tables |
 | full | Static calculations, single-axis and rotated responses, mesh and depth comparisons, the five numerical studies and comparisons with newly computed head histories | Topic folders, `DirectionalResponses`, `Depth_from_histories.csv`, `history_peaks.csv` and the article tables |
@@ -53,11 +53,11 @@ Omit `--emf` outside Windows. Omit `--matlab` to use the supplied comparison wit
 | [Centrifuge](Centrifuge/Data%20and%20Code/README.md) | Figure 9 and Table 4 | Measurements and bending predictions at model scale |
 | [Inference](Inference/Data%20and%20Code/README.md) | Figures 10 to 14 and Table 5 | Bounds on the two target piles, precision, target coverage and issued estimates |
 | [Response](Response/README.md) | Figure 15, Figures S38 to S43 and Tables S27 to S30 | Static bending, bounds from head load envelopes, sensitivity to inertia, gauge allocation and joint performance |
-| [Decision](Decision/README.md) | Figures S44 to S48 | Coupling, peak stress changes, force definitions, simultaneous readings, axial sampling and optional use of a second gauge |
+| [Decision](Decision/README.md) | Figures S44 to S49 and Table S31 | Coupling, stress increments, moment gradients, gauge selection and calibration sensitivity |
 | [Compatibility](Compatibility/Data%20and%20Code/README.md) | Figure 16 and Table 6 | Shared profiles, sensor combinations and continuous recovery |
 | [Screening](Screening/Data%20and%20Code/README.md) | Figures 17 and 18 and Table 7 | Stress thresholds, station resampling and modal estimates |
 
-The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 57 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 30 supplementary tables. The programs use local copies in the study folders.
+The analysis in `comparisons.py` supports the Discussion. The article artwork package contains editable PowerPoint drawings for Figs. 1, 2, S10 and S18. The plotting programs generate the remaining 63 figures from the same numerical series in each export format. The adjacent `Tables` directory supplies the data for seven main tables and 31 supplementary tables. The programs use local copies in the study folders.
 
 ### Reflected member ends
 
@@ -69,7 +69,7 @@ The columns `mirror_only` and `group_change` in `critical_sets.csv` and `preload
 
 * `Histories/Pile_recovery.zip` contains 100 condensed support histories for 25 earthquakes, two structural axes and two stiffness families. The three pile heads and 13 profiles per family give 3900 peak comparisons. The compact table records 307 governing states.
 * `Histories/Inference.zip` contains the data for 512 response histories from 59 earthquakes. The extraction compares the arrays used in inference with the compact inputs. These cases share earthquakes with the static recovery calculations. The independent sampling unit is the earthquake.
-* The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance at 0.5 m section spacing the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes. The gain and floor comparisons use those events again. Changes to inverse inputs leave the simulated observations and reference peaks fixed.
+* The signal on pile 16 and the larger target peak on piles 17 and 18 are separate maxima. At the common calibrated tolerance at 0.5 m section spacing the single sensor and the pair meet the precision criterion in 44 and 45 evaluation earthquakes. Target coverage holds in 41 and 20. The joint counts are 36 and 20. Each count uses all four generating depths and the same 50 evaluation earthquakes. At the specified error bounds the single gauge and the mandatory pair meet the 1% target throughout the four reading boxes in 38 and 20 of these 50 events. The optional projected estimate retains all 38 under the original calibration. These counts differ from the joint counts because the tests use different reading domains and target criteria. Section S9.12 uses the same events to assess sensor information, the absolute error floor and omission of a calibration station. Changes to inverse inputs leave the simulated observations and reference peaks fixed.
 
 ### Contributions by depth and robustness to measurement error
 
@@ -98,7 +98,7 @@ Keep the research folders together. The CSV tables preserve numerical inputs and
 | Compatibility | S8 | S28 to S36 | S21 to S26 | Rotated responses, common head histories, interval enclosures and admissible measurements |
 | Tolerance | S8.16 | S37 | | Error range, continuous radii and station weighting |
 | Response | S5 and S9 | S38 to S43 | S27 to S30 | Peak location, load transfer, inertia, interface position, monitoring layout and errors in the prescribed motions |
-| Decision | S9.7 to S9.11 | S44 to S48 |  | Matched loads, fitted moments, paired errors, subdivision in depth and constrained estimation |
+| Decision | S9.1 and S9.7 to S9.12 | S44 to S49 | S31 | Matched loads, fitted moments, paired errors, subdivision in depth, constrained estimation and calibration sensitivity |
 
 The calculations use 64-bit CPython on Windows. The main dependency list covers numerical analysis and plotting. Each study also has its own list. Use Times New Roman for figures and Windows GDI for EMF export. MATLAB is needed to repeat the separate calculations described below.
 

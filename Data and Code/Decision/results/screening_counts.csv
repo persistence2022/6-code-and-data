@@ -1,0 +1,4 @@
+domain,cases,events,excluded,crossings,events_with_crossing,median_factor
+recorded,250,50,246,4,1,1
+scaled,1500,50,1270,91,10,25.235736200506324
+factor_le_5,500,36,478,5,1,2.1003952671093673

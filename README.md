@@ -12,11 +12,13 @@ python -m pip install -r requirements.txt
 python -B -X utf8 reproduce_article.py "../../Examples" --mode test
 ```
 
-For the pile and member stresses, the centrifuge comparison, the two sensor layouts and the choice of section spacing, run the following command in the same directory. See the [calculation details](Data%20and%20Code/Decision/README.md) for the inputs, the meaning of the output columns and the error bounds. This calculation uses the archived response tables and requires no separate download.
+For the pile and member stresses, the tests at seven displacement levels and the comparison of sensor layouts, run this command in the same directory. See the [calculation details](Data%20and%20Code/Decision/README.md) for the inputs, the meaning of the output columns and the error bounds. This calculation uses the archived response tables and requires no separate download.
 
 ```text
 python -B -X utf8 reproduce_article.py "../../LocalDemand" --mode evidence --workers 4
 ```
+
+The [decision tables](Data%20and%20Code/Decision/results) include combined head loads, the moment gradients between adjacent gauges, error bounds with prescribed head motions alone and the effect of adding one or two gauges. The [station comparison](Tables/TableS31.csv) separates changes in model allowances from changes in gauge depth and instrument precision.
 
 To recover the moments from the archived head motions, run these commands from the same directory. The downloader checks each file part and both reconstructed archives. The input files stay compressed.
 

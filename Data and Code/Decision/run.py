@@ -24,11 +24,16 @@ def run():
         results = dest / 'results'
         small = args.mode in ('trial', 'test')
         test()
+        import information
+        information.test()
         response_tables(results)
         coupling(results, small)
         adjacent(results, small)
         if args.mode == 'test':
             return
+        from combined import run as combined
+        combined(results, small)
+        information.run(results, small)
         sensing(results, small, args.workers)
         from depth import refine
         refine(results, small, args.workers)
