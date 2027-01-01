@@ -45,7 +45,7 @@ def event_counts():
 
 
 def couple():
-    p=Plate('S38',h=188,rows=1)
+    p=Plate('S38',h=486,rows=3)
     a=p.panel(0,0,left=44,top=22)
     b=p.panel(0,1,left=46,top=22,right=12)
     z=frame('static','couple')
@@ -68,6 +68,48 @@ def couple():
     b.minorticks_off()
     axes(b,'Opposing shear (N)','Largest relative error (%)',xl=(8,1320),yl=(.0026,.61))
     p.legend(b,2,handlelength=1.75,columnspacing=.86,handletextpad=.33)
+    c=p.panel(1,0,left=44,top=22)
+    d=p.panel(1,1,left=46,top=22,right=12)
+    thresholds=frame('head','critical_arms')
+    g=p.data('head_control',thresholds[thresholds.steps_m_inv==1024])
+    for family,idx,style in [(75,3,dashes),(80,2,solid)]:
+        q=g[g.family==family].sort_values('b_m')
+        L(c,q.b_m,q.arm_low_m,idx,str(family)+'% coupling',True,ls=style)
+    ref(c,2.,color=grey,ls=dots,lw=.95)
+    axes(c,'Interface depth (m)','Critical load ratio (m)',
+         xt=[5,5.5,6,6.5,7,7.5,8],yt=[1.8,1.85,1.9,1.95,2.,2.05],xl=(4.9,8.1),yl=(1.79,2.064))
+    p.legend(c,2,handlelength=1.65,columnspacing=.9,handletextpad=.35)
+    samples=frame('head','sections')
+    q=p.data('interior_moments',samples[(samples.family==80)&samples.b_m.isin([5.,8.])&
+            (samples.z_m.between(6.,9.))])
+    for depth,idx,style in [(5,0,solid),(8,1,dashes)]:
+        g=q[q.b_m==depth].sort_values('z_m')
+        L(d,g.z_m,g.signed_MNm,idx,r'$b = '+str(depth)+'$ m',True,ls=style,markevery=(idx,3),ms=3.3)
+    ref(d,2.,color=grey,ls=dots,lw=.95,label='Head magnitude')
+    axes(d,'Depth below mudline (m)','Bending moment (MN m)',xt=[6,6.5,7,7.5,8,8.5,9],
+         yt=[1.8,1.9,2.,2.1],xl=(5.945,9.055),yl=(1.745,2.105))
+    p.legend(d,3,handlelength=1.65,columnspacing=.8,handletextpad=.3)
+    e=p.panel(2,0,left=44,top=22)
+    f=p.panel(2,1,left=46,top=22,right=12)
+    s=frame('head','head_envelopes')
+    largest=s.groupby(['event','pile']).ratio_m.max().unstack()
+    by_event=pd.DataFrame(dict(event=largest.index.values,governing_m=largest[16].values,
+                         other_m=largest[[17,18]].max(axis=1).values))
+    p.data('load_envelopes',by_event)
+    for i,(k,lab,sty) in enumerate([('governing_m','Pile 16',solid),('other_m','Piles 17 and 18',dashes)]):
+        ranks=np.sort(by_event[k].values)
+        L(e,np.arange(1,60),ranks,i,lab,True,ls=sty,markevery=[*range(0,55,5),54,58],ms=3.3)
+    ref(e,thresholds[(thresholds.family==80)&(thresholds.steps_m_inv==1024)].arm_low_m.min(),color=grey,ls=dots,lw=.95)
+    axes(e,'Event rank','Envelope ratio (m)',xt=[1,10,20,30,40,50,59],yt=[0,.5,1.,1.5,2.],
+         xl=(-.5,60.5),yl=(-.04,2.11))
+    p.legend(e,2,handlelength=1.85,columnspacing=1.2,handletextpad=.45)
+    h=frame('head','head_example')
+    q=p.data('time_comparison',h[h.z_m<=22.])
+    L(f,q.z_m,q.at_head_max,3,'At head peak',True,ls=dashes,markevery=(0,17),ms=3.25)
+    L(f,q.z_m,q.envelope,2,'All times',True,ls=solid,markevery=(6,17),ms=3.45)
+    axes(f,'Depth below mudline (m)','Moment / head peak',xt=[0,5,10,15,20],
+         yt=[0,5,10,15,20],xl=(-.45,22.4),yl=(-1.05,21))
+    p.legend(f,2,handlelength=1.85,columnspacing=1.2,handletextpad=.45)
     p.done()
 
 
@@ -95,7 +137,7 @@ def inertia():
             dot(b,x+shift,y,j,ms=2.12,mew=.62)
             b.hlines(np.median(y),x-.114,x+.114,color=navy,linewidth=1.36,zorder=6)
     ref(b,5)
-    b.set_xticks(range(3),['Point','Rotor','Wet'])
+    b.set_xticks(range(3),['Point','Rotor','Both'])
     axes(b,'Inertia model','Peak change (%)',yt=[4.5,5,5.5,6],xl=(-.48,2.48),yl=(4.29,6.29))
     p.legend(b,3,handles=[key(blue,'o',label='2% damping'),key(rust,'s',label='5% damping'),key(navy,'','-','Median')],
              handlelength=1.2,columnspacing=.7,handletextpad=.23)

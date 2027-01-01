@@ -44,6 +44,8 @@ def run(dest, mode, workers, emf, matlab, source=None):
 
     if mode == 'bounds':
         call('', 'Response/boundary.py', dest / 'Response/results/boundary')
+        call('', 'Response/section_equilibrium.py', root / 'Response/results/head',
+             dest / 'Response/results/boundary/section_extrema.csv')
         return
     if mode in ('integration','pilot'):
         call('', 'Response/integration.py', dest / 'Response/results/integration', '--workers', workers,
@@ -83,6 +85,8 @@ def run(dest, mode, workers, emf, matlab, source=None):
         call('Inference', 'extract_histories.py', root / 'Histories' / 'Inference.zip', dest / 'inference')
         call('', 'layer_moments.py', dest / 'Layers', '--histories', dest / 'inference/histories')
         call('', 'compare_pairs.py', dest, '--layers-only')
+        call('', 'Response/history_envelopes.py', dest / 'inference/histories', root / 'Response/results/head',
+             dest / 'history_peaks.csv', '--workers', workers)
         print('Completed', mode, flush=True)
         return
     call('Overview', 'moment_ranges.py', out='moment_ranges.csv')
@@ -115,8 +119,12 @@ def run(dest, mode, workers, emf, matlab, source=None):
         call('', 'Response/integration.py', dest / 'Response/results/integration',
              '--results', dest / 'Response/results', '--workers', workers)
         call('', 'Response/boundary.py', dest / 'Response/results/boundary', '--results', dest / 'Response/results')
+        call('', 'Response/section_equilibrium.py', dest / 'Response/results/head',
+             dest / 'Response/results/boundary/section_extrema.csv')
         src = dest / 'Mechanics' / 'Data and Code'
         paired(dest)
+        call('', 'Response/history_envelopes.py', dest / 'Responses/histories', dest / 'Response/results/head',
+             dest / 'history_peaks.csv', '--workers', workers)
         call('Model', 'compare_depths.py', '--source', src, out='Depth_from_histories.csv')
     print('Completed', mode, flush=True)
 

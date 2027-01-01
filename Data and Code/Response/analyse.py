@@ -19,6 +19,8 @@ def run(destination, mode, workers, emf):
     d=destination/'results'
     def sensitivity(short=False):
         opts=['--example'] if short else []
+        call('head_control.py',d/'head',*opts)
+        call('head_envelopes.py',d/'head',*opts)
         call('position.py',d,d/'contrast',*opts)
         call('peak_location.py',d/'location')
         call('motion_error.py',d,d/'gain',*opts)
