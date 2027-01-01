@@ -42,6 +42,12 @@ def run(dest, mode, workers, emf, matlab, source=None):
     def contrasts(which):
         call('', 'Response/analyse.py', dest / 'Response', which, '--workers', workers, *flags)
 
+    def decision(action):
+        call('', 'Decision/run.py', dest / 'Decision', action, '--workers', workers, *flags)
+
+    if mode in ('trial', 'evidence'):
+        decision(mode)
+        return
     if mode == 'bounds':
         call('', 'Response/boundary.py', dest / 'Response/results/boundary')
         call('', 'Response/section_equilibrium.py', root / 'Response/results/head',
@@ -96,12 +102,14 @@ def run(dest, mode, workers, emf, matlab, source=None):
     call('', 'comparisons.py', dest / 'comparisons.csv')
     call('Pile', 'recover_peaks.py', '--output', dest / 'recovered')
     if mode == 'test':
+        decision('test')
         contrasts('example')
         call('', 'tolerance.py', dest / 'Tolerance/grid', '--grid-only')
         call('Direction', 'earthquakes.py', 'test', dest / 'direction_tests')
     if mode in ('plots', 'full'):
         call('Pile', 'rebuild.py', 'all' if mode == 'full' else 'figures', '--output', dest / 'Pile', *flags)
     if mode == 'plots':
+        decision('plots')
         contrasts('plots')
         call('Direction', 'rebuild.py', dest / 'Direction', *flags)
         call('', 'tolerance_plot.py', dest / 'Tolerance/art', *flags)
@@ -126,13 +134,14 @@ def run(dest, mode, workers, emf, matlab, source=None):
         call('', 'Response/history_envelopes.py', dest / 'Responses/histories', dest / 'Response/results/head',
              dest / 'history_peaks.csv', '--workers', workers)
         call('Model', 'compare_depths.py', '--source', src, out='Depth_from_histories.csv')
+        decision('evidence')
     print('Completed', mode, flush=True)
 
 
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description='Reproduce the numerical comparisons in the article and supplement.')
     cli.add_argument('destination', type=Path)
-    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched', 'response', 'example', 'integration', 'pilot', 'bounds'), default='test')
+    cli.add_argument('--mode', choices=('test', 'plots', 'histories', 'full', 'matched', 'response', 'example', 'integration', 'pilot', 'bounds', 'trial', 'evidence'), default='test')
     cli.add_argument('--analysis', type=Path, help='Existing numerical studies for matched mode')
     cli.add_argument('--workers', type=int, default=4)
     cli.add_argument('--emf', action='store_true')

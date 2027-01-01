@@ -12,6 +12,12 @@ python -m pip install -r requirements.txt
 python -B -X utf8 reproduce_article.py "../../Examples" --mode test
 ```
 
+For the pile and member stresses, the centrifuge comparison, the two sensor layouts and the choice of section spacing, run the following command in the same directory. See the [calculation details](Data%20and%20Code/Decision/README.md) for the inputs, the meaning of the output columns and the error bounds. This calculation uses the archived response tables and requires no separate download.
+
+```text
+python -B -X utf8 reproduce_article.py "../../LocalDemand" --mode evidence --workers 4
+```
+
 To recover the moments from the archived head motions, run these commands from the same directory. The downloader checks each file part and both reconstructed archives. The input files stay compressed.
 
 ```text
